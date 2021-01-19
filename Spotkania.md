@@ -14,6 +14,8 @@ Poniżej lista padów ze spotkań:
 
 [12 stycznia 2021](https://pad.hs-ldz.pl/W021vXQoQh6vivtJ680KWg) - zdalnie (Mumbel)
 
+[19 stycznia 2021](https://pad.hs-ldz.pl/hP7cWLlzRWW8gNAEYjU_gQ) – zdalnie (Mumbel)
+
 ## Grudzień
 
 [1 grudnia 2020](https://pad.hs-ldz.pl/upuw-gnsS9O8MQ5ZRu0bYw) - zdalnie (mumble)
