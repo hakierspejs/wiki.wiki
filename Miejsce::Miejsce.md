@@ -4,7 +4,7 @@ Hakierspejs od czwartku 17 września 2020 korzysta z lokalu przy ul. **Zielonej 
 
 Link do Google Street View, gdzie widać dokładne położenie siedziby:
 
-https://www.google.com/maps/@51.7696336,19.4451098,3a,28y,162.25h,90.39t/data=!3m6!1e1!3m4!1swwKSSU4fcdRi0NPA-WMYJg!2e0!7i13312!8i6656
+https://www.google.com/maps/%6451.7696336,19.4451098,3a,28y,162.25h,90.39t/data=!3m6!1e1!3m4!1swwKSSU4fcdRi0NPA-WMYJg!2e0!7i13312!8i6656
 
 Wejść można przez witrynę lub przez bramę (pierwsze drzwi po prawej, jest na nich pinpad, nie pomylisz). O kod do bramy zapytaj na chacie, ktoś ci go podeśle na priva.
 
