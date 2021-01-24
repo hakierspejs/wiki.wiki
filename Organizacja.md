@@ -3,3 +3,4 @@
 ## [[Forma prawna]]
 ## [[Infrastruktura]]
 ## [[Kontakt]]
+## [[Wypożyczanie]] rzeczy - reguły
