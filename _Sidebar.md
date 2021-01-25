@@ -14,6 +14,7 @@
   * [[Infrastruktura]]
     * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
     * [[WC]]
+    * [[Wodociągi]]
   * [[Kontakt]]
   * [[Onboarding]]
   * [[Współdzielony kalendarz i lista kontaktów]]
