@@ -8,4 +8,4 @@ Nuke dostał to od swojego znajomego.
 
 ## Stan
 
-Nie działa, pika PC speakerem bodajże 1-3-3-1. Prawdopodobnie przestał widzieć RAM - trzeba spróbować go przeczyścić. Wcześniej nie umieliśmy odpalić dysków - kontroler w ogóle nie wstawał.
+Nie działa, pika PC speakerem bodajże 1-3-3-1. Prawdopodobnie przestał widzieć RAM - <s>trzeba spróbować go przeczyścić</s> został przeczyszczony, trzeba spróbować na innym RAM-ie. Wcześniej nie umieliśmy odpalić dysków - kontroler w ogóle nie wstawał.
