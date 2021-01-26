@@ -90,10 +90,13 @@ Są na Żeromskiego w kierunku placu Barlickiego.
 
 ## Kebab
 Za rogiem, na Żeromskiego, niemal na wprost rynku, jest lokal z kebabem – podróba Zahira (bodaj Friends Kebab). Nie jest może najlepsze, ale jest zjadliwe.
+W Spejsie jest ulotka Zahira.
 
 ## Chińczyk
+Ha-long za rogiem na Żeromskiego
 
 ## Pizza
+W Spejsie jest ulotka Biesiadowa. Jesteśmy w zasięgu dowozów.
 
 ## Dania kuchni polskiej
 
