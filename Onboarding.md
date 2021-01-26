@@ -11,6 +11,7 @@ Celem tej strony jest zebranie wiedzy, która może nie być oczywista dla nowyc
 - [ ] Załóż konto w [naszym kalendarzu](https://wiki.hs-ldz.pl/Wsp%C3%B3%C5%82dzielony-kalendarz-i-lista-kontakt%C3%B3w)
 - [ ] Załóż konto na [forum](https://forum.hs-ldz.pl)
 - [ ] Załóż konto na [padzie](https://pad.hs-ldz.pl)
+- [ ] Załóż konto na [Trello](https://trello.com/b/zPqprwEs/hs%C5%82-todo)
 
 ### Już w spejsie
 
