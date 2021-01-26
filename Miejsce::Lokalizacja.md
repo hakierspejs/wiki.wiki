@@ -94,7 +94,7 @@ Za rogiem, na Żeromskiego, niemal na wprost rynku, jest lokal z kebabem – pod
 W Spejsie jest ulotka Zahira. Jesteśmy w zasięgu dowozów.
 
 ## Chińczyk
-Ha-long za rogiem na Żeromskiego
+Ha-long za rogiem na Żeromskiego.
 
 ## Pizza
 W Spejsie jest ulotka Biesiadowa. Jesteśmy w zasięgu dowozów.
