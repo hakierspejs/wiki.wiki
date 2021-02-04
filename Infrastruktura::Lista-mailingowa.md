@@ -5,6 +5,6 @@
 
 **Koszty:** 0
 
-**Migracja:** stoi na Pipermail 0.09 hostowane przez Hackerspace Warszawa. W razie czego można zrobić dumpy .txt całych archiwów, ale adres listy musiałby się zmienić. Możliwy eksport listy osób zasubskrybowanych.
+**Migracja:** stoi na Mailman+Hyperkitty hostowane przez Hackerspace Warszawa. W razie czego można zrobić dumpy .txt całych archiwów, ale adres listy musiałby się zmienić. Możliwy eksport listy osób zasubskrybowanych.
 
 **Kto kontroluje:** @d33tah, @q3k
