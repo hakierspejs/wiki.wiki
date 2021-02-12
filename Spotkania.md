@@ -9,6 +9,7 @@ Poniżej lista padów ze spotkań:
 ## Luty
 
 [2 lutego 2021](https://pad.hs-ldz.pl/gk1v8SjSQDev3KMaZ1bCXw) – zdalnie (Mumbel)
+
 [12 lutego 2021](https://pad.hs-ldz.pl/bCLAPMDPQyebqTsmiYxSFQ) – zdalnie (Mumbel)
 
 ## Styczeń
