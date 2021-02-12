@@ -6,6 +6,11 @@ Na każdym spotkaniu staramy się prowadzić notatki, w których zebrane są lu�
 
 Poniżej lista padów ze spotkań:
 
+## Luty
+
+[2 lutego 2021](https://pad.hs-ldz.pl/gk1v8SjSQDev3KMaZ1bCXw) – zdalnie (Mumbel)
+[12 lutego 2021](https://pad.hs-ldz.pl/bCLAPMDPQyebqTsmiYxSFQ) – zdalnie (Mumbel)
+
 ## Styczeń
 
 [5 stycznia 2021](https://pad.hs-ldz.pl/WxQvpVTvSIW7taC56_9BkQ) – zdalnie (Mumbel)
