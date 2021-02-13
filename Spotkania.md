@@ -12,6 +12,8 @@ Poniżej lista padów ze spotkań:
 
 [12 lutego 2021](https://pad.hs-ldz.pl/bCLAPMDPQyebqTsmiYxSFQ) – zdalnie (Mumbel)
 
+[13 lutego 2021](https://pad.hs-ldz.pl/yoZVVV0sQ9aAM3ZerkumSQ) - w siedzibie (hacksobota)
+
 ## Styczeń
 
 [5 stycznia 2021](https://pad.hs-ldz.pl/WxQvpVTvSIW7taC56_9BkQ) – zdalnie (Mumbel)
