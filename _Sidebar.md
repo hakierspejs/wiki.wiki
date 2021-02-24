@@ -15,6 +15,7 @@
     * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
     * [[WC]]
     * [[Wodociągi]]
+    * [[Energetyka]]
     * [[Reklama]]
     * [[Rozwiązywanie problemów]]
   * [[Kontakt]]
