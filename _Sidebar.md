@@ -16,6 +16,7 @@
     * [[WC]]
     * [[Wodociągi]]
     * [[Reklama]]
+    * [[Rozwiązywanie problemów]]
   * [[Kontakt]]
   * [[Onboarding]]
   * [[Współdzielony kalendarz i lista kontaktów]]
