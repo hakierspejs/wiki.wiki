@@ -26,6 +26,7 @@
   * [[Lokalizacja|Miejsce::Lokalizacja]]
   * [[Wizja|Miejsce::Wizja]]
   * [[Wynajem|Miejsce::Wynajem]]
+    * [[Lokale miejskie]]
   * [[Wyposażenie|Miejsce::Wyposażenie]]
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
