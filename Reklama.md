@@ -1,9 +1,5 @@
 ## Identyfikacja wizualna HSŁ - inspiracje
 
-***
-Przemigrowano z pada https://pad.hs-ldz.pl/IGdaWhMfQNKRAWiQfkGkkw
-***
-
 ### Tematy
 
 #### Terminal
@@ -97,3 +93,6 @@ https://sha2017.org/design/
 
 ![](https://matrix.hackerspace.pl/_matrix/media/r0/download/hackerspace.pl/DEJkwQDFKhGpfDRggsniFoTy)
 
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/IGdaWhMfQNKRAWiQfkGkkw. Znajdziesz tam historię edycji sprzed migracji.
+***
