@@ -238,3 +238,7 @@ for _, k in candidates:
 ## Łódź Broniewskiego 1A 
  * Stowarzyszenie Rodzin Katolickich Archidiecezji Łódzkiej [134190]
  * Stowarzyszenie Katolickich Ośrodków Adopcyjnych [682841]
+
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/eGNGJ16sQMOij4Kgs07jqA. Znajdziesz tam historię edycji sprzed migracji.
+***
