@@ -27,11 +27,11 @@
   * [[Lokalizacja|Miejsce::Lokalizacja]]
   * [[Wizja|Miejsce::Wizja]]
   * [[Wynajem|Miejsce::Wynajem]]
-    * [[Lokale miejskie]]
+    * [[Lokale miejskie|Miejsce::Wynajem::Lokale miejskie]]
   * [[Wyposażenie|Miejsce::Wyposażenie]]
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
-    * [[Inwentaryzacja monitorów]]
+    * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
 
 * [[Projekty]]
 
