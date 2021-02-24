@@ -9,9 +9,9 @@ kpc zrobił potężny research na temat lokali miejskich. Są to lokale dostępn
 * Lokale przetargowe (jako organizacja typu NGO nie musimy brać udziału w przetargu, możemy złożyć wniosek o wyłączenie, który jest potem opiniowany przez radnych):
   * [Lista lokali, jakie były wystawione do ostatniego przetargu](http://www.zlm.lodz.pl/bip/pliki2020/LU_GM_KONKURS_20200527_wykaz_lokali.pdf)
   * [Lista lokali, które zostały w tym przetargu wynajęte](http://www.zlm.lodz.pl/bip/pliki2020/LU_GM_KONKURS_20200527_wyniki.pdf) (a więc nie są dostępne)
-* [Korespondencja kpc z urzędami (wymaga zalogowania)](https://pad.hs-ldz.pl/NLwBiwBKSiaca0GA9ey2gQ)
+* [Korespondencja kpc z urzędami (wymaga zalogowania)](https://github.com/hakierspejs/wiki-priv/blob/main/korespondencja-uml-lokal.md)
 
-* **[[Lista lokali miejskich, w temacie których wypadałoby się skontaktować i porozmawiać z ich zarządcami (urzędnikami)|Lokale miejskie]]** + kontakty do tych urzędników (wymaga zalogowania)
+* **[[Lista lokali miejskich, w temacie których wypadałoby się skontaktować i porozmawiać z ich zarządcami (urzędnikami)|Miejsce::Wynajem::Lokale miejskie]]** + kontakty do tych urzędników (wymaga zalogowania)
   * Ważne kwestie:
     * Opłaty poza czynszem (prąd, woda, gaz, ogrzewanie, śmieci, szambo, opłata za administrowanie częścią wspólną nieruchomości!)
     * Co wolno nam robić z lokalem (przeróbki), czy można założyć elektrozamek
