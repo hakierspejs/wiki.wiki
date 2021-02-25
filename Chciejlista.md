@@ -22,8 +22,6 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 	- pytanie, co wymyślić... raczej nie chcemy takiej małej tandetnej jak do domu do przyczepienia do monitora; z drugiej strony -- takie profesjonalne przeznaczone do salek w biurach to koszt rzędu 1000 zł... przydałby się też chyba obiektyw typu "rybie oko", by było lepiej widać, co się dzieje dookoła w Spejsie
 8. Okulary VR ~d33tah
     - takie "nice to have" - argumentacja jest taka, że to jest typ rzeczy która może nam kogoś przyciągnąć, plus zwykle człowiek chętnie by się tym pobawił ale cebula boli bo wiadomo że po jakimś czasie to się znudzi
-9. adapter usb -> LPT ~d33tah
-    - kpc kupił drukarkę, ale nie mamy jak z nią gadać. taki adapter by to ułatwił. 
 10. licznik z możliwością automatycznego monitorowania prądu ~d33tah
 11. air blower ~kpc
 	- istnieją np. takie wynalazki: https://archiwum.allegro.pl/oferta/it-dusters-compucleaner-xpert-staubgeblse-i7621753264.html -- może znalazłby się coś tańszego
