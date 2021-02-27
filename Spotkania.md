@@ -16,6 +16,8 @@ Poniżej lista padów ze spotkań:
 
 [16 lutego 2021](https://pad.hs-ldz.pl/dT4w8bwNQzGvbqxuxVSl9g) – zdalnie (Mumbel)
 
+[27 lutego 2021](https://pad.hskrk.pl/p/hsldz-spotkanie-alxd) – zdalnie (Jitsi), gość specjalny: alxd
+
 ## Styczeń
 
 [5 stycznia 2021](https://pad.hs-ldz.pl/WxQvpVTvSIW7taC56_9BkQ) – zdalnie (Mumbel)
