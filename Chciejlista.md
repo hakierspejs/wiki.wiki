@@ -30,7 +30,7 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 	- tanią alternatywą może być stary odkurzacz typu "jamnik" z funkcją nadmuchu powietrza
 12. WATOMIERZ ~kpc
 	- taki przenośny, żeby można było weryfikować pobór prądu konkretnych urządzeń
-13. Kable HDMI ~d33tah
+13. Kable HDMI ~d33tah i inne ~kpc
     - im więcej tym lepiej, mamy sporo monitorów w spejsie
 
 ## Łączność
