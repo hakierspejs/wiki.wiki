@@ -97,5 +97,6 @@ Zjedź z ronda.
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/1yTcKE_LQEW_CyNWsWu3fA ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/1yTcKE_LQEW_CyNWsWu3fA. Znajdziesz tam historię edycji sprzed migracji.
+***

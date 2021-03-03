@@ -41,5 +41,6 @@ olewales: jeszcze jest opcja z servo
 propozycja: dorobimy najprostszy z tych kluczy i tylko on będzie używany. w razie czego revoke jest tani, a kupimy czas na zrobienie tego dobrze
 
 dyskusja nt threat modelu
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Tnfgv0KQQWaJX3Drg-5UAw ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/Tnfgv0KQQWaJX3Drg-5UAw. Znajdziesz tam historię edycji sprzed migracji.
+***

@@ -93,5 +93,6 @@ also, założyć folię matową
 ## Blade'y
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/dwHW7lm2QUmx8iGG2GUFzg ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/dwHW7lm2QUmx8iGG2GUFzg. Znajdziesz tam historię edycji sprzed migracji.
+***

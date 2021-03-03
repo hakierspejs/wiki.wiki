@@ -51,5 +51,6 @@ https://liquorix.net/
 https://stackoverflow.com/questions/28550679/what-is-the-difference-between-lateral-and-a-subquery-in-postgresql
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/DITkB92VSpa16GA4my0r7w ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/DITkB92VSpa16GA4my0r7w. Znajdziesz tam historię edycji sprzed migracji.
+***

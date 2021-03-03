@@ -220,5 +220,6 @@ https://en.wikipedia.org/wiki/Humans_(TV_series)
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/FobGsp3iSjKcvK2VSxIOGQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/FobGsp3iSjKcvK2VSxIOGQ. Znajdziesz tam historię edycji sprzed migracji.
+***

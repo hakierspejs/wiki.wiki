@@ -166,5 +166,6 @@ https://github.com/hakierspejs/asciinema_player_with_audio
 
 ------------------------
 dzięki za entery ~kpc
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/RYMrtIMvTMGUgQX4qrDvyg ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/RYMrtIMvTMGUgQX4qrDvyg. Znajdziesz tam historię edycji sprzed migracji.
+***

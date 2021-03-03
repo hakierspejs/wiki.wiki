@@ -81,5 +81,6 @@ Jak wyciągać z Facebooka liczbę lajków bez loginwalla?
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/hP7cWLlzRWW8gNAEYjU_gQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/hP7cWLlzRWW8gNAEYjU_gQ. Znajdziesz tam historię edycji sprzed migracji.
+***

@@ -60,5 +60,6 @@ https://meet.jit.si/rentchan_hardcore_meeting_please_come_here
 >> 
 ## Battle of Wesnoth
 Czarni zostali wyeliminowani, czerwoni prawie. Gra się zawiesiła na ruchu niebieskich. ~kpc
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/xWzuTOyhTeKRUlzkbe-lhA ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/xWzuTOyhTeKRUlzkbe-lhA. Znajdziesz tam historię edycji sprzed migracji.
+***

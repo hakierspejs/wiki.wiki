@@ -90,5 +90,6 @@ olewales: podzielić pytania na prawnicze i organizacyjne
 ## Projekt "kto jest w spejsie"
 
 Beka ze złodziejki
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Wz7J6KkaSWSBq_xBAGIILg ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/Wz7J6KkaSWSBq_xBAGIILg. Znajdziesz tam historię edycji sprzed migracji.
+***

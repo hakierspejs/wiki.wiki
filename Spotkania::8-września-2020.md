@@ -141,5 +141,6 @@ Chipset dostępny w tunerach DVB-T na USB do komputera, dzięki któremu można 
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Ytyx1Z5aQYCIqoWmeAXlfA ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/Ytyx1Z5aQYCIqoWmeAXlfA. Znajdziesz tam historię edycji sprzed migracji.
+***

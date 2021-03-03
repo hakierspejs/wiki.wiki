@@ -69,5 +69,6 @@ Polecam książkę: https://helion.pl/ksiazki/splatana-siec-przewodnik-po-bezpie
 ## q3k zaklepał timeslot: sobota, 9 maja o 18
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/eXJcEioMQdiL3J8eKnJPjA ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/eXJcEioMQdiL3J8eKnJPjA. Znajdziesz tam historię edycji sprzed migracji.
+***

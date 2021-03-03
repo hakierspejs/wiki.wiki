@@ -112,5 +112,6 @@ Cisza w eterze
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Zse2cj0kTxaB59X3GHyllw ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/Zse2cj0kTxaB59X3GHyllw. Znajdziesz tam historię edycji sprzed migracji.
+***

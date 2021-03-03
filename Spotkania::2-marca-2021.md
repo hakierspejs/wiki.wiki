@@ -53,5 +53,6 @@ https://pad.hs-ldz.pl/yUPa9d1AQz2k4Qo_1X4s1Q?edit
 Podpisane,
 
 Osoby obecne dziś na spotorgu
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/ngT4EU7qT_65_7dXOp-5pA ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/ngT4EU7qT_65_7dXOp-5pA. Znajdziesz tam historię edycji sprzed migracji.
+***

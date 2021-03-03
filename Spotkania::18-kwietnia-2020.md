@@ -126,5 +126,6 @@ Git jest, Python jest.
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/bSAx1vb-SIuy8ITXu9tdRQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/bSAx1vb-SIuy8ITXu9tdRQ. Znajdziesz tam historię edycji sprzed migracji.
+***

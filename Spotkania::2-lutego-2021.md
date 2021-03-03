@@ -41,5 +41,6 @@ BluRaf: 3 Delle, 1 Samsung, 1 e-machines
 4. Ogłosić następnego spotorga
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/gk1v8SjSQDev3KMaZ1bCXw ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/gk1v8SjSQDev3KMaZ1bCXw. Znajdziesz tam historię edycji sprzed migracji.
+***

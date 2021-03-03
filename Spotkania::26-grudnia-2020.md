@@ -32,5 +32,6 @@
 - Fujitsu poległo, padło i nie wstaje, BIOS generuje tylko jakiś akustyczny sygnał błędu poprzez PC speaker
 	- trzeba odczytać, co to za błąd, ewentualnie ogarnąć skądś inny RAM i sprawdzić, czy podmiana nie pomoże
 - pfSense został ustawiony tak, by nazwy, pod którymi rejestruja sie hosty w DHCP, resolve'ował w DNS-ie
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/_Dn2piHkRsejKPrkBbRAbQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/_Dn2piHkRsejKPrkBbRAbQ. Znajdziesz tam historię edycji sprzed migracji.
+***

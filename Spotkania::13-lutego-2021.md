@@ -42,5 +42,6 @@
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/yoZVVV0sQ9aAM3ZerkumSQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/yoZVVV0sQ9aAM3ZerkumSQ. Znajdziesz tam historię edycji sprzed migracji.
+***

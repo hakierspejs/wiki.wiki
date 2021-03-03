@@ -133,5 +133,6 @@ asyncio.run(main())
 ```
 
 ## Śpiewanie barki
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/5MhNsEmsQTqIIP3307563g ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/5MhNsEmsQTqIIP3307563g. Znajdziesz tam historię edycji sprzed migracji.
+***

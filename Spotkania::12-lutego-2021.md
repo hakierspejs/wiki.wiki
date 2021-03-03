@@ -126,5 +126,6 @@ unconference ? : przedyskutować, o czym w ogóle chcemy mówić ?
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/bCLAPMDPQyebqTsmiYxSFQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/bCLAPMDPQyebqTsmiYxSFQ. Znajdziesz tam historię edycji sprzed migracji.
+***

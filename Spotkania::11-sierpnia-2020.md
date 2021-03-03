@@ -69,5 +69,6 @@ Beniamin:
 https://bilet.intercity.pl/eic_js/okz_module.js
 
 https://bilet.intercity.pl/eic_js/zakup_biletu_plugin.js
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/mxE5-jwrTxuUoSDfCiTHuQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/mxE5-jwrTxuUoSDfCiTHuQ. Znajdziesz tam historię edycji sprzed migracji.
+***

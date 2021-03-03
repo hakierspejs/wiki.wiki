@@ -169,5 +169,6 @@ Minusy:
 - w sumie kapitalistyczny świat tak czy inaczej działa na takiej zasadzie, że kto ma kasę, ten ma władzę; zawsze można wykupić czyjś głos
 - jest skomplikowane
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/3ngRbgy0QyemiodLYQOmZQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/3ngRbgy0QyemiodLYQOmZQ. Znajdziesz tam historię edycji sprzed migracji.
+***

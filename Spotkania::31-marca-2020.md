@@ -386,5 +386,6 @@ Jak działają mainframe'y i do czego służą
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/BNDBoOqfT_-dnLAbjOCqwQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/BNDBoOqfT_-dnLAbjOCqwQ. Znajdziesz tam historię edycji sprzed migracji.
+***

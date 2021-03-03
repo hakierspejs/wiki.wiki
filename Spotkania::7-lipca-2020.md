@@ -68,5 +68,6 @@ https://clojurescript.org/
 ## Bycie modem na Vchanie daje dostęp do archiwów Watykanu
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/867NnD78RG-x0APWHse31w ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/867NnD78RG-x0APWHse31w. Znajdziesz tam historię edycji sprzed migracji.
+***

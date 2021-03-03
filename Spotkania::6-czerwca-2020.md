@@ -29,5 +29,6 @@ Dobrze wziąć krem z filtrem i czapkę - przez większość czasu słoneczko da
 Sporo osób nie wzięło nic do jedzenia. Podkreślić, żeby następnym razem wzięli.
 
 # 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/z8TvQJt-RxKjeMObk_7zxw ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/z8TvQJt-RxKjeMObk_7zxw. Znajdziesz tam historię edycji sprzed migracji.
+***

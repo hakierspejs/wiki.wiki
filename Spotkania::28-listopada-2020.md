@@ -54,5 +54,6 @@ Co jest zrobione:
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/T69SWKOfTDGicBo9S_9e9Q ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/T69SWKOfTDGicBo9S_9e9Q. Znajdziesz tam historię edycji sprzed migracji.
+***

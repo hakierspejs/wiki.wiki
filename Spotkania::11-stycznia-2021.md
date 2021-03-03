@@ -22,5 +22,6 @@ Co zrobiono
 	* PROBLEM: rzutnik MUSI stać lub wisieć blisko ściany – ze względu na swoją specyfikę i przystosowanie do takiej pracy (wyświetlanie obrazu nie na wprost od obiektywu, lecz lekko w górę), inaczej obraz jest wyświetlany na suficie i nie bardzo jest jak cokolwiek z tym zrobić
 	* próbowaliśmy bawić się korekcją trapezową (keystone), ale to na dłuższą metę nie pomaga
 	* przetestowano skrypt Jacka do obsługi rzutnika – robi robotę
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/cHnpTqcKREyNJrLi4TxUdQ ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/cHnpTqcKREyNJrLi4TxUdQ. Znajdziesz tam historię edycji sprzed migracji.
+***

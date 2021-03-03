@@ -193,5 +193,6 @@ nowy zacznę dziś łów
 
 
 
-
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/5eHe0DfxT6mqVVeI7TzayA ; data odczytu (R/M/D): 2021-03-03__
+***
+Przemigrowano z pada https://pad.hs-ldz.pl/5eHe0DfxT6mqVVeI7TzayA. Znajdziesz tam historię edycji sprzed migracji.
+***
