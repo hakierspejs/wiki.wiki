@@ -91,4 +91,4 @@ olewales: podzielić pytania na prawnicze i organizacyjne
 
 Beka ze złodziejki
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Wz7J6KkaSWSBq_xBAGIILg ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Wz7J6KkaSWSBq_xBAGIILg ; data odczytu (R/M/D): 2021-03-03__

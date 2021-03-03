@@ -88,4 +88,4 @@ Co jest włączone 24h/dobę:
 
 Olewales: blejdy mają average power 200W, czyli ~4zł dziennie (120zł miesięcznie)
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/W021vXQoQh6vivtJ680KWg ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/W021vXQoQh6vivtJ680KWg ; data odczytu (R/M/D): 2021-03-03__

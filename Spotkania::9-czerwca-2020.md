@@ -140,4 +140,4 @@ Balet z infrastruktury: https://www.youtube.com/watch?v=bjERnGQiJfg
 
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/L7naXTGsS0qLNB3PFFpOcw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/L7naXTGsS0qLNB3PFFpOcw ; data odczytu (R/M/D): 2021-03-03__

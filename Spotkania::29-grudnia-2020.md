@@ -49,4 +49,4 @@ Kujawek: mail informacyjny, co warto przejrzeć
 
 Dyskusja była nt tego w jaki sposób podjęta byłaby decyzja o kupnie głowicy do drukarki 3D, gdyby trzeba było to zrobić szybko. Temat ostatecznie nie został nawet do porządnie rozkręcony :"P
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/J-nhHRs_SWCaziWlwwYzLw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/J-nhHRs_SWCaziWlwwYzLw ; data odczytu (R/M/D): 2021-03-03__

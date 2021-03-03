@@ -42,4 +42,4 @@ propozycja: dorobimy najprostszy z tych kluczy i tylko on będzie używany. w ra
 
 dyskusja nt threat modelu
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Tnfgv0KQQWaJX3Drg-5UAw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Tnfgv0KQQWaJX3Drg-5UAw ; data odczytu (R/M/D): 2021-03-03__

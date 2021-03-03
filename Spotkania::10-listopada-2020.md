@@ -94,4 +94,4 @@ also, założyć folię matową
 
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/dwHW7lm2QUmx8iGG2GUFzg ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/dwHW7lm2QUmx8iGG2GUFzg ; data odczytu (R/M/D): 2021-03-03__

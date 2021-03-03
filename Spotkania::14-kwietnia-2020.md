@@ -140,4 +140,4 @@ pi@raspberrypi:~ $
 
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/SmR-JF0QTNKagijU7v3PoA ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/SmR-JF0QTNKagijU7v3PoA ; data odczytu (R/M/D): 2021-03-03__

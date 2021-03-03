@@ -13,4 +13,4 @@
 10. HS-Krk sprezentował nam drabinę – odpowiednią do wysokości sufitu w głównym pomieszczeniu
 11. Nuke zasilikonował szpary w oknie; zaproponował też zasilikonowanie tych drzwi od frontu, ale na razie od tego odstąpiliśmy z uwagi na to, że prawdopodobnie będą jeszcze nimi wnoszone szersze rzeczy
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/LsN5TwRGQce7M6WyzFLrsg ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/LsN5TwRGQce7M6WyzFLrsg ; data odczytu (R/M/D): 2021-03-03__

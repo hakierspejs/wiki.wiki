@@ -26,4 +26,4 @@ https://github.com/hakierspejs/wiki/tree/master/spotkania/2020/maj/04
 
 ## Rozmowa o gamedevie
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/wVVTLdxNQ4e9yhm6l-SKgg ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/wVVTLdxNQ4e9yhm6l-SKgg ; data odczytu (R/M/D): 2021-03-03__

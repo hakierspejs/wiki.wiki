@@ -30,4 +30,4 @@ Sporo osób nie wzięło nic do jedzenia. Podkreślić, żeby następnym razem w
 
 # 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/z8TvQJt-RxKjeMObk_7zxw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/z8TvQJt-RxKjeMObk_7zxw ; data odczytu (R/M/D): 2021-03-03__

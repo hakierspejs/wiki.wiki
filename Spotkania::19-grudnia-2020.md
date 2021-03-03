@@ -23,4 +23,4 @@
 * Nuke, Kujaw i Kacper Szmigiel podpisali papiery do rejestracji stowarzyszenia
 * udało się zdeplojować blejda
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/7sPycAaJQraDjN55DcNlhw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/7sPycAaJQraDjN55DcNlhw ; data odczytu (R/M/D): 2021-03-03__

@@ -41,4 +41,4 @@ https://github.com/hackerspace-silesia/statut/tree/master/Rejestracja
 
 Farba zaschnęła przy liczniku - Aleksemu udało się wyciąć tyle, żeby móc go znowu odczytać.
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/JqgGWJCTRXyhSHkZy97ReQ ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/JqgGWJCTRXyhSHkZy97ReQ ; data odczytu (R/M/D): 2021-03-03__

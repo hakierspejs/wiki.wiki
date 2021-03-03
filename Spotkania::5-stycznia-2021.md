@@ -37,4 +37,4 @@ https://forum.hs-ldz.pl/t/budzet-na-najblizszy-miesiac/148/23
 
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/WxQvpVTvSIW7taC56_9BkQ ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/WxQvpVTvSIW7taC56_9BkQ ; data odczytu (R/M/D): 2021-03-03__

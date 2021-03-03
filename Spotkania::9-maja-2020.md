@@ -202,4 +202,4 @@ pomysły:
 
 https://t.me/hakierspejs/25355
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/HaE6ojkOQQW1kBRoI6Ikzw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/HaE6ojkOQQW1kBRoI6Ikzw ; data odczytu (R/M/D): 2021-03-03__

@@ -81,4 +81,4 @@ https://pad.hs-ldz.pl/zJTFVOuMSLCqr8MAXqGnjQ#
 
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/upuw-gnsS9O8MQ5ZRu0bYw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/upuw-gnsS9O8MQ5ZRu0bYw ; data odczytu (R/M/D): 2021-03-03__

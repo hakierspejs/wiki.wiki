@@ -132,4 +132,4 @@ Nuke zgłosił kandydaturę swoją oraz nominował Bella. Zduniak zgłosił swo
 
 Bell: przydadzą nam się jeszcze dwie osoby do zarządu
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Ly30uVtrT4Oqclj3G37DMw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/Ly30uVtrT4Oqclj3G37DMw ; data odczytu (R/M/D): 2021-03-03__

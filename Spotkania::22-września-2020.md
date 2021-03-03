@@ -146,4 +146,4 @@ Rule of thumb: nie pytać tylko 1 osoby.
 
 olewales: fajnie byłoby się przygotować do następnego spotkania statutowego
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/6wZMv-GoQ565rljTSEutrg ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/6wZMv-GoQ565rljTSEutrg ; data odczytu (R/M/D): 2021-03-03__

@@ -39,4 +39,4 @@ akc elektroniczne 2x 7,80 = wtyczki Jack do kabli głośnikowych
 akc elektroniczne 4x 1,20 = wtyczki DB-9 lub obudowy do nich
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/U-wbSoROQKmT6PrpRyPdcg ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/U-wbSoROQKmT6PrpRyPdcg ; data odczytu (R/M/D): 2021-03-03__

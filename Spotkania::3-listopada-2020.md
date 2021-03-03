@@ -78,4 +78,4 @@ Czy usługa ma być dostępna zdalnie?
 
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/AJu9R_TLTT6ZVT-60OmBIA ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/AJu9R_TLTT6ZVT-60OmBIA ; data odczytu (R/M/D): 2021-03-03__

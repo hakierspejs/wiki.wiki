@@ -57,4 +57,4 @@ Typeshed https://github.com/python/typeshed
 
 cośtam cośtam: https://github.com/hakierspejs/sftmumblebot/tree/rewrite
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/3jFOIuccSrOMtcjct5mLOw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/3jFOIuccSrOMtcjct5mLOw ; data odczytu (R/M/D): 2021-03-03__

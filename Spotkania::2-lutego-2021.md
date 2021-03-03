@@ -42,4 +42,4 @@ BluRaf: 3 Delle, 1 Samsung, 1 e-machines
 
 
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/gk1v8SjSQDev3KMaZ1bCXw ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/gk1v8SjSQDev3KMaZ1bCXw ; data odczytu (R/M/D): 2021-03-03__

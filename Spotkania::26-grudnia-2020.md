@@ -33,4 +33,4 @@
 	- trzeba odczytać, co to za błąd, ewentualnie ogarnąć skądś inny RAM i sprawdzić, czy podmiana nie pomoże
 - pfSense został ustawiony tak, by nazwy, pod którymi rejestruja sie hosty w DHCP, resolve'ował w DNS-ie
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/_Dn2piHkRsejKPrkBbRAbQ ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/_Dn2piHkRsejKPrkBbRAbQ ; data odczytu (R/M/D): 2021-03-03__

@@ -54,4 +54,4 @@ Podpisane,
 
 Osoby obecne dziś na spotorgu
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/ngT4EU7qT_65_7dXOp-5pA ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/ngT4EU7qT_65_7dXOp-5pA ; data odczytu (R/M/D): 2021-03-03__

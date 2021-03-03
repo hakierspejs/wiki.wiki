@@ -23,4 +23,4 @@ Co zrobiono
 	* próbowaliśmy bawić się korekcją trapezową (keystone), ale to na dłuższą metę nie pomaga
 	* przetestowano skrypt Jacka do obsługi rzutnika – robi robotę
 
-__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/cHnpTqcKREyNJrLi4TxUdQ ; data odczytu (R/M/D): 2021-03-03
+__Ta strona została wygenerowana automatycznie w oparciu o adres URL: https://pad.hs-ldz.pl/cHnpTqcKREyNJrLi4TxUdQ ; data odczytu (R/M/D): 2021-03-03__
