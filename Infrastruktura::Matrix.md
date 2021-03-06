@@ -21,7 +21,7 @@
 
 ## hs-ldz-spacerspejs:hackerspace.pl
 
-**Opis/zastosowanie:** Kanał Matrix zmostkowany z kanałem t.me/hakierspejs_spacerspejs na Telegramie. Dołączyć można [tutaj](https://matrix.to/#/#hs-ldz-spacerspejs:hackerspace.pl)
+**Opis/zastosowanie:** Dla amatorów spacerów zarówno w naturze, jak i po mieście. Kanał Matrix zmostkowany z kanałem t.me/hakierspejs_spacerspejs na Telegramie. Dołączyć można [tutaj](https://matrix.to/#/#hs-ldz-spacerspejs:hackerspace.pl). 
 
 **Koszty:** 0 zł / miesiąc
 
