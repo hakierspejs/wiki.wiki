@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/hakierspejs/wiki/master/media-w-wiki/hakierspejs.png" width="120px" align="right" />
 
-Jesteśmy hackerspace'em w Łodzi. Istniejemy od 15 stycznia 2020 r. (data pierwszego spotkania). Robimy projekty. Nasza aktywność on-line skupia się na [[Telegramie|Infrastruktura#Telegram]], [[Matrixie|Infrastruktura#Matrix]] oraz [[IRC-u|Infrastruktura#IRC]]. Spotkania odbywały się w [[Opusie|Spotkania#OPUS]] (off-line), w chwili obecnej jesteśmy w trakcie tworzenia własnej utopijnej przestrzeni przy ulicy [[Zielonej 30|Miejsce::Miejsce]]. Od czasu do czasu spotkania odbywają się również na [[Mumble|Infrastruktura::Mumble]].
+Jesteśmy hackerspace'em w Łodzi. Istniejemy od 15 stycznia 2020 r. (data pierwszego spotkania). Robimy projekty. Nasza aktywność on-line skupia się na [[Telegramie|Infrastruktura#Telegram]], [[Matrixie|Infrastruktura#Matrix]] oraz [[IRC-u|Infrastruktura#IRC]]. Mamy siedzibę  przy ulicy [[Zielonej 30|Miejsce::Miejsce]]. Z powodu covidu większość postań odbywa się online najczęściej na [[Mumble|Infrastruktura::Mumble]]. Sprawd  [Meetup](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/)
 
 Hakierspejs – spis treści
 =========================
