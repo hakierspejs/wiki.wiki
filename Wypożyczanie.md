@@ -1,4 +1,4 @@
-# Reguły wypożyczania rzeczy HSŁ
+## Reguły wypożyczania rzeczy HSŁ
 
 Z założenia, sprzęt w siedzibie przeznaczony jest głównie do używania w spejsie. W praktyce, wiele rzeczy większość czasu leży nieużywanych i/lub przydaje się tylko w rzadkich sytuacjach (np. wałek do malowania ścian). Dlatego wypożyczanie rzeczy w spejsie jest możliwe, ALE należy trzymać się następujących reguł:
 
