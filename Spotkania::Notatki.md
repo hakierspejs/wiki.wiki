@@ -1,0 +1,33 @@
+Na każdym spotkaniu staramy się prowadzić notatki, w których zebrane są luźne myśli uczestników, pomysły i plany na przyszłe spotkania.
+
+Oto lista notatek, które powstały w 2021 roku:
+
+## Marzec
+
+[[2 marca 2021|Spotkania::2-marca-2021]] <sup>([pad](https://pad.hs-ldz.pl/ngT4EU7qT_65_7dXOp-5pA))</sup> - zdalnie (Mumbel)
+
+## Luty
+
+[[2 lutego 2021|Spotkania::2-lutego-2021]] <sup>([pad](https://pad.hs-ldz.pl/gk1v8SjSQDev3KMaZ1bCXw))</sup> - zdalnie (Mumbel)
+
+[[12 lutego 2021|Spotkania::12-lutego-2021]] <sup>([pad](https://pad.hs-ldz.pl/bCLAPMDPQyebqTsmiYxSFQ))</sup> - zdalnie (Mumbel)
+
+[[13 lutego 2021|Spotkania::13-lutego-2021]] <sup>([pad](https://pad.hs-ldz.pl/yoZVVV0sQ9aAM3ZerkumSQ))</sup> - w siedzibie (hacksobota)
+
+[[16 lutego 2021|Spotkania::16-lutego-2021]] <sup>([pad](https://pad.hs-ldz.pl/dT4w8bwNQzGvbqxuxVSl9g))</sup> - zdalnie (Mumbel)
+
+[[27 lutego 2021|Spotkania::26 lutego 2021]] <sup>([pad](https://pad.hskrk.pl/p/hsldz-spotkanie-alxd))</sup> – zdalnie (Jitsi), gość specjalny: alxd
+
+## Styczeń
+
+[[5 stycznia 2021|Spotkania::5-stycznia-2021]] <sup>([pad](https://pad.hs-ldz.pl/WxQvpVTvSIW7taC56_9BkQ))</sup> - zdalnie (Mumbel)
+
+[[11 stycznia 2021|Spotkania::11-stycznia-2021]] <sup>([pad](https://pad.hs-ldz.pl/cHnpTqcKREyNJrLi4TxUdQ))</sup> - w siedzibie (hacksobota w poniedziałek)
+
+[[12 stycznia 2021|Spotkania::12-stycznia-2021]] <sup>([pad](https://pad.hs-ldz.pl/W021vXQoQh6vivtJ680KWg))</sup> - zdalnie (Mumbel)
+
+[[19 stycznia 2021|Spotkania::19-stycznia-2021]] <sup>([pad](https://pad.hs-ldz.pl/hP7cWLlzRWW8gNAEYjU_gQ))</sup> - zdalnie (Mumbel)
+
+## Ubiegłe lata
+
+[[Lista notatek z 2020|Spotkania::Notatki::2020]]
