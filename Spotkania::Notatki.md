@@ -8,7 +8,7 @@ Oto lista notatek, które powstały w 2021 roku:
 
 12 marca 2021 <sup>(pad)</sup> – zdalnie (Mumbel)
 
-16 marca 2021 <sup>([pad](https://pad.hs-ldz.pl/yUPa9d1AQz2k4Qo_1X4s1Q)</sup> – zdalnie (Mumbel)
+16 marca 2021 <sup>([pad](https://pad.hs-ldz.pl/yUPa9d1AQz2k4Qo_1X4s1Q))</sup> – zdalnie (Mumbel)
 
 ## Luty
 
