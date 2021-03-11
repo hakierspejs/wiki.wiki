@@ -1,13 +1,13 @@
-# Spotkanie typu hacksobota HSŁ – 13 lutego 2021 r.
+## Spotkanie typu hacksobota HSŁ – 13 lutego 2021 r.
 
-## Obecni
+### Obecni
 
 1. TadeusTad
 2. kpc
 3. BluRaf
 4. kujaw
 
-## Agenda
+### Agenda
 
 1. Udało się namierzyć problem z zasilaniem oświetlenia
 	- włącznik oświetlenia był uszkodzony i w nim źle łączyło
