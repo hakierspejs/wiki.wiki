@@ -1,6 +1,6 @@
-# Spotkanie organizacyjne HSŁ – 2 lutego 2020 r.
+## Spotkanie organizacyjne HSŁ – 2 lutego 2020 r.
 
-## Obecni
+### Obecni
 
 1. d33tah
 2. kpc
@@ -10,7 +10,7 @@
 6. A_cytP450
 7. Keijo
 
-## Agenda
+### Agenda
 
 1. W spejsie pojawiło się dużo monitorów.
 	1. Pozbawione są nóg – nogi się pojawią, czy też musimy sami sobie coś zorganizować (część z tych monitorów wydaje się być kompatybilnych ze standardem VESA, ale nie wszystkie)?
@@ -25,7 +25,7 @@
 	~kpc
 2. Kwestia dysków: jakie bierzemy?
 
-## Monitory
+### Monitory
 
 Wszystkie są 4x3
 
@@ -33,7 +33,7 @@ kpc: jeden fajny, jeden miał DVI,
 
 BluRaf: 3 Delle, 1 Samsung, 1 e-machines
 
-## Action items:
+### Action items:
 
 1. Ogłosić na liście mailingowej, że polujemy na kable HDMI/DVI/VGA albo przejściówki
 2. Ogłosić plan kupna MX500 500GB (rezerwacja 500-600zł).
