@@ -20,11 +20,11 @@
   * Patronite (Czy ściąga jakiś haracz?)
     
 * Siedziba - 3 etapy zdobycia odpowiedniej siedziby
-  * 1. Znalezienie linków (olx, inny portal)
-  * 2. Sprawdzenie linków. Czy cena jest aktualna? Czy warunki są ok?
-  * 2a. Grupowy call do pani Jadzi z oferty
-  * 3. Obejrzenie tego na żywo.
-  * 4. Decyzja?
+  * (1) Znalezienie linków (olx, inny portal)
+  * (2) Sprawdzenie linków. Czy cena jest aktualna? Czy warunki są ok?
+  * (2a) Grupowy call do pani Jadzi z oferty
+  * (3) Obejrzenie tego na żywo.
+  * (4) Decyzja?
 
   * Biuro? Mieszkanie? Piwnica? rodzaj lokalu
     * Piwnice mogą być wilgotne, więć trzeba uważać.
