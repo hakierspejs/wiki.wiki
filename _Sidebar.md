@@ -20,7 +20,7 @@
     * [[Reklama]]
     * [[Rozwiązywanie problemów]]
     * [[Współdzielony kalendarz i lista kontaktów]]
-  * [[Kontakt]]
+  * [[Kanały komunikacji]]
   * [[Wypożyczanie]]
   * [[Onboarding]]
 
