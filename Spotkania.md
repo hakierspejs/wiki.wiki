@@ -20,7 +20,7 @@ Poniżej lista padów ze spotkań:
 
 [[16 lutego 2021|Spotkania::16-lutego-2021]] <sup>([pad](https://pad.hs-ldz.pl/dT4w8bwNQzGvbqxuxVSl9g))</sup> - zdalnie (Mumbel)
 
-[27 lutego 2021](https://pad.hskrk.pl/p/hsldz-spotkanie-alxd) – zdalnie (Jitsi), gość specjalny: alxd
+[[27 lutego 2021|Spotkania::26 lutego 2021]] <sup>([pad](https://pad.hskrk.pl/p/hsldz-spotkanie-alxd))</sup> – zdalnie (Jitsi), gość specjalny: alxd
 
 ## Styczeń
 
@@ -140,19 +140,19 @@ Poniżej lista padów ze spotkań:
 
 ## Marzec
 
-[10 marca 2020](https://pad.hskrk.pl/p/hslodz-10mar2020) –  OPUS
+[[10 marca 2020|Spotkania::10-marca-2020]] <sup>([pad](https://pad.hskrk.pl/p/hslodz-10mar2020))</sup> –  OPUS
 
-[18 marca 2020](https://pad.hskrk.pl/p/hslodz-18mar2020) – online: jit.si, mumble
+[[18 marca 2020|Spotkania::18-marca-2020]] <sup>([pad](https://pad.hskrk.pl/p/hslodz-18mar2020))</sup> – online: jit.si, mumble
 
-[24 marca 2020](https://pad.hskrk.pl/p/hs_lodz_24_03_2020) – online: mumble (PS: był też keij0, PanTadeusz i BluRaf)
+[[24 marca 2020|Spotkania::24-marca-2020]] <sup>([pad](https://pad.hskrk.pl/p/hs_lodz_24_03_2020))</sup> – online: mumble (PS: był też keij0, PanTadeusz i BluRaf)
 
 [[31 marca 2020|Spotkania::31-marca-2020]] <sup>([pad](https://pad.hs-ldz.pl/BNDBoOqfT_-dnLAbjOCqwQ))</sup> - online: mumble
 
 ## Luty
 
-[11 lutego 2020](https://pad.hskrk.pl/p/hslodz-11lut2020) -  OPUS
+[[11 lutego 2020|Spotkania::11-lutego-2020]] <sup>([pad](https://pad.hskrk.pl/p/hslodz-11lut2020))</sup> -  OPUS
 
-[25 lutego 2020](https://pad.hskrk.pl/p/hslodz-25lut2020) -  OPUS
+[[25 lutego 2020|Spotkania::25-lutego-2020]] <sup>([pad](https://pad.hskrk.pl/p/hslodz-25lut2020))</sup> -  OPUS
 
 ## Styczeń
 
