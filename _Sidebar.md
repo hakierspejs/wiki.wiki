@@ -9,6 +9,7 @@
 * [[Organizacja]]
   
   * [[Spotkania]]
+    * [[Notatki|Spotkania::Notatki]]
   * [[Finanse]]
   * [[Forma prawna]]
   * [[Infrastruktura]]
