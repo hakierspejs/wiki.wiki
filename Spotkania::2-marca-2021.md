@@ -1,6 +1,6 @@
-# Spotkanie organizacyjne HSŁ – 2 marca 2021 r.
+## Spotkanie organizacyjne HSŁ – 2 marca 2021 r.
 
-## Obecni
+### Obecni
 
 1. BluRaf
 2. d33tah
@@ -12,7 +12,7 @@
 8. SP7Q-7
 9. marti
 
-## Agenda
+### Agenda
 
 1. co nowego w spejsie - zmiany z ostatnich 2 tyg
     1. kpc: wiki, przenoszenie padów, sprzątanie
@@ -31,13 +31,13 @@ Przełożone na następny spotorg:
     1. (proszę trzymać ten temat na końcu, bo chyba nie pali?)
 5. etykiety
 
-# Wizje rozwoju spejsu
+### Wizje rozwoju spejsu
 
 1. kujaw: chciałbym więcej dokumentacji
 2. gadaliśmy o kwestiach politycznych (czy chcemy korzystać z lokalu miejskiego?)
 3. 
 
-# Postanowienia
+### Postanowienia
 
 Hej,
 
