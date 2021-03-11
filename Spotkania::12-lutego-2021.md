@@ -1,6 +1,6 @@
-# Spotkanie antyorganizacyjne HSŁ – 12 lutego 2021 r.
+## Spotkanie antyorganizacyjne HSŁ – 12 lutego 2021 r.
 
-## Obecni
+### Obecni
 
 1. nuke-m
 2. kpc
@@ -11,12 +11,12 @@
 7. OleWales
 8. deetah
 
-## Agenda
+### Agenda
 
 1. afl-fuzz // prowadzi deetah
 2. Słychać strzały #pdk
 
-## afl-fuzz
+### afl-fuzz
 
 Szukanie podatności w programach
 
@@ -42,34 +42,34 @@ Afl dosyć szybko się łapie, że program operuje na JPEGach (próbujemy z djpe
 Trophy list -- programy, które są już zfuzzowane : https://lcamtuf.coredump.cx/afl/
 
 
-### Pomysł na program do zfuzzowania
+#### Pomysł na program do zfuzzowania
 libpcap? nie -- tcpdump był fuzzowany
 
-### Preeny
+#### Preeny
 https://github.com/zardus/preeny -- zbiór narzędzi pomagających zaadaptować trudny do fuzzowania program tak, by się go lepiej fuzzowało
 
 Przerabianie programu (aplikacji sieciowej) tak, by czytał ze standardowego wejścia zamiast po sieci
 
-### Fuzzowanie ncata
+#### Fuzzowanie ncata
 ncat -- alternatywa do netcata, pochodząca od nmapa
 Niestety wywala się na lookupie dns
 
-### Afl++
+#### Afl++
 Lepszy Afl, m.in. z dorobioną funkcjonalnością sieciową
 
-### Fuzzowanie rxi/ini
+#### Fuzzowanie rxi/ini
 
 https://github.com/rxi/ini
 
 Nie znalazło żadnych podatności, przynajmniej tak na szybko
 
-### libdislocator
+#### libdislocator
 
 Poprawia skuteczność fuzzowania w taki sposób, że wymusza, by zaraz poza obszarem pamięci zaalokowanym przez program coś było, tak by przy wyjechaniu poza ten obszar na pewno się wywalił
 
 trzeba to to dolinkować do programu przy kompilacji
 
-### Fuzzowanie kuba--/zip
+#### Fuzzowanie kuba--/zip
 
 Znowu libka ... xD
 
@@ -77,7 +77,7 @@ Przerabianie kodu żeby ignorował sprawdzanie CRC
 
 bez sukcesu
 
-### Fuzzowanie murmura (serwer mumble)
+#### Fuzzowanie murmura (serwer mumble)
 
 nadpisanie systemowego g++ przez afl-g++ żeby obejść upierdliwości z kompilacją xD
 
@@ -89,11 +89,11 @@ jest też µmurmur https://github.com/umurmur/umurmur -- może być łatwiej
 > To jest pouczająca prezentacja, która uczy, że fuzzowanie tak naprawdę nie jest proste
 > W szczególności aplikacji sieciowych
 
-### Jak to działa
+#### Jak to działa
 
 afl-gcc tak naprawdę odapala zwykłe gcc, ale ze specjalnym asemblerem, który wykrywa branche
 
-### Jacek bawi się w przepisanie pierwszej wersji afl-fuzza na Pythona / ctypes
+#### Jacek bawi się w przepisanie pierwszej wersji afl-fuzza na Pythona / ctypes
 
 Żeby zrozumieć, jak działają algorytmy genetyczne
 
@@ -101,7 +101,7 @@ https://github.com/d33tah/afl-refactor/tree/python
 
 Jacek pyta, czy ktoś ma ochotę z nim pokodzić.
 
-## Czy ktoś ma pomysł na spotkanie za 2 tyg. ?
+### Czy ktoś ma pomysł na spotkanie za 2 tyg. ?
 
 Konkretny temat ? : ma szansę ściągnąć ludzi
 
