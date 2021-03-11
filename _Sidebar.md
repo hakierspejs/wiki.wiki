@@ -19,9 +19,10 @@
     * [[Energetyka]]
     * [[Reklama]]
     * [[Rozwiązywanie problemów]]
+    * [[Współdzielony kalendarz i lista kontaktów]]
   * [[Kontakt]]
+  * [[Wypożyczanie]]
   * [[Onboarding]]
-  * [[Współdzielony kalendarz i lista kontaktów]]
 
 * [[Miejsce|Miejsce::Miejsce]]
 
