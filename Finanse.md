@@ -1,5 +1,3 @@
-# Finanse HSŁ
-
 ## Składki
 
 Hakierspejs jest niezależną organizacją non-profit. Na ten moment finansujemy
