@@ -1,6 +1,6 @@
-# Spotkanie organizacyjne HSŁ – 16 lutego 202~~0~~1 r.
+## Spotkanie organizacyjne HSŁ – 16 lutego 202~~0~~1 r.
 
-## Obecni
+### Obecni
 
 1. Canis
 2. Konrad
@@ -16,7 +16,7 @@
 12. Marti
 13. kujaw
 
-## Agenda
+### Agenda
 
 1. Update nt finansów ~d33tah
     1. Dodałem prąd 150% do rezerwy
