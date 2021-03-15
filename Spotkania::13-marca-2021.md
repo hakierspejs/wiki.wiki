@@ -11,6 +11,7 @@ Epizodycznie:
 
 ## Co się działo
 * ogarnianie papierów do rejestracji stowarzyszenia
+* wymiana świetlówek; w zapasie została jedna świetlówka o zimnej barwie światła i jeden starter
 * wizyta w Ikei i zakup Saml
 * zlutowano kabel do sterowania rzutnikiem
 * realizacja projektu HSGazeta/HSTEXT/HSŁTXT (nazwa do ustalenia) – teletekst z Raspberry Pi
