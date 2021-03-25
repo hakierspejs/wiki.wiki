@@ -10,6 +10,8 @@ Na ten moment, póki nie mamy ustalonej oficjalnej formy prawnej, do HS'u nie da
 
 [Pierwsze spotkanie](https://lists.hackerspace.pl/pipermail/lodz/2020-January/000001.html) odbyło się 15 stycznia 2020 roku.
 
+Od 22 marca 2021 roku działamy jako zarejestrowane stowarzyszenie.
+
 ## Co trzeba umieć, żeby pasować do HSŁ?
 
 Do uczestnictwa w HSŁ nie trzeba przeczytać żadnej obowiązkowej lektury ani przejść żadnego testu czy rytuału inicjacyjnego. Nie mamy minimalnego wymaganego poziomu wiedzy i staramy się stworzyć społeczność, gdzie można uczyć się od innych i zadawać pytania bez obawy, że braki w wiedzy wyjdą na jaw. Owszem, wiedza wielu członków potrafi onieśmielać, ale jednocześnie wszyscy pamiętamy, jak to było uczyć się podstaw różnych tematów. Nasza wiedza i umiejętności są też bardzo różnorodne, co oznacza że każdy z nas ma takie tematy, których dopiero planuje się nauczyć.
