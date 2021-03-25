@@ -4,7 +4,7 @@ Hakierspejs to przestrzeń na realizację różnego rodzaju kreatywnych projekt�
 
 ## Jak dołączyć do HS?
 
-Na ten moment, póki nie mamy ustalonej oficjalnej formy prawnej, do HS'u nie da się jeszcze „dołączyć”, za to można go tworzyć razem z Nami poprzez spotkania i wspólne projekty. Dołącz na Telegramie, IRC-u, [Matrix](https://github.com/hakierspejs/wiki/wiki/Infrastruktura#Matrix), zapisz się na listę mailingową i zaangażuj się! Ciągle jesteśmy na początkowym etapie egzystencji, jednak mamy już grupę ludzi, którzy tworzą aktywną społeczność i której możesz być częścią.
+Właśnie udało nam się zarejestrować jako stowarzyszenie i jesteśmy w trakcie przygotowywania procedur przyjmowania nowych członków. Bez względu na oficjalne członkostwo, możesz tworzyć HS razem z nami poprzez spotkania i wspólne projekty. Dołącz na Telegramie, IRC-u, [Matrix](https://github.com/hakierspejs/wiki/wiki/Infrastruktura#Matrix), zapisz się na listę mailingową i zaangażuj się! Ciągle jesteśmy na początkowym etapie egzystencji, jednak mamy już grupę ludzi, którzy tworzą aktywną społeczność i której możesz być częścią.
 
 ## Kiedy powstał Hakierspejs?
 
