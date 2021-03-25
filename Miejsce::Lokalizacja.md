@@ -44,6 +44,11 @@ Lokal znajduje się w sąsiedztwie placu Barlickiego – przy samym HS-ie mamy d
 * do dw. Widzew – do Fabrycznego tramwajem i stamtąd pociągiem na Widzew, ewentualnie tramwaj 9
 * prawdopodobnie w wakacje 2021 w pobliżu (Zielona między Wólczańską a Zachodnią) zacznie się budowa stacji na podziemnej linii kolejowej łączącej Fabryczny z Kaliskim i Żabieńcem
 
+## Podlegamy pod urzędy
+* Sąd rejestrowy (stowarzyszenie): Sąd Rejonowy dla Łodzi Śródmieścia w Łodzi - XX Wydział Gospodarczy KRS, 90-203 Łódź, ul. Pomorska 37
+* Urząd skarbowy: Urząd Skarbowy Łódź-Polesie, 90-646 Łódź, ul. 6 Sierpnia 86A
+* Poczta (przesyłki awizowane): Urząd Pocztowy Łódź 36, 90-435 Łódź, ul. Andrzeja Struga 27A, czynne tylko w dni robocze od 8:00 do 20:00
+
 ## Sklepy
 
 ### Spożywcze
