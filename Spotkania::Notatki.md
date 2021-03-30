@@ -2,6 +2,12 @@ Na każdym spotkaniu staramy się prowadzić notatki, w których zebrane są lu�
 
 Oto lista notatek, które powstały w 2021 roku:
 
+## Kwiecień
+
+[[9 kwietnia 2021|Spotkania::9-kwietnia-2021]] <sup>([pad](#))</sup> – zdalnie (Mumbel)
+
+[[13 kwietnia 2021|Spotkania::13-kwietnia-2021]] <sup>([pad](https://pad.hs-ldz.pl/F50_VHo0SzC0bLqy1P7EtQ))</sup> – zdalnie (Mumbel)
+
 ## Marzec
 
 [[2 marca 2021|Spotkania::2-marca-2021]] <sup>([pad](https://pad.hs-ldz.pl/ngT4EU7qT_65_7dXOp-5pA))</sup> - zdalnie (Mumbel)
@@ -11,6 +17,10 @@ Oto lista notatek, które powstały w 2021 roku:
 [[13 marca 2021|Spotkania::13-marca-2021]] – hacksobota w siedzibie
 
 [[16 marca 2021|Spotkania::16-marca-2021]] <sup>([pad](https://pad.hs-ldz.pl/yUPa9d1AQz2k4Qo_1X4s1Q))</sup> – zdalnie (Mumbel)
+
+[[19 marca 2021|Spotkania::19-marca-2021]] <sup>([pad](#))</sup> – zdalnie (Mumbel)
+
+[[30 marca 2021|Spotkania::30-marca-2021]] <sup>([pad](https://pad.hs-ldz.pl/oeNBHphiQF298iC07MpUtA))</sup> – zdalnie (Mumbel)
 
 ## Luty
 
