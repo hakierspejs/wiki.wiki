@@ -25,9 +25,10 @@ Lokal znajduje się w sąsiedztwie placu Barlickiego – przy samym HS-ie mamy d
 
 #### w pobliżu:
 
-* Gdańska/Zielona - tramwaje: 12 (Uniwerek, dw. Fabryczny, dw. Kaliski, Retkinia), 
-* 15 (Uniwerek, pl. Wolności, Manufaktura, Polibuda, Chojny, Kurczaki), 
-* 17 (Uniwerek, pl. Wolności, Manufaktura, Polibuda, Ruda Pabianicka, Ikea)
+* Gdańska/Zielona - tramwaje: 
+  * 12 (Uniwerek, dw. Fabryczny, dw. Kaliski, Retkinia), 
+  * 15 (Uniwerek, pl. Wolności, Manufaktura, Polibuda, Chojny, Kurczaki), 
+  * 17 (Uniwerek, pl. Wolności, Manufaktura, Polibuda, Ruda Pabianicka, Ikea)
 
 ### Autobusy
 
@@ -43,6 +44,22 @@ Lokal znajduje się w sąsiedztwie placu Barlickiego – przy samym HS-ie mamy d
 * do dw. Kaliskiego autobusem 65 lub 86, ewentualnie w pobliżu tramwaj 12
 * do dw. Widzew – do Fabrycznego tramwajem i stamtąd pociągiem na Widzew, ewentualnie tramwaj 9
 * prawdopodobnie w wakacje 2021 w pobliżu (Zielona między Wólczańską a Zachodnią) zacznie się budowa stacji na podziemnej linii kolejowej łączącej Fabryczny z Kaliskim i Żabieńcem
+
+### Zmiany tras z powodu budowy podziemnej stacji kolejowej
+
+![Mapa zmian tras](https://www.skyscrapercity.com/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.skyscrapercity.com/attachments/1617876805037-png.1326172/)
+
+![Mapa zmian tras](https://www.skyscrapercity.com/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.skyscrapercity.com/attachments/1617876814345-png.1326173/)
+
+1. Brak tramwajów 9 i 13.
+2. Autobus Z13 w relacji do Legionów/Włókniarzy (przesiadka w kierunku Teofilowa), do centrum, do kampusu UŁ, na Dąbrowę, do przesiadki w kierunku Widzewa.
+3. Autobus 86 z kierunku zachodniego zakończy trasę w okolicy Spejsu – brak dojazdu tą linią w północne rejony centrum i do dworca Łódź Fabryczna.
+4. Rekomendowany dojazd z dworca Łódź Fabryczna: najlepiej rowerem miejskim lub publiczną hulajnogą, bo zbiorkom będzie mieć bardzo dzikie objazdy – a jeśli już trzeba komunikacją, to autobusem Z13, ewentualnie tramwajem 12 do ul. Gdańskiej i dalej piechotą.
+5. Rekomendowany dojazd z dworca Łódź Kaliska: bez zmian.
+6. Rekomendowany dojazd z dworca Łódź Widzew: jest kilka opcji:
+   * pociągiem do dw. Łódź Fabryczna i stamtąd rowerem czy hulajnogą,
+   * tramwajem 9 do przystanku Kopcińskiego/Tuwima i stamtąd autobusem 83 z przystanku pod wiaduktem lub Z13 z przystanku na wiadukcie (prawdopodobnie 83 będzie szybciej; w aplikacji WatchLine można sprawdzić, co przyjedzie pierwsze),
+   * tramwajem 8 lub 10 do przystanku Mickiewicza/Żeromskiego, stamtąd tramwajem 15 lub 17 (przystanek na wiadukcie) do przystanku Gdańska/Zielona i dalej dojście pieszo – ta opcja prawdopodobnie będzie najszybsza.
 
 ## Podlegamy pod urzędy
 * Sąd rejestrowy (stowarzyszenie): Sąd Rejonowy dla Łodzi Śródmieścia w Łodzi - XX Wydział Gospodarczy KRS, 90-203 Łódź, ul. Pomorska 37
@@ -77,9 +94,11 @@ Są na Żeromskiego w kierunku placu Barlickiego.
 
 ## Sklep elektroniczny
 
-**Zieleniewicz na Północnej**? jest coś bliżej? – dojazd tramwaj 15/17 – 7 minut do Pomorska/Wschodnia i dalej 350 m z buta
+**GZZ Zieleniewicz na Północnej**? jest coś bliżej? – dojazd tramwaj 15/17 – 7 minut do Pomorska/Wschodnia i dalej 350 m z buta
 
-**Elektra na Kopcińskiego przy Narutowicza** – dojazd tramwaj 9/13 – 15-17 minut do Narutowicza/Kopcińskiego i dalej 100 m z buta
+**Elektra na Kopcińskiego przy Narutowicza** – dojazd tramwaj 9/13 – 15-17 minut do Narutowicza/Kopcińskiego (od 26 kwietnia: Z13 lub ew. tramwaj 12, będzie zdecydowanie dłużej i wolniej) i dalej 100 m z buta
+
+**Zieleniewicz na Rzgowskiej** – dojazd autobusem 74 do pl. Niepodległości 16-20 minut + 200 m piechotą
 
 ## Paczkomaty
 
@@ -105,4 +124,4 @@ W Spejsie jest ulotka Biesiadowa. Jesteśmy w zasięgu dowozów.
 
 ## Pub
 
-TODO
+Covid, i tak są zamknięte.
