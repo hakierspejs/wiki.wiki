@@ -60,6 +60,7 @@ Lokal znajduje się w sąsiedztwie placu Barlickiego – przy samym HS-ie mamy d
    * pociągiem do dw. Łódź Fabryczna i stamtąd rowerem czy hulajnogą,
    * tramwajem 9 do przystanku Kopcińskiego/Tuwima i stamtąd autobusem 83 z przystanku pod wiaduktem lub Z13 z przystanku na wiadukcie (prawdopodobnie 83 będzie szybciej; w aplikacji WatchLine można sprawdzić, co przyjedzie pierwsze),
    * tramwajem 8 lub 10 do przystanku Mickiewicza/Żeromskiego, stamtąd tramwajem 15 lub 17 (przystanek na wiadukcie) do przystanku Gdańska/Zielona i dalej dojście pieszo – ta opcja prawdopodobnie będzie najszybsza.
+7. Samochodem nawet w weekend nie będzie można przejechać Zieloną na wprost przez al. Kościuszki – rekomendowany dojazd z kierunku północnego przez ul. Jaracza – Więckowskiego, z kierunku południowego przez ul. Tuwima – Struga.
 
 ## Podlegamy pod urzędy
 * Sąd rejestrowy (stowarzyszenie): Sąd Rejonowy dla Łodzi Śródmieścia w Łodzi - XX Wydział Gospodarczy KRS, 90-203 Łódź, ul. Pomorska 37
