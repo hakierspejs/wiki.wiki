@@ -4,7 +4,9 @@ Oto lista notatek, które powstały w 2021 roku:
 
 ## Kwiecień
 
-[[9 kwietnia 2021|Spotkania::9-kwietnia-2021]] <sup>([pad](#))</sup> – zdalnie (Mumbel)
+9 kwietnia 2021 – zdalnie (Mumbel), brak pada
+
+10 kwietnia 2021 – spacer po Grotnikach, brak pada
 
 [[13 kwietnia 2021|Spotkania::13-kwietnia-2021]] <sup>([pad](https://pad.hs-ldz.pl/F50_VHo0SzC0bLqy1P7EtQ))</sup> – zdalnie (Mumbel)
 
@@ -18,7 +20,7 @@ Oto lista notatek, które powstały w 2021 roku:
 
 [[16 marca 2021|Spotkania::16-marca-2021]] <sup>([pad](https://pad.hs-ldz.pl/yUPa9d1AQz2k4Qo_1X4s1Q))</sup> – zdalnie (Mumbel)
 
-[[19 marca 2021|Spotkania::19-marca-2021]] <sup>([pad](#))</sup> – zdalnie (Mumbel)
+[[26 marca 2021|Spotkania::26-marca-2021]] <sup>([pad](https://pad.hs-ldz.pl/B42Lkg7PSC-hS-wGpC1zqA))</sup> – zdalnie (Mumbel)
 
 [[30 marca 2021|Spotkania::30-marca-2021]] <sup>([pad](https://pad.hs-ldz.pl/oeNBHphiQF298iC07MpUtA))</sup> – zdalnie (Mumbel)
 
