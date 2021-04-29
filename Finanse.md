@@ -20,8 +20,7 @@ Aby płacić składki, należy co miesiąc wykonywać następujący przelew
 
 **Tytuł przelewu**: "darowizna na cele statutowe"
 
-**Nazwa odbiorcy**: Jacek Wielemborek (Hakierspejs nie jest jeszcze
-zarejestrowanym stowarzyszeniem, ale ma oddzielne konto bankowe).
+**Nazwa odbiorcy**: Stowarzyszenie Hakierspejs Łódź, KRS 0000890497
 
 **Kwota**: 100zł lub więcej. W przypadkach szczególnych możliwe jest
 negocjowanie wysokości składki z zarządem.
