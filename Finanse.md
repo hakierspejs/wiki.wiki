@@ -16,17 +16,20 @@ naszych przychodach i wydatkach można znaleźć na
 Aby płacić składki, należy co miesiąc wykonywać następujący przelew
 (najlepiej: **ustaw przelew stały**):
 
-**Numer konta Hakierspejsu**: 55 1140 2004 0000 3002 7656 1893 (mBank)
+**Numer konta Hakierspejsu**: 56 1140 2004 0000 3902 8108 9394 (mBank)
 
-**Tytuł przelewu**: „\<pseudonim lub nazwa użytkownika\> - Hakierspejs - składka”,
-na przykład: 
-`d33tah - Hakierspejs - składka`
+**Tytuł przelewu**: "darowizna na cele statutowe"
 
 **Nazwa odbiorcy**: Jacek Wielemborek (Hakierspejs nie jest jeszcze
 zarejestrowanym stowarzyszeniem, ale ma oddzielne konto bankowe).
 
 **Kwota**: 100zł lub więcej. W przypadkach szczególnych możliwe jest
 negocjowanie wysokości składki z zarządem.
+
+Jeżeli jesteś już członkiem stowarzyszenia, w tytule przelewu napisz
+"składka członkowska" zamiast "darowizna na cele statutowe", swoją
+nazwę użytkownika oraz to ile składek opłacasz. Na przykład:
+"d33tah - składka członkowska - pełna miesięczna".
 
 Przy przesyłaniu pierwszej składki mile widziane jest podanie d33tahowi
 swojego adresu e-mail. Dzięki temu możliwe będzie otrzymywanie potwierdzeń
