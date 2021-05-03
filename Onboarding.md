@@ -2,6 +2,8 @@
 
 Celem tej strony jest zebranie wiedzy, która może nie być oczywista dla nowych członków HSŁ lub osób, które nie były w spejsie na tyle długo, że w zasadzie trzeba ich wdrożyć ponownie ;) Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w spejsie i kogo pytać, jeśli pojawią się jakiekolwiek problemy.
 
+Patrz też: [[Pierwszy kontakt: wskazówki]]
+
 ## Czynności jednorazowe
 
 ### Online
