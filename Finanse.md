@@ -26,8 +26,8 @@ Aby płacić składki, należy co miesiąc wykonywać następujący przelew
 negocjowanie wysokości składki z zarządem.
 
 Jeżeli jesteś już członkiem stowarzyszenia, w tytule przelewu napisz
-"składka członkowska" zamiast "darowizna na cele statutowe", swoją
-nazwę użytkownika oraz to ile składek opłacasz. Na przykład:
+"składka członkowska" zamiast "darowizna na cele statutowe", a także podaj 
+swoją nazwę użytkownika oraz to ile składek opłacasz. Na przykład:
 "d33tah - składka członkowska - pełna miesięczna".
 
 Przy przesyłaniu pierwszej składki mile widziane jest podanie d33tahowi
