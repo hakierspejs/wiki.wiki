@@ -14,4 +14,4 @@ Pamiętaj, że nie wszystkie kroki muszą być zrealizowane przez tę samą osob
 ## Don't
 
 - [ ] Nie zakładaj, że nowo poznana osoba jest płci męskiej. Nawet jeśli większości może to nie przeszkadzać, reszcie może dawać niefajny sygnał.
-- [ ] Nie traktuj nowych osób z góry - pierwsze wrażenia często są mylne. Na początku znajomości łatwo odruchowo polować na jakąś pomyłkę zamiast zakładać że ktoś jednak wie o czym mówi. To nie tylko zniechęca, ale też tworzy niemiłą atmosferę.
+- [ ] Nie traktuj nowych osób z góry - pierwsze wrażenia często są mylne. Na początku znajomości łatwo odruchowo polować na jakąś pomyłkę zamiast zakładać że ktoś jednak wie o czym mówi. Może to nie tylko zniechęcać, ale też tworzyć niemiłą atmosferę.
