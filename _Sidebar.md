@@ -46,3 +46,4 @@
   * [[Do-ocracy]]
   * [[Porównanie HS-ów|Porównanie HSów]]
   * [[Inne, śmieci itp.]]
+  * [[Pierwszy kontakt: wskazówki]]
