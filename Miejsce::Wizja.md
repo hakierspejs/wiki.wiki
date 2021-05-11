@@ -45,6 +45,8 @@ Lokal z witryną od Piotrkowskiej nie jest pożądany – dużo lepsze będzie c
 
 Klitka 15m2 nas nie urządzi, bo ciężko oczekiwać że kilkanaście osób zrzuci się na czynsz do miejsca, gdzie zmieszczą się maks trzy. Z tego powodu potrzebujemy jednego pomieszczenia, gdzie po dodaniu biurek/stołu i siedzeń, ciągle może wejść przynajmniej 6 osób. 30m2 to chyba w takiej sytuacji minimum.
 
+Fajnie móc donająć w przyszłości przestrzeń obok lub w tym samym budynku, by móc powiększyć naszą przestrzeń w razie, gdy wyrośniemy.
+
 #### Stać nas na nią
 
 Nasz budżet to: "mniej". Szukamy lokalu, z którego całkowitym opłaceniem zamkniemy się w 1400 zł - najlepiej żeby była to jeszcze mniejsza kwota.
