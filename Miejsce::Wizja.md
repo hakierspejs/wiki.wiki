@@ -49,7 +49,7 @@ Fajnie móc donająć w przyszłości przestrzeń obok lub w tym samym budynku, 
 
 Optymalna konfiguracja:
 * przestrzeń do kucowania na 10, w skrajności do 15 osób
-* pomieszczenie na warsztat
+* pomieszczenie na warsztat podobne do głównego pomieszczenia w obecnej [pierwszej] siedzibie
 * pomieszczenie na serwerownię
 
 #### Stać nas na nią
