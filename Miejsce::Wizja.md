@@ -47,6 +47,11 @@ Klitka 15m2 nas nie urządzi, bo ciężko oczekiwać że kilkanaście osób zrzu
 
 Fajnie móc donająć w przyszłości przestrzeń obok lub w tym samym budynku, by móc powiększyć naszą przestrzeń w razie, gdy wyrośniemy.
 
+Optymalna konfiguracja:
+* przestrzeń do kucowania na 10, w skrajności do 15 osób
+* pomieszczenie na warsztat
+* pomieszczenie na serwerownię
+
 #### Stać nas na nią
 
 Nasz budżet to: "mniej". Szukamy lokalu, z którego całkowitym opłaceniem zamkniemy się w 1400 zł - najlepiej żeby była to jeszcze mniejsza kwota.
