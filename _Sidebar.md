@@ -12,6 +12,7 @@
     * [[Notatki|Spotkania::Notatki]]
   * [[Finanse]]
   * [[Forma prawna]]
+    * [[Dane do faktury]]
   * [[Infrastruktura]]
     * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
     * [[WC]]
