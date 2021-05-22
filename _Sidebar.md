@@ -35,6 +35,7 @@
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
+  * [[Okna|Miejsce::Okna]]
 
 * [[Projekty]]
 
