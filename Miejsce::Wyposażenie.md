@@ -1,6 +1,6 @@
 [**WĄTEK NA FORUM – CALL FOR EQUIPMENT**](https://forum.hs-ldz.pl/t/call-for-equipment/81/4) - tam można się zgłaszać, jeśli ktoś ma coś do zaoferowania/przywiezienia.
 
-[**Chciejlista**](https://pad.hs-ldz.pl/zJTFVOuMSLCqr8MAXqGnjQ#) na naszym padzie
+[**Chciejlista**](https://github.com/hakierspejs/wiki/wiki/Chciejlista) na naszym wiki
 
 Things to do/think of:
 - ~~prąd 25A 3 fazy (tzn. 75A łącznie)~~ [legrand Rx3 25C](https://i.imgur.com/c1O0dQ3.jpeg)
