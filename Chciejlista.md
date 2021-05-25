@@ -62,6 +62,7 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 16. LC-tester ~ Aleksy W
 17. tester tranzystorow ~ Aleksy W
 18. zestaw śrubek we wszystkich standardowych rozmiarach
+19. Miernik cęgowy (Unity?) ~kpc, nuke
 
 ## Remont/naprawy siedziby
 
