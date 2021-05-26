@@ -4,7 +4,7 @@
 
 **Ze względu na aktualne zawirowania z Freenode – kanały na IRC-u nie są już zmostkowane. Przebywają tam pojedyncze osoby, ale większość korzysta z Telegrama i Matrixa (te czaty są ze sobą zmostkowane), tak więc na ten moment zapraszamy tam. A już niedługo – najprawdopodobniej na [Libera Chat](https://en.wikipedia.org/wiki/Libera_Chat).**
 
-Chwilowo można wbijać na #hakierspejs na irc.libera.chat. Mostka brak.
+Chwilowo można wbijać na #hakierspejs oraz ##hakierspejs-shitposts na irc.libera.chat. Mostka brak.
 
 **Koszty:** 0 zł / miesiąc
 
