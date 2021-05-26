@@ -22,7 +22,7 @@ Aby płacić składki, należy co miesiąc wykonywać następujący przelew
 
 **Nazwa odbiorcy**: Stowarzyszenie Hakierspejs Łódź, KRS 0000890497
 
-**Kwota**: 100zł lub więcej. W przypadkach szczególnych możliwe jest
+**Kwota**: 100 zł lub więcej. W przypadkach szczególnych możliwe jest
 negocjowanie wysokości składki z zarządem.
 
 Jeżeli jesteś już członkiem stowarzyszenia, w tytule przelewu napisz
@@ -62,13 +62,13 @@ zakończeniu remontu kwota zostanie zwrócona z konta spejsu.
 Po wystartowaniu siedziby zaczęło się pojawiać dużo nieplanowanych kosztów.
 Wiele z nich było dość małych i regularne głosowania na przeznaczonej tylko dla
 składkowiczów części forum zaczęły męczyć, dlatego powołaliśmy zarząd
-tymczasowy i umówiliśmy się, że w każdym miesiącu może on wydawać do 400zł
+tymczasowy i umówiliśmy się, że w każdym miesiącu może on wydawać do 400 zł
 bez konsultowania tego z resztą organizacji. Pozostałe wydatki zaczęliśmy
 dyskutować na bieżących spotkaniach (do tej pory głównie na Mumble) i po
 osiągnięciu konsensusu w małym gronie, ogłaszaliśmy na liście mailingowej plan
 wydania pieniędzy, zastrzegając że weto ze strony któregokolwiek ze
 składkowiczów (w ciągu 24-72h, zależnie od sytuacji) doprowadzi do rozpoczęcia
-dyskusji, głosowania lub użycia miesięcznego budżetu 400zł od zarządu.
+dyskusji, głosowania lub użycia miesięcznego budżetu 400 zł od zarządu.
 
 ### Rezerwy
 
@@ -101,7 +101,7 @@ kosztów i priorytetyzowanie planowalnych wydatków.
 
 Oczywiście opisane powyżej rozumowanie nie dotyczy to sytuacji gdy cięcie
 kosztów byłoby "wylewaniem dziecka z kąpielą", ale to zawsze najlepiej
-przedyskutować. Przykładowo, długo zastanawialiśmy się czy koszt około 40zł
+przedyskutować. Przykładowo, długo zastanawialiśmy się czy koszt około 40 zł
 miesięcznie za obecność na meetup.com jest uzasadniony, czy
 też lepiej byłoby się z tej subskrypcji wycofać? Podobnie z wyborem konta
 bankowego: czy konto które ma niższe opłaty (miesięczne i/lub za przelew) jest
@@ -110,12 +110,12 @@ zawsze lepsze niż droższe?
 Rzeczy które warto rozważyć przed podjęciem decyzji:
 
 1. Jak duża jest skala oszczędności/wydatku w skali roku? Jak przekłada się na
-ilość zbieranych składek 100zł?
+ilość zbieranych składek 100 zł?
 2. Co tak naprawdę zyskujemy lub tracimy? Czy może nam to przyciągnąć członków?
 
-Przykładowo: Meetup kosztuje około 500zł rocznie. Koszt ten "zwróci" nam się
+Przykładowo: Meetup kosztuje około 500 zł rocznie. Koszt ten "zwróci" nam się
 jeżeli przez ten czas zauważy nas chociaż jeden nowy członek HSŁ, który będzie
-opłacał składki 100zł przez 5 miesięcy. Podobnie jest z bankiem: droższy bank
+opłacał składki 100 zł przez 5 miesięcy. Podobnie jest z bankiem: droższy bank
 może wygodniej udostępniać nam bieżące informacje o otrzymywanych składkach,
 dzięki czemu jeżeli ktoś zalega z nimi - ksiemgowy automatycznie wyśle mu
 e-maila, potencjalnie oszczędzając HSŁ pieniądze jeżeli szybkie przypomnienie
