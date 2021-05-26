@@ -16,7 +16,7 @@ Czyli wszelkiej maści komunikatory natychmiastowe - chaty oraz (wideo)konferenc
 
 ### [Telegram](https://t.me/hakierspejs)
 
-### [IRC](https://webchat.freenode.net/#hakierspejs)
+### [IRC](https://github.com/hakierspejs/wiki/wiki/Infrastruktura::IRC)
 
 ### [Mumble](https://junkcc.net/)
 
