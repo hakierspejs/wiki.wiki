@@ -1,6 +1,8 @@
 # IRC
 
-**Opis/zastosowanie:** Kanały IRC #hakierspejs oraz ##hakierspejs-shitposts dostępny w sieci Freenode (`chat.freenode.net`) zmostkowany z czatem na Telegramie.
+**Opis/zastosowanie:** Kanały IRC #hakierspejs oraz ##hakierspejs-shitposts dostępny w sieci Freenode (`chat.freenode.net`) ~~zmostkowany z czatem na Telegramie~~.
+
+**Ze względu na aktualne zawirowania z Freenode – kanały na IRC-u nie są już zmostkowane. Kilka osób tam siedzi, ale większość korzysta z Telegrama i Matrixa (czaty są ze sobą zmostkowane), tak więc na ten moment zapraszamy tam. A już niedługo – najprawdopodobniej na [Libera Chat](https://en.wikipedia.org/wiki/Libera_Chat).**
 
 **Koszty:** 0 zł / miesiąc
 
