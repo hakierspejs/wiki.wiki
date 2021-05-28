@@ -15,6 +15,8 @@ Rozpiska – link na dole strony http://www.zlm.lodz.pl/lokalebp/
 
 Odrzuciłem takie z explicitly wpisaną konieczną wymianą tynków.
 
+Zielonej 30 w bramie niestety już nie ma :(
+
 ### Gdańska 76 lok. 1U
 * strefa 3
 * 75,23 mkw. = czynsz 640 zł
