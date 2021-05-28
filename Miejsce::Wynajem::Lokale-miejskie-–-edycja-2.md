@@ -20,6 +20,7 @@ Rozpiska – link na dole strony http://www.zlm.lodz.pl/lokalebp/
 * Gdańska między 6 Sierpnia a Struga, naprzeciwko Tesco, koło tego budynku z muralem wydawnictwa Res Polona
 * ogrzewanie elektryczne
 * inst. elektryczna do wymiany
+* 5 pomieszczeń
 * prawdopodobnie okna będą stare :(
 
 ### Piotrkowska 113 lok. 6U
@@ -40,6 +41,49 @@ Rozpiska – link na dole strony http://www.zlm.lodz.pl/lokalebp/
 * centralne ogrzewanie
 * 5 pomieszczeń
 * bardzo dobra lokalizacja, naprzeciwko Hortexu na Piotrkowskiej
+
+### Piotrkowska 117 lok. 1U
+* strefa 2
+* 71,08 mkw. = 620 zł
+* parter w bramie
+* 3 pomieszczenia
+* centralne ogrzewanie
+* wymaga wymiany elektryki i sanitariatów
+* `w lokalu brak wentylacji`
+* bardzo dobra lokalizacja, naprzeciwko Hortexu na Piotrkowskiej
+
+### Piotrkowska 122A, lok. 9U
+* strefa 2
+* 76,52 mkw. = 670 zł
+* suteryna i parter w bramie
+* 2 pomieszczenia
+* ogrzewane elektryczne
+* wymiana elektryki, wymiana wod/kan, naprawa drzwi i okien
+* WC?
+* lokalizacja – róg Piotrkowska/Nawrot
+
+### Piotrkowska 175 lok. 16U
+* strefa 2 piwnica
+* 91,46 mkw. = 400 zł (tanio, bo piwnica)
+* piwnica w bramie
+* `Lokal wymaga przeprowadzenia szeregu prac remontowych. Protokół z opisem prac koniecznych do wglądu w RON "CENTRUM", ul. Piotrkowska 238.`
+* ogrzewanie?
+* 3 pomieszczenia
+* bardzo dobra lokalizacja, Piotrkowska w pobliżu Stajni Jednorożców, w kierunku Żwirki (podwórko ZDiT-u)
+
+### Więckowskiego 19 lok. 3U
+* strefa 2
+* 58,59 mkw. = 510 zł
+* lokal od ulicy, parter
+* ogrzewanie elektryczne
+* wymiana elektryki, sanitariatów i naprawa podłogi
+* 3 pomieszczenia
+* ogrzewanie elektryczne
+* róg Więckowskiego/Gdańska – w miarę blisko aktualnej siedziby
+* w lokalu mieścił się sklep z elektronicznym sprzętem pomiarowym
+
+###
+
 
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
