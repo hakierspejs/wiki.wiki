@@ -107,4 +107,22 @@ Zielonej 30 w bramie niestety już nie ma :(
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
 
-Tu będą wypisane lokale.
+Ostatni przetarg był 10 maja.
+
+### Narutowicza 12 lok. 3U
+* strefa 2
+* 73,41 mkw. = 640 zł
+* parter w bramie
+* 5 pomieszczeń
+* w przetargu `Komisja nie przyjęła żadnej ze złożonych ofert.`
+* budynek świeżo po rewitalizacji, trzeba się dowiedzieć, czy zdobycie tego jest w ogóle realne
+* centralne ogrzewanie, ciepła woda
+* lokalizacja tuż obok Opusa
+
+### Narutowicza 12 lok. 4U
+* strefa 2
+* 63,35 mkw. = 550 zł
+* parter w bramie
+* 5 pomieszczeń
+* w przetargu brak ofert
+* reszta inf. jak wyżej
