@@ -13,6 +13,8 @@ To tylko czynsz, trzeba doliczyć opłatę administracyjną dla wspólnoty miesz
 ## Lokale bezprzetargowe – łatwe i szybkie do wynajęcia
 Rozpiska – link na dole strony http://www.zlm.lodz.pl/lokalebp/
 
+Odrzuciłem takie z explicitly wpisaną konieczną wymianą tynków.
+
 ### Gdańska 76 lok. 1U
 * strefa 3
 * 75,23 mkw. = czynsz 640 zł
@@ -82,7 +84,13 @@ Rozpiska – link na dole strony http://www.zlm.lodz.pl/lokalebp/
 * róg Więckowskiego/Gdańska – w miarę blisko aktualnej siedziby
 * w lokalu mieścił się sklep z elektronicznym sprzętem pomiarowym
 
-###
+### Kilińskiego 156 lok. 4U
+* strefa 3
+* 47,50 mkw. = 400 zł
+* I piętro w bramie
+* ogrzewanie elektryczne
+* wymiana elektryki, regulacja okien, demontaż brodzika prysznicowego (?!)
+* między Wigury a Fabryczną, niedaleko parku Źródliska
 
 
 ## Lokale przetargowe
