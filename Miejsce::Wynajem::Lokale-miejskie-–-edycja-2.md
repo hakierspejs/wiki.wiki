@@ -13,8 +13,14 @@ To tylko czynsz, trzeba doliczyć opłatę administracyjną dla wspólnoty miesz
 ## Lokale bezprzetargowe – łatwe i szybkie do wynajęcia
 Rozpiska – link na dole strony http://www.zlm.lodz.pl/lokalebp/
 
-Tu będą wypisane lokale.
-
+### Gdańska 76 lok. 1U
+* strefa 3
+* 75,23 mkw. = czynsz 640 zł
+* parter, lewa oficyna
+* Gdańska między 6 Sierpnia a Struga, naprzeciwko Tesco, koło tego budynku z muralem wydawnictwa Res Polona
+* ogrzewanie elektryczne
+* inst. elektryczna do wymiany
+* prawdopodobnie okna będą stare :(
 
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
