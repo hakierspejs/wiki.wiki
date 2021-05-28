@@ -94,6 +94,15 @@ Zielonej 30 w bramie niestety już nie ma :(
 * wymiana elektryki, regulacja okien, demontaż brodzika prysznicowego (?!)
 * między Wigury a Fabryczną, niedaleko parku Źródliska
 
+### Przybyszewskiego 61 lok. 3U
+* strefa 2
+* 83,66 mkw. = 730 zł
+* od ulicy + w bramie
+* w lokalu mieścił się zakład pogrzebowy
+* `lokal w dobrym stanie technicznym`
+* 5 pomieszczeń
+* lokalizacja taka sobie – okolice skrzyżowania Przybyszewskiego/Kilińskiego
+
 
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
