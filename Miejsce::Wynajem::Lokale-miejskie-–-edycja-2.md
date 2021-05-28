@@ -22,6 +22,25 @@ Rozpiska – link na dole strony http://www.zlm.lodz.pl/lokalebp/
 * inst. elektryczna do wymiany
 * prawdopodobnie okna będą stare :(
 
+### Piotrkowska 113 lok. 6U
+* strefa 2, piwnica
+* 89,33 mkw. = 390 zł (tanio, bo piwnica)
+* nie wiadomo, w jakim stanie – `Protokół z opisem prac koniecznych do wglądu w RON "CENTRUM", ul. Piotrkowska 238.`
+* 5 pomieszczeń
+* centralne ogrzewanie
+* w bramie
+* bardzo dobra lokalizacja, naprzeciwko Hortexu na Piotrkowskiej
+
+### Piotrkowska 113 lok. 9U
+* strefa 2
+* 80,42 mkw. = 700 zł
+* II piętro w bramie
+* kibelek wspólny w klatce schodowej (półpiętro)
+* wymaga wymiany elektryki i położenia wykładziny
+* centralne ogrzewanie
+* 5 pomieszczeń
+* bardzo dobra lokalizacja, naprzeciwko Hortexu na Piotrkowskiej
+
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
 
