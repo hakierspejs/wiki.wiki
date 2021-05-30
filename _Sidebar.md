@@ -18,6 +18,7 @@
     * [[WC]]
     * [[Wodociągi]]
     * [[Energetyka]]
+    * [[Redirector]]
     * [[Reklama]]
     * [[Rozwiązywanie problemów]]
     * [[Współdzielony kalendarz i lista kontaktów]]
