@@ -17,4 +17,4 @@ Kanały:
 
 **Migracja:** -
 
-**Kto kontroluje:** @thinkofher, @d33tah, @BluRaf, @pmysl (operatorzy)
+**Kto kontroluje:** @thinkofher (primary), @d33tah (primary), @BluRaf (secondary), @pmysl (secondary), @ksiezak (op, bridge-man)
