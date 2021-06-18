@@ -92,6 +92,8 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 	- u mnie w domu jeszcze w obiegu jest opakowanie gorczycy (i chyba jeszcze jakiejś innej przyprawy -- z kategorii tych suszonych) pamiętające PRL -- i nikt się dotąd nie otruł, choć ma już ponad 30 lat
 	- ale są w spejsie osoby, które nawet takiemu przeterminowaniu nie ufają
 
+2. Talerze (zwykłe lub papierowe) ~ kpc ~ deetach
+
 ## Drobnica (w tym elektroniczna)
 
 1. Śrubki do dysków twardych #6-32 UNC, sztuk 20-24 ~BluRaf
