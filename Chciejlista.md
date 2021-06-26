@@ -13,6 +13,7 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 1. złączki do ethernet https://allegro.pl/oferta/adapter-zlacznik-sieciowy-ethernet-rj-45-lacznik-9293636420
 	- w sensie zmieniacze płci / barelki / beczki / jak zwał tak zwał
 3. Laptop/komputer x86-64 dowolny gdzie da sie odpalić ubuntu ~cytP450
+	- jest jakiś zestaw na AMD FX-6300 + AMD 990X, brakuje obudowy, storage i ewentualnie karty graficznej (chyba, że Radeon X550 na razie wystarczy) ~bluraf
 4. przewody na 12V (50m) czarne i czerwone, coś podobne do https://www.aphelektra.com/1-zylowe-zasilajace/2750-przewod-1zyla-035mm-flry-b-rozne-kolory-1-mb.html  ~cytP450
 5. Monitor na HDMI ~d33tah
 	- jak rozumiem, tak żeby móc sobie bardziej komfortowo popracować z laptopem? ~kpc
@@ -32,11 +33,14 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 	- taki przenośny, żeby można było weryfikować pobór prądu konkretnych urządzeń
 13. Kable HDMI ~d33tah i inne ~kpc
     - im więcej tym lepiej, mamy sporo monitorów w spejsie
+14. Obudowa ATX ~bluraf
+15. Sprawne dyski SATA - patrz punkt 3 ~bluraf
 
 ## Łączność
 
 1. Jakiś SDR ~d33tah
    - czy ktoś nie przywiózł RTL-SDR? chyba w którejś torbie znaleźliśmy z BluRafem ~kpc
+	- Jest RTL-SDR na regale, ofc przydałaby się lepsza antena ~bluraf
 
 ## Komputerowe
 
@@ -44,6 +48,7 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
    - Bardziej w kategorii pytania. Wiem, że prawdziwy haker posługuje się tylko klawiaturą, ale przy obsłudze interfejsów użytkownika rzeczy w okolicach BIOS-u w dzisiejszych czasach jednak myszka się przydaje... Może dobrze by było jakąś myszkę jednak pod ręką gdzieś w Spejsie mieć? ~kpc
 
 2. Stojaki/nogi do monitorów. ~kpc
+	- najprościej z uchwytami VESA, chyba że komuś będzie się chciało polować na oryginalne nogi od obecnych monitorów ~bluraf
 
 
 ## Lab elektroniczny
@@ -63,6 +68,7 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 17. tester tranzystorow ~ Aleksy W
 18. zestaw śrubek we wszystkich standardowych rozmiarach
 19. Miernik cęgowy (Unity?) ~kpc, nuke
+20. Plecionka lol ~bluraf
 
 ## Remont/naprawy siedziby
 
@@ -92,7 +98,7 @@ Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostaw
 	- u mnie w domu jeszcze w obiegu jest opakowanie gorczycy (i chyba jeszcze jakiejś innej przyprawy -- z kategorii tych suszonych) pamiętające PRL -- i nikt się dotąd nie otruł, choć ma już ponad 30 lat
 	- ale są w spejsie osoby, które nawet takiemu przeterminowaniu nie ufają
 
-2. Talerze (zwykłe lub papierowe) ~ kpc ~ deetach
+2. Talerze (zwykłe lub papierowe) ~ kpc ~ deetah
 
 ## Drobnica (w tym elektroniczna)
 
