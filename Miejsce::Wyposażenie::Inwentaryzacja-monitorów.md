@@ -13,7 +13,7 @@ Urządzenia:
 - [NOP] LG Flatron L1952S - biały obraz, ledwo widoczny OSD - dostarczył kto?
 - [OK.] Dell E177FPc - dostarczył kto?
 - [OK.] Samsung GH17LS - dostarczył kto?
-- [???] emachines E15Tr 568 - brak zasilacza - dostarczył kto?
+- [???] emachines E15Tr 568 - brak zasilacza -- działa (zasilanie center positive, działa na zasilaczu od adaptera do HDD Jacka) - dostarczył kto?
 - [OK!] Dell 1708FPb - dostarczył kto?
 - [OK!] Hyundai N71S - dostarczył kto?
 
