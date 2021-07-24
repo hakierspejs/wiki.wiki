@@ -88,7 +88,7 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- https://allegro.pl/oferta/stacja-na-gorace-powietrze-hotair-858d-hot-air-8452428087 
 1. pęsety (dla SMD) ~ Aleksy W
 1. LC-tester ~ Aleksy W
-1. tester tranzystoroó ~ Aleksy W
+1. tester tranzystorów ~ Aleksy W
 1. Miernik cęgowy (Uni-T?) ~kpc, nuke
 1. Coś w czym można by jakoś uporządkować komponenty elektroniczne. Obecnie znalezienie potrzebnego rezystora, kondensatora, tranzystora itp. w zasobach Spejsu to jest jakaś tragedia. ~kpc
   - może coś w tym stylu? https://allegro.pl/oferta/regal-szufladki-warsztatowe-organizer-modulowy-35m-9165273298 albo https://www.gotronik.pl/regal-z-64-szufladami-p-4949.html ~d33
