@@ -13,16 +13,18 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 1. zestaw śrubek we wszystkich standardowych rozmiarach
 	- Śrubki do dysków twardych #6-32 UNC, sztuk 20-24 ~BluRaf
 1. Bezpieczniki do elektroniki ~kpc
+   * niby jakieś są, ale czy w wystarczającej ilości?
 1. Groty do lutownicy ~kpc
 1. Izopropanol ~kpc
 	- byle nie spożywać :) potrzebowałem przeczyścić zasyfione PCB i nie miałem czym
 	- najlepiej kupić jedną lub dwie butelki ze spryskiwaczem i później tylko uzupełniać z kilkulitrowych butelek ~bluraf
 1. Plecionka! ~bluraf
 1. CYNA! ~bluraf
-1. Trytytki ~kpc
+1. ~~Trytytki ~kpc~~ są
 	- No to najprościej chyba na stare PCI. Na pewno komuś gdzieś taka zalega :slight_smile: Tylko pytanie, czy tam wejdzie karta ze standardowym śledziem… Już zdarzyło mi się mocować na trytytki kartę sieciową w komputerze, gdzie wchodziły tylko karty ze śledziem niskoprofilowym. I nie chcę tego robić drugi raz :slight_smile: Swoją drogą, mamy kolejną rzecz, której brakuje w HS-ie, a jest przydatna (trytytki).
 	- trochę idzie znaleźć w moim pudełku, częstujcie się ~d33tah
 1. Papier samoprzylepny A4, do drukowania etykiet ~d33tah
+   * jest, ale niekompatybilny z drukarkami laserowymi... potrzebny nam albo kompatybilny papier, albo drukarka atramentowa
 
 
 ## Elektronika (w sensie urządzeń konsumenckich)
@@ -31,10 +33,12 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- w sensie zmieniacze płci / barelki / beczki / jak zwał tak zwał
 1. Laptop/komputer x86-64 dowolny gdzie da sie odpalić ubuntu !cytP450
 	- jest jakiś zestaw na AMD FX-6300 + AMD 990X, brakuje obudowy, storage i ewentualnie karty graficznej (chyba, że Radeon X550 na razie wystarczy) bluraf
+          * zestaw jest złożony
 1. przewody na 12V (50m) czarne i czerwone, coś podobne do https://www.aphelektra.com/1-zylowe-zasilajace/2750-przewod-1zyla-035mm-flry-b-rozne-kolory-1-mb.html  ~cytP450
 1. Monitor na HDMI ~d33tah
 	- jak rozumiem, tak żeby móc sobie bardziej komfortowo popracować z laptopem? ~kpc
 	- Jest telewizor z HDMI oraz kabel HDMI-DVI, gdzie ten ostatni powinien współpracować dobrze z monitorami ~bluraf
+          * ale chyba jedyny monitor z DVI, jaki mamy, nie ma nogi.
 1. Led-stripy, żeby zrobić hakiersko-świąteczny klimacik ~d33tah
 1. Kamera do wideokonferencji ~kpc
 	- mamy już dobre audio, jeszcze video nam brakuje do tego, by móc robić porządne spotkania hybrydowe ~kpc
@@ -43,6 +47,7 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- takie "nice to have" - argumentacja jest taka, że to jest typ rzeczy która może nam kogoś przyciągnąć, plus zwykle człowiek chętnie by się tym pobawił ale cebula boli bo wiadomo że po jakimś czasie to się znudzi
 	- Kompatybilne z Google Cardboard (ale z materiału trwalszego niż karton) mogą być? Pytanie jak z oprogramowaniem na smartfony ;D ~bluraf
 1. licznik z możliwością automatycznego monitorowania prądu ~d33tah
+   * licznik już jest i jest zainstalowany; do ogarnięcia jest komunikacja z nim.
 1. air blower ~kpc
 	- istnieją np. takie wynalazki: https://archiwum.allegro.pl/oferta/it-dusters-compucleaner-xpert-staubgeblse-i7621753264.html -- może znalazłby się coś tańszego
 	- żeby móc przedmuchiwać wnętrza urządzeń bez kupowania sprężonego powietrza
@@ -52,8 +57,8 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- taki przenośny, żeby można było weryfikować pobór prądu konkretnych urządzeń
 1. Kable HDMI ~d33tah i inne ~kpc
     - im więcej tym lepiej, mamy sporo monitorów w spejsie
-1. Obudowa ATX ~bluraf
 1. Sprawne dyski SATA - patrz punkt 3 ~bluraf
+1. Labelarka ~kpc
 
 
 ## Łączność
@@ -65,8 +70,6 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 
 ## Komputerowe
 
-1. Myszka ~kpc
-   - Bardziej w kategorii pytania. Wiem, że prawdziwy haker posługuje się tylko klawiaturą, ale przy obsłudze interfejsów użytkownika rzeczy w okolicach BIOS-u w dzisiejszych czasach jednak myszka się przydaje... Może dobrze by było jakąś myszkę jednak pod ręką gdzieś w Spejsie mieć? ~kpc
 1. Stojaki/nogi do monitorów. ~kpc
 	- najprościej z uchwytami VESA, chyba że komuś będzie się chciało polować na oryginalne nogi od obecnych monitorów ~bluraf
 
@@ -80,16 +83,13 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- Zgaduję, że chodzi o różnego rodzaju płytki deweloperskie. Najwygodniej skorzystać z układów wspierany przez SymbiFlow, czyli albo Lattice ICE40/ECP5 (w zależności od wielkości projektu), albo QuickLogic. Aczkolwiek systemami na układach Xilinxa/AMD lub Altery/Intel też nie pogardzimy :) ~bluraf
 1. Logic analyzer ~d33tah
 1. Generator przebiegów ~kpc
-1. Zamocowana do czegoś ręka ~kpc
-	- tak sobie myślę, że najlepsza byłaby taka, którą daje się zamocować tymczasowo do krawędzi stołu, coś w stylu: https://yaboo.pl/pol_pl_Trzecia-reka-uchwyt-z-lupa-4-krokodylki-magnes-3934_1.png https://a.allegroimg.com/original/1e0ae5/b5e6c98c4f08ad3835b7df57fac9 ~kpc
-	- Są już dwie uchwyty do PCB, także można w teorii ten punkt już wykreślić ~bluraf
 1. Hot air! ~ Aleksy W ewentualnie 
 	* https://allegro.pl/oferta/rozlutownica-yihua-948-ii-hot-air-10-grotow-cyna-8638095355 
 	* https://allegro.pl/oferta/stacja-na-gorace-powietrze-hotair-858d-hot-air-8452428087 
 1. pęsety (dla SMD) ~ Aleksy W
 1. LC-tester ~ Aleksy W
-1. tester tranzystorow ~ Aleksy W
-1. Miernik cęgowy (Unity?) ~kpc, nuke
+1. tester tranzystoroó ~ Aleksy W
+1. Miernik cęgowy (Uni-T?) ~kpc, nuke
 1. Coś w czym można by jakoś uporządkować komponenty elektroniczne. Obecnie znalezienie potrzebnego rezystora, kondensatora, tranzystora itp. w zasobach Spejsu to jest jakaś tragedia. ~kpc
   - może coś w tym stylu? https://allegro.pl/oferta/regal-szufladki-warsztatowe-organizer-modulowy-35m-9165273298 albo https://www.gotronik.pl/regal-z-64-szufladami-p-4949.html ~d33
 
