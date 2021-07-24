@@ -24,7 +24,7 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- No to najprościej chyba na stare PCI. Na pewno komuś gdzieś taka zalega :slight_smile: Tylko pytanie, czy tam wejdzie karta ze standardowym śledziem… Już zdarzyło mi się mocować na trytytki kartę sieciową w komputerze, gdzie wchodziły tylko karty ze śledziem niskoprofilowym. I nie chcę tego robić drugi raz :slight_smile: Swoją drogą, mamy kolejną rzecz, której brakuje w HS-ie, a jest przydatna (trytytki).
 	- trochę idzie znaleźć w moim pudełku, częstujcie się ~d33tah
 1. Papier samoprzylepny A4, do drukowania etykiet ~d33tah
-   * jest, ale niekompatybilny z drukarkami laserowymi... potrzebny nam albo kompatybilny papier, albo drukarka atramentowa
+   - jest, ale niekompatybilny z drukarkami laserowymi... potrzebny nam albo kompatybilny papier, albo drukarka atramentowa
 
 
 ## Elektronika (w sensie urządzeń konsumenckich)
@@ -33,12 +33,12 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- w sensie zmieniacze płci / barelki / beczki / jak zwał tak zwał
 1. Laptop/komputer x86-64 dowolny gdzie da sie odpalić ubuntu !cytP450
 	- jest jakiś zestaw na AMD FX-6300 + AMD 990X, brakuje obudowy, storage i ewentualnie karty graficznej (chyba, że Radeon X550 na razie wystarczy) bluraf
-          * zestaw jest złożony
+          - zestaw jest złożony
 1. przewody na 12V (50m) czarne i czerwone, coś podobne do https://www.aphelektra.com/1-zylowe-zasilajace/2750-przewod-1zyla-035mm-flry-b-rozne-kolory-1-mb.html  ~cytP450
 1. Monitor na HDMI ~d33tah
 	- jak rozumiem, tak żeby móc sobie bardziej komfortowo popracować z laptopem? ~kpc
 	- Jest telewizor z HDMI oraz kabel HDMI-DVI, gdzie ten ostatni powinien współpracować dobrze z monitorami ~bluraf
-          * ale chyba jedyny monitor z DVI, jaki mamy, nie ma nogi.
+          - ale chyba jedyny monitor z DVI, jaki mamy, nie ma nogi.
 1. Led-stripy, żeby zrobić hakiersko-świąteczny klimacik ~d33tah
 1. Kamera do wideokonferencji ~kpc
 	- mamy już dobre audio, jeszcze video nam brakuje do tego, by móc robić porządne spotkania hybrydowe ~kpc
@@ -47,7 +47,7 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- takie "nice to have" - argumentacja jest taka, że to jest typ rzeczy która może nam kogoś przyciągnąć, plus zwykle człowiek chętnie by się tym pobawił ale cebula boli bo wiadomo że po jakimś czasie to się znudzi
 	- Kompatybilne z Google Cardboard (ale z materiału trwalszego niż karton) mogą być? Pytanie jak z oprogramowaniem na smartfony ;D ~bluraf
 1. licznik z możliwością automatycznego monitorowania prądu ~d33tah
-   * licznik już jest i jest zainstalowany; do ogarnięcia jest komunikacja z nim.
+   - licznik już jest i jest zainstalowany; do ogarnięcia jest komunikacja z nim.
 1. air blower ~kpc
 	- istnieją np. takie wynalazki: https://archiwum.allegro.pl/oferta/it-dusters-compucleaner-xpert-staubgeblse-i7621753264.html -- może znalazłby się coś tańszego
 	- żeby móc przedmuchiwać wnętrza urządzeń bez kupowania sprężonego powietrza
@@ -84,8 +84,8 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 1. Logic analyzer ~d33tah
 1. Generator przebiegów ~kpc
 1. Hot air! ~ Aleksy W ewentualnie 
-	* https://allegro.pl/oferta/rozlutownica-yihua-948-ii-hot-air-10-grotow-cyna-8638095355 
-	* https://allegro.pl/oferta/stacja-na-gorace-powietrze-hotair-858d-hot-air-8452428087 
+	- https://allegro.pl/oferta/rozlutownica-yihua-948-ii-hot-air-10-grotow-cyna-8638095355 
+	- https://allegro.pl/oferta/stacja-na-gorace-powietrze-hotair-858d-hot-air-8452428087 
 1. pęsety (dla SMD) ~ Aleksy W
 1. LC-tester ~ Aleksy W
 1. tester tranzystoroó ~ Aleksy W
