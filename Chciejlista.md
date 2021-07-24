@@ -20,7 +20,7 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- najlepiej kupić jedną lub dwie butelki ze spryskiwaczem i później tylko uzupełniać z kilkulitrowych butelek ~bluraf
 1. Plecionka! ~bluraf
 1. CYNA! ~bluraf
-1. ~~Trytytki ~kpc~~ są
+1. ~~Trytytki -kpc~~ są
 	- No to najprościej chyba na stare PCI. Na pewno komuś gdzieś taka zalega :slight_smile: Tylko pytanie, czy tam wejdzie karta ze standardowym śledziem… Już zdarzyło mi się mocować na trytytki kartę sieciową w komputerze, gdzie wchodziły tylko karty ze śledziem niskoprofilowym. I nie chcę tego robić drugi raz :slight_smile: Swoją drogą, mamy kolejną rzecz, której brakuje w HS-ie, a jest przydatna (trytytki).
 	- trochę idzie znaleźć w moim pudełku, częstujcie się ~d33tah
 1. Papier samoprzylepny A4, do drukowania etykiet ~d33tah
