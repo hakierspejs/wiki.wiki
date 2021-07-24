@@ -33,12 +33,12 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 	- w sensie zmieniacze płci / barelki / beczki / jak zwał tak zwał
 1. Laptop/komputer x86-64 dowolny gdzie da sie odpalić ubuntu !cytP450
 	- jest jakiś zestaw na AMD FX-6300 + AMD 990X, brakuje obudowy, storage i ewentualnie karty graficznej (chyba, że Radeon X550 na razie wystarczy) bluraf
-              - zestaw jest złożony
+		- zestaw jest złożony
 1. przewody na 12V (50m) czarne i czerwone, coś podobne do https://www.aphelektra.com/1-zylowe-zasilajace/2750-przewod-1zyla-035mm-flry-b-rozne-kolory-1-mb.html  ~cytP450
 1. Monitor na HDMI ~d33tah
 	- jak rozumiem, tak żeby móc sobie bardziej komfortowo popracować z laptopem? ~kpc
 	- Jest telewizor z HDMI oraz kabel HDMI-DVI, gdzie ten ostatni powinien współpracować dobrze z monitorami ~bluraf
-              - ale chyba jedyny monitor z DVI, jaki mamy, nie ma nogi.
+		- ale chyba jedyny monitor z DVI, jaki mamy, nie ma nogi.
 1. Led-stripy, żeby zrobić hakiersko-świąteczny klimacik ~d33tah
 1. Kamera do wideokonferencji ~kpc
 	- mamy już dobre audio, jeszcze video nam brakuje do tego, by móc robić porządne spotkania hybrydowe ~kpc
