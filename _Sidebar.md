@@ -37,6 +37,7 @@
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
+    * [Chciejlista](https://github.com/hakierspejs/wiki/wiki/Chciejlista)
   * [[Okna|Miejsce::Okna]]
 
 * [[Projekty]]
