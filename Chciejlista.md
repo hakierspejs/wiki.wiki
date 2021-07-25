@@ -108,14 +108,15 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 ## DIY
 
 1. Klej, np. cyjanoakrylowy. Marti chciała sobie skleić buta i się okazało że nie ma raczej czym ~d33tah (Marti is just crying a river)
-1. Imadło małe ~ Aleksy W @a44ce20e03
-1. Imadło duże ~ Aleksy W @a44ce20e03
-1. Wiertarka Stolowa duża ~ Aleksy W @a44ce20e03
-1. Wiertarka Stolowa mała ~ Aleksy W @a44ce20e03
+1. Wiertarka Stolowa mała wiertła 0.5-5mm do wiercenia obudów i płytek  ~ Aleksy W @a44ce20e03
+1. [zestaw gwintowników i narzynek](https://allegro.pl/oferta/zestaw-narzynek-i-gwintownikow-110-el-kalibrowniki-10174783986) ~ Aleksy W @a44ce20e03 
+1. [Imadło małe](https://www.obi.pl/sciski-stolarskie-i-imadla/ellix-imadlo-stolowe-50-mm/p/4269171) ~ Aleksy W @a44ce20e03
+1. [Imadło duże](https://www.leroymerlin.pl/warsztat/wyposazenie-warsztatu/imadla/imadlo-slusarskie-100-mm-proline,p480255,l854.html) ~ Aleksy W @a44ce20e03
+1. [Wiertarka Stolowa duża](https://allegro.pl/oferta/kraft-dele-ec510-wiertarka-kolumnowa-1550w-10728046426) ~ Aleksy W @a44ce20e03
+1. piła tarczowa ~ Aleksy W @a44ce20e03
 1. spawarka tig ~ Aleksy W @a44ce20e03
 1. tokarka ~ Aleksy W @a44ce20e03
 1. cięcie laserowe ~ Aleksy W @a44ce20e03
-1. piła tarczowa ~ Aleksy W @a44ce20e03
 1. Wyrzynarka ~ Aleksy W @a44ce20e03
 1. Frezarka ~ Aleksy W @a44ce20e03
 
