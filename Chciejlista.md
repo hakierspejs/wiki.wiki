@@ -115,6 +115,7 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 1. [Imadło duże](https://www.leroymerlin.pl/warsztat/wyposazenie-warsztatu/imadla/imadlo-slusarskie-100-mm-proline,p480255,l854.html) ~ Aleksy W @a44ce20e03
 1. [Wiertarka Stolowa duża](https://allegro.pl/oferta/kraft-dele-ec510-wiertarka-kolumnowa-1550w-10728046426) ~ Aleksy W @a44ce20e03
 1. piła tarczowa ~ Aleksy W @a44ce20e03
+1. [PIŁA UKOŚNICA](https://a.allegroimg.com/s512/1144dd/5dbf7da34a629fe23e9e0c7f9848/PILA-UKOSNA-UKOSNICA-do-Drewna-2100W-Pilarka-LASER)  ~ Aleksy W @a44ce20e03
 1. spawarka tig ~ Aleksy W @a44ce20e03
 1. tokarka ~ Aleksy W @a44ce20e03
 1. cięcie laserowe ~ Aleksy W @a44ce20e03
