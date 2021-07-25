@@ -108,6 +108,7 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 ## DIY
 
 1. Klej, np. cyjanoakrylowy. Marti chciała sobie skleić buta i się okazało że nie ma raczej czym ~d33tah (Marti is just crying a river)
+1. klocki konstrukcyjne metalowe (pozwalają na szybkie prototypowanie, może na start jakiś mały zestaw, [coś podobne do tego](https://allegro.pl/oferta/rajdowka-eitech-c62-klocki-konstrukcyjne-metalowe-10090897808))  ~ Aleksy W @a44ce20e03
 1. Wiertarka Stolowa mała wiertła 0.5-5mm do wiercenia obudów i płytek  ~ Aleksy W @a44ce20e03
 1. [zestaw gwintowników i narzynek](https://allegro.pl/oferta/zestaw-narzynek-i-gwintownikow-110-el-kalibrowniki-10174783986) ~ Aleksy W @a44ce20e03 
 1. [Imadło małe](https://www.obi.pl/sciski-stolarskie-i-imadla/ellix-imadlo-stolowe-50-mm/p/4269171) ~ Aleksy W @a44ce20e03
