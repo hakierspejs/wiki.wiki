@@ -29,36 +29,40 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 
 ## Elektronika (w sensie urządzeń konsumenckich)
 
-1. złączki do ethernet https://allegro.pl/oferta/adapter-zlacznik-sieciowy-ethernet-rj-45-lacznik-9293636420
-	- w sensie zmieniacze płci / barelki / beczki / jak zwał tak zwał
-1. Laptop/komputer x86-64 dowolny gdzie da sie odpalić ubuntu !cytP450
+* złączki do ethernet https://allegro.pl/oferta/adapter-zlacznik-sieciowy-ethernet-rj-45-lacznik-9293636420
+      - w sensie zmieniacze płci / barelki / beczki / jak zwał tak zwał
+* różne [kable do płytek stykowych](https://www.aphelektra.com/akcesoria-do-plytek-stykowych/822-kable-10szt-do-plytek-stykowych-gniazdo-gniazdo-.html) (wtyk-wtyk, wtyk-gniazdo, gniazdo-gniazdo) ~ Aleksy W @a44ce20e03
+* płytki stykowe IMHO warto kupić po kilka sztuk, bo zawsze do czegoś się korzysta. ~ Aleksy W @a44ce20e03
+
+![](https://www.aphelektra.com/8487-large_default/plytka-stykowa-170-pol.jpg) ![](https://www.aphelektra.com/6948-large_default/plytka-stykowa-400-pol.jpg)
+*  Laptop/komputer x86-64 dowolny gdzie da sie odpalić ubuntu ~ Aleksy W @a44ce20e03
 	- jest jakiś zestaw na AMD FX-6300 + AMD 990X, brakuje obudowy, storage i ewentualnie karty graficznej (chyba, że Radeon X550 na razie wystarczy) bluraf
 		- zestaw jest złożony
-1. przewody na 12V (50m) czarne i czerwone, coś podobne do https://www.aphelektra.com/1-zylowe-zasilajace/2750-przewod-1zyla-035mm-flry-b-rozne-kolory-1-mb.html  ~cytP450
-1. Monitor na HDMI ~d33tah
+*  przewody na 12V (50m) czarne i czerwone, coś podobne do https://www.aphelektra.com/1-zylowe-zasilajace/2750-przewod-1zyla-035mm-flry-b-rozne-kolory-1-mb.html  ~ Aleksy W @a44ce20e03
+*  Monitor na HDMI ~d33tah
 	- jak rozumiem, tak żeby móc sobie bardziej komfortowo popracować z laptopem? ~kpc
 	- Jest telewizor z HDMI oraz kabel HDMI-DVI, gdzie ten ostatni powinien współpracować dobrze z monitorami ~bluraf
 		- ale chyba jedyny monitor z DVI, jaki mamy, nie ma nogi.
-1. Led-stripy, żeby zrobić hakiersko-świąteczny klimacik ~d33tah
-1. Kamera do wideokonferencji ~kpc
+*  Led-stripy, żeby zrobić hakiersko-świąteczny klimacik ~d33tah
+*  Kamera do wideokonferencji ~kpc
 	- mamy już dobre audio, jeszcze video nam brakuje do tego, by móc robić porządne spotkania hybrydowe ~kpc
 	- pytanie, co wymyślić... raczej nie chcemy takiej małej tandetnej jak do domu do przyczepienia do monitora; z drugiej strony -- takie profesjonalne przeznaczone do salek w biurach to koszt rzędu 1000 zł... przydałby się też chyba obiektyw typu "rybie oko", by było lepiej widać, co się dzieje dookoła w Spejsie
-1. Okulary VR ~d33tah
+*  Okulary VR ~d33tah
 	- takie "nice to have" - argumentacja jest taka, że to jest typ rzeczy która może nam kogoś przyciągnąć, plus zwykle człowiek chętnie by się tym pobawił ale cebula boli bo wiadomo że po jakimś czasie to się znudzi
 	- Kompatybilne z Google Cardboard (ale z materiału trwalszego niż karton) mogą być? Pytanie jak z oprogramowaniem na smartfony ;D ~bluraf
-1. licznik z możliwością automatycznego monitorowania prądu ~d33tah
+*  licznik z możliwością automatycznego monitorowania prądu ~d33tah
    - licznik już jest i jest zainstalowany; do ogarnięcia jest komunikacja z nim.
-1. air blower ~kpc
+*  air blower ~kpc
 	- istnieją np. takie wynalazki: https://archiwum.allegro.pl/oferta/it-dusters-compucleaner-xpert-staubgeblse-i7621753264.html -- może znalazłby się coś tańszego
 	- żeby móc przedmuchiwać wnętrza urządzeń bez kupowania sprężonego powietrza
 	- kiedyś, jak będziemy mieć hard room, pewnie będziemy mieć kompresor z prawdziwego zdarzenia, ale na obecnym etapie -- to zajmuje za dużo miejsca, jest za głośne i za drogie
 	- tanią alternatywą może być stary odkurzacz typu "jamnik" z funkcją nadmuchu powietrza
-1. WATOMIERZ ~kpc
+*  WATOMIERZ ~kpc
 	- taki przenośny, żeby można było weryfikować pobór prądu konkretnych urządzeń
-1. Kable HDMI ~d33tah i inne ~kpc
+*  Kable HDMI ~d33tah i inne ~kpc
     - im więcej tym lepiej, mamy sporo monitorów w spejsie
-1. Sprawne dyski SATA - patrz punkt 3 ~bluraf
-1. Labelarka ~kpc
+*  Sprawne dyski SATA - patrz punkt 3 ~bluraf
+*  Labelarka ~kpc
 
 
 ## Łączność
@@ -103,16 +107,17 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 
 ## DIY
 
-1. Imadło ~ Aleksy W
-1. ~~hot glue  ~ Aleksy W - musi być w hs-ie~~
-1. Wiertarka Stolowa ~ Aleksy W
-1. spawarka tig ~ Aleksy W
-1. tokarka ~ Aleksy W 
-1. cięcie laserowe ~ Aleksy W 
-1. piła tarczowa ~ Aleksy W 
-1. Wyrzynarka ~ Aleksy W
-1. Frezarka ~ Aleksy W
-1. Klej, np. cyjanoakrylowy. Marti chciała sobie skleić buta i się okazało że nie ma raczej czym ~d33tah (Marti is just crying a river)
+1. Klej, np. cyjanoakrylowy. Marti chciała sobie skleić buta i się okazało że nie ma raczej czym ~d33tah (Marti is just crying a river)
+1. Imadło małe ~ Aleksy W @a44ce20e03
+1. Imadło duże ~ Aleksy W @a44ce20e03
+1. Wiertarka Stolowa duża ~ Aleksy W @a44ce20e03
+1. Wiertarka Stolowa mała ~ Aleksy W @a44ce20e03
+1. spawarka tig ~ Aleksy W @a44ce20e03
+1. tokarka ~ Aleksy W @a44ce20e03
+1. cięcie laserowe ~ Aleksy W @a44ce20e03
+1. piła tarczowa ~ Aleksy W @a44ce20e03
+1. Wyrzynarka ~ Aleksy W @a44ce20e03
+1. Frezarka ~ Aleksy W @a44ce20e03
 
 
 ## Kuchenno-higieniczne
