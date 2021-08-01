@@ -88,3 +88,10 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * 5 pomieszczeń
 * niby wymóg wymiany instalacji elektrycznej i **okien**
 * brak kibla, ale niby jest tam instalacja kanalizacyjna
+
+### Nawrot 74 lok. 3U
+* strefa 3
+* 114,94 mkw. + piwnica 6,01 mkw. = 1001 zł
+* lokal w bramie
+* 7 pomieszczeń
+* wymiana elektryki, drzwi, kibla
