@@ -37,6 +37,7 @@ Z wykazu: http://www.zlm.lodz.pl/bip/pliki2021/LU_GM_LICYTACJA_20210617_wykaz_lo
 * 4 pomieszczenia
 * _Rekomendowany zakres remontu lokalu: - wymiana osprzętu sanitarnego_
 * blisko aktualnej siedziby
+* ogrzewanie centralne
 * budynek w ewidencji zabytków
 
 ### Zielona 30 lok. 3U
