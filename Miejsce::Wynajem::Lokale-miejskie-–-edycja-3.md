@@ -95,6 +95,7 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * strefa 3
 * 114,94 mkw. + piwnica 6,01 mkw. = 1001 zł
 * lokal w bramie
+* lokalizacja na wysokości placu Zwycięstwa -- też fajna
 * 7 pomieszczeń
 * wymiana elektryki, drzwi, kibla
 * ogrzewanie elektryczne
