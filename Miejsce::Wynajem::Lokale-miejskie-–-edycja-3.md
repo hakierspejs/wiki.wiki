@@ -62,7 +62,7 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 
 Z wykazu: http://www.zlm.lodz.pl/bip/pliki2021/LU_GM_LICYTACJA_20210617_wykaz_lokali.pdf
 
-### Kilińskiego 206 lok. 3U
+### [Kilińskiego 206 lok. 3U](https://www.openstreetmap.org/node/2607367852)
 * strefa 3
 * 151,82 mkw. = 1288 zł
 * parter w bramie
