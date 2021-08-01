@@ -11,7 +11,7 @@ Piwnica – cena / 2
 To tylko czynsz, trzeba doliczyć opłatę administracyjną dla wspólnoty mieszkaniowej.
 
 ## Lokale bezprzetargowe – łatwe i szybkie do wynajęcia
-
+Wykaz: http://www.zlm.lodz.pl/lokalebp/ZLM_LU_BP_20210701.pdf
 
 
 ## Lokale przetargowe
