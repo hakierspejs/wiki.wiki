@@ -72,7 +72,7 @@ Z wykazu: http://www.zlm.lodz.pl/bip/pliki2021/LU_GM_LICYTACJA_20210617_wykaz_lo
 * ogrz. centralne
 * **lokal w dobrym stanie technicznym**
 
-### Zielona 25 lok. 4U
+### [Zielona 25 lok. 4U](https://www.openstreetmap.org/node/7986243106)
 * strefa 2
 * piwnica 73,94 mkw. = 323 zł
 * 4 pomieszczenia
@@ -81,7 +81,7 @@ Z wykazu: http://www.zlm.lodz.pl/bip/pliki2021/LU_GM_LICYTACJA_20210617_wykaz_lo
 * ogrzewanie centralne
 * budynek w ewidencji zabytków
 
-### Zielona 30 lok. 3U
+### [Zielona 30 lok. 3U](https://www.openstreetmap.org/node/1875690475)
 * strefa 3
 * 131,20 mkw. = 1113 zł
 * bliżej naszej aktualnej siedziby się nie da xD to ten lokal w naszej bramie na końcu
@@ -89,7 +89,7 @@ Z wykazu: http://www.zlm.lodz.pl/bip/pliki2021/LU_GM_LICYTACJA_20210617_wykaz_lo
 * niby wymaga wymiany podłóg i drzwi, ale tak jak zerkaliśmy do tego lokalu przez okna, niekoniecznie tak musi w naszym przypadku być
 * ogrzewanie elektryczne
 
-### Żeromskiego 54 lok. 2U
+### [Żeromskiego 54 lok. 2U](https://www.openstreetmap.org/node/1953548838)
 * strefa 3
 * 81,80 mkw. = 694 zł
 * blisko aktualnej siedziby
