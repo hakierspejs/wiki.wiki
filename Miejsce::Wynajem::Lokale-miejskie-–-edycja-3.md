@@ -49,7 +49,26 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * strefa 3
 * 81,80 mkw. = 694 zł
 * blisko aktualnej siedziby
+* 2 pomieszczenia
 * ogrzewanie elektryczne
 * WC poza lokalem
 * budynek w ewidencji zabytków
 * wymiana osprzętu elektrycznego, okna i drzwi do regulacji
+
+### Piotrkowska 8 lok. 1U
+* strefa 2
+* 74,90 mkw. = 654 zł
+* parter w bramie
+* 5 pomieszczeń
+* ogrzewanie elektryczne
+* wymaga malowania drzwi, okien i wymiany kibla
+* budynek w ewidencji zabytków
+
+### Próchnika 19 lok. 3U
+* strefa 3
+* 88,23 mkw. = 749 zł
+* parter w bramie
+* 5 pomieszczeń
+* ogrzewanie elektryczne
+* wymaga malowania ścian, sufitów i wymiany kibla oraz gniazdek elektr.
+* budynek w ewidencji zabytków
