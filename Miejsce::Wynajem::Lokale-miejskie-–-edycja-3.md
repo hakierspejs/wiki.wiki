@@ -13,6 +13,44 @@ To tylko czynsz, trzeba doliczyć opłatę administracyjną dla wspólnoty miesz
 ## Lokale bezprzetargowe – łatwe i szybkie do wynajęcia
 Wykaz: http://www.zlm.lodz.pl/lokalebp/ZLM_LU_BP_20210701.pdf
 
+### Piotrkowska 113 lok. 6U
+* strefa 2, piwnica
+* 89,33 mkw. = 390 zł (tanio, bo piwnica)
+* nie wiadomo, w jakim stanie – `Protokół z opisem prac koniecznych do wglądu w RON "CENTRUM", ul. Piotrkowska 238.`
+* 5 pomieszczeń
+* centralne ogrzewanie
+* w bramie
+* bardzo dobra lokalizacja, naprzeciwko Hortexu na Piotrkowskiej
+
+### Piotrkowska 122A, lok. 9U
+* strefa 2
+* 76,52 mkw. = 670 zł
+* suteryna i parter w bramie
+* 2 pomieszczenia
+* ogrzewane elektryczne
+* wymiana elektryki, wymiana wod/kan, naprawa drzwi i okien
+* WC?
+* lokalizacja – róg Piotrkowska/Nawrot
+
+### Piotrkowska 175 lok. 16U
+* strefa 2 piwnica
+* 91,46 mkw. = 400 zł (tanio, bo piwnica)
+* piwnica w bramie
+* `Lokal wymaga przeprowadzenia szeregu prac remontowych. Protokół z opisem prac koniecznych do wglądu w RON "CENTRUM", ul. Piotrkowska 238.`
+* ogrzewanie?
+* 3 pomieszczenia
+* bardzo dobra lokalizacja, Piotrkowska w pobliżu Stajni Jednorożców, w kierunku Żwirki (podwórko ZDiT-u)
+
+### Piłsudskiego 67 lok. 23U
+* strefa 3
+* 120,11 mkw. = 1019 zł
+* I piętro w bramie
+* przy skrzyżowaniu marszałków / szpitalu Korczaka
+* centralne ogrzewanie (gazowe)
+* wymaga rozdziału instalacji elektrycznej wspólnej z sąsiednim lokalem
+* częściowa wymiana wykładziny podłogowej, malowanie drzwi wewnętrznych, demontaż sufitu podwieszanego
+* obawiam się że to może być budynek biurowy -- co oznacza, że może być tak, że nie będziemy mogli hałasować
+
 
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
