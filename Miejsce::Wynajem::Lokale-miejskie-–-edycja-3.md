@@ -47,6 +47,13 @@ Wykaz: http://www.zlm.lodz.pl/lokalebp/ZLM_LU_BP_20210701.pdf
 * _Rekomendowany zakres remontu lokalu: - skasowanie zacieków po zalaniu, - malowanie ścian i sufitu w pom. nr 2._
 * między Legionów a Manufakturą
 
+### Kilińskiego 206 lok. 7U
+* strefa 3
+* 101,74 mkw. = 863 zł
+* centralne ogrzewanie
+* lokalizacja nie jest jakaś super (Kilińskiego na wysokości Górniaka)
+* poddasze
+
 
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
