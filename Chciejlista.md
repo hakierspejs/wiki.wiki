@@ -7,6 +7,14 @@ Uprasza się o to, by pamiętać o hierarchii nagłówków i nie stosować H1 do
 > Protip: jeśli chcesz kupić stąd rzeczy do spejsu i przyoszczędzić na dostawie, użyj opcji "Szukaj wielu" na allegro:
 > ![](https://raw.githubusercontent.com/hakierspejs/wiki/master/media-w-wiki/szukaj_wielu.png)
 
+## Głosowanie na Google Spreadsheet
+
+Aktualnie eksperymentujemy z głosowaniami na Google Spreadsheet, pod tym linkiem:
+
+https://docs.google.com/spreadsheets/d/1TAuIZrnRT4fa7vjLP7jBfDOP8vLg-V9uQb9iqXpDzYQ/
+
+Postaraj się synchronizować obie listy, żeby się nie rozjeżdżały. Docelowo pewnie zrezygnujemy z jednego z rozwiązań
+żeby nie duplikować wysiłku.
 
 ## Drobnica do cyklicznego uzupełniania (w tym elektroniczna)
 
