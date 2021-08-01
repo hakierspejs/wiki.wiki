@@ -72,3 +72,19 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * ogrzewanie elektryczne
 * wymaga malowania ścian, sufitów i wymiany kibla oraz gniazdek elektr.
 * budynek w ewidencji zabytków
+
+### Sienkiewicza 55 lok. 13U
+* strefa 3
+* piwnica 127,07 mkw. = 539 zł
+* super lokalizacja
+* 3 pomieszczenia
+* niby wymóg wymiany instalacji elektrycznej i **okien**
+* brak kibla, ale niby jest tam instalacja kanalizacyjna
+
+### Sienkiewicza 55 lok. 9U
+* strefa 3
+* piwnica 151,36 mkw. = 642 zł
+* super lokalizacja
+* 5 pomieszczeń
+* niby wymóg wymiany instalacji elektrycznej i **okien**
+* brak kibla, ale niby jest tam instalacja kanalizacyjna
