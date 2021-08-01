@@ -36,3 +36,12 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * _Rekomendowany zakres remontu lokalu: - wymiana osprzętu sanitarnego_
 * blisko aktualnej siedziby
 * budynek w ewidencji zabytków
+
+### Zielona 30 lok. 3U
+* strefa 3
+* 131,20 mkw. = 1113 zł
+* bliżej naszej aktualnej siedziby się nie da xD to ten lokal w bramie na końcu
+* 5 pomieszczeń
+* niby wymaga wymiany podłóg i drzwi, ale tak jak zerkaliśmy do tego lokalu przez okna, niekoniecznie tak musi w naszym przypadku być
+* ogrzewanie elektryczne
+
