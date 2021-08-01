@@ -40,8 +40,16 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 ### Zielona 30 lok. 3U
 * strefa 3
 * 131,20 mkw. = 1113 zł
-* bliżej naszej aktualnej siedziby się nie da xD to ten lokal w bramie na końcu
+* bliżej naszej aktualnej siedziby się nie da xD to ten lokal w naszej bramie na końcu
 * 5 pomieszczeń
 * niby wymaga wymiany podłóg i drzwi, ale tak jak zerkaliśmy do tego lokalu przez okna, niekoniecznie tak musi w naszym przypadku być
 * ogrzewanie elektryczne
 
+### Żeromskiego 54 lok. 2U
+* strefa 3
+* 81,80 mkw. = 694 zł
+* blisko aktualnej siedziby
+* ogrzewanie elektryczne
+* WC poza lokalem
+* budynek w ewidencji zabytków
+* wymiana osprzętu elektrycznego, okna i drzwi do regulacji
