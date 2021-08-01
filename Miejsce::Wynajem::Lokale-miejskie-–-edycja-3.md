@@ -80,6 +80,7 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * 3 pomieszczenia
 * niby wymóg wymiany instalacji elektrycznej i **okien**
 * brak kibla, ale niby jest tam instalacja kanalizacyjna
+* ogrzewanie elektryczne
 
 ### Sienkiewicza 55 lok. 9U
 * strefa 3
@@ -88,6 +89,7 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * 5 pomieszczeń
 * niby wymóg wymiany instalacji elektrycznej i **okien**
 * brak kibla, ale niby jest tam instalacja kanalizacyjna
+* ogrzewanie elektryczne
 
 ### Nawrot 74 lok. 3U
 * strefa 3
@@ -95,3 +97,5 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * lokal w bramie
 * 7 pomieszczeń
 * wymiana elektryki, drzwi, kibla
+* ogrzewanie elektryczne
+
