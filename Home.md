@@ -4,6 +4,8 @@ Jesteśmy hackerspace'em w Łodzi. Istniejemy od 15 stycznia 2020 r. (data pierw
 
 Sprawdź datę najbliższego spotkania / drzwi otwartych na [Meetupie](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/).
 
+---
+
 We are a hackerspace in Łódź, Poland. We exist since 2020, January 15th (our very first meeting). We make projects. Our online activity is focused on [[Telegram|Infrastruktura::Telegram]], [[Matrix|Infrastruktura::Matrix]] and [[IRC|Infrastruktura::IRC]]. We are based in 30, Zielona street.
 
 Check the date of the next meeting / open day on [Meetup](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/).
