@@ -51,6 +51,14 @@ Wykaz: http://www.zlm.lodz.pl/lokalebp/ZLM_LU_BP_20210701.pdf
 * częściowa wymiana wykładziny podłogowej, malowanie drzwi wewnętrznych, demontaż sufitu podwieszanego
 * obawiam się że to może być budynek biurowy -- co oznacza, że może być tak, że nie będziemy mogli hałasować
 
+### św. Jerzego 12 lok. 1U
+* strefa 3
+* piwnica 163,55 mkw. = 694 zł
+* 2 pomieszczenia
+* centralne ogrzewanie
+* _Rekomendowany zakres remontu lokalu: - skasowanie zacieków po zalaniu, - malowanie ścian i sufitu w pom. nr 2._
+* między Legionów a Manufakturą
+
 
 ## Lokale przetargowe
 Żeby wynająć, trzeba przejść długotrwałą procedurę, w której mieści się m.in. decyzja rady miejskiej.
