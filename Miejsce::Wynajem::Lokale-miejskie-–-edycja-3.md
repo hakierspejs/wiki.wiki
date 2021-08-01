@@ -14,23 +14,10 @@ To tylko czynsz, trzeba doliczyć opłatę administracyjną dla wspólnoty miesz
 Wykaz: http://www.zlm.lodz.pl/lokalebp/ZLM_LU_BP_20210701.pdf
 
 ### Piotrkowska 113 lok. 6U
-* strefa 2, piwnica
-* 89,33 mkw. = 390 zł (tanio, bo piwnica)
-* nie wiadomo, w jakim stanie – `Protokół z opisem prac koniecznych do wglądu w RON "CENTRUM", ul. Piotrkowska 238.`
-* 5 pomieszczeń
-* centralne ogrzewanie
-* w bramie
-* bardzo dobra lokalizacja, naprzeciwko Hortexu na Piotrkowskiej
+* odrzucony – tragiczny stan
 
 ### Piotrkowska 122A, lok. 9U
-* strefa 2
-* 76,52 mkw. = 670 zł
-* suteryna i parter w bramie
-* 2 pomieszczenia
-* ogrzewane elektryczne
-* wymiana elektryki, wymiana wod/kan, naprawa drzwi i okien
-* WC?
-* lokalizacja – róg Piotrkowska/Nawrot
+* odrzucony – tragiczny stan
 
 ### Piotrkowska 175 lok. 16U
 * strefa 2 piwnica
@@ -52,6 +39,7 @@ Wykaz: http://www.zlm.lodz.pl/lokalebp/ZLM_LU_BP_20210701.pdf
 * obawiam się że to może być budynek biurowy -- co oznacza, że może być tak, że nie będziemy mogli hałasować
 
 ### św. Jerzego 12 lok. 1U
+* ODWIEDZONY, INTERESUJĄCY
 * strefa 3
 * piwnica 163,55 mkw. = 694 zł
 * 2 pomieszczenia
