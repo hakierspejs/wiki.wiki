@@ -23,7 +23,7 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * strefa 3
 * 151,82 mkw. = 1288 zł
 * parter w bramie
-* dosyć kiepska lokalizacja
+* dosyć kiepska lokalizacja (Kilińskiego na wysokości Górniaka)
 * duży lokal -- wysoki czynsz
 * 6 pomieszczeń
 * ogrz. centralne
