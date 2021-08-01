@@ -28,3 +28,11 @@ Ostatni przetarg był 9 lipca (przetargi są co ok. 2 miesiące).
 * 6 pomieszczeń
 * ogrz. centralne
 * **lokal w dobrym stanie technicznym**
+
+### Zielona 25 lok. 4U
+* strefa 2
+* piwnica 73,94 mkw. = 323 zł
+* 4 pomieszczenia
+* _Rekomendowany zakres remontu lokalu: - wymiana osprzętu sanitarnego_
+* blisko aktualnej siedziby
+* budynek w ewidencji zabytków
