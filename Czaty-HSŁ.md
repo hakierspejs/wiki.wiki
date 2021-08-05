@@ -28,7 +28,7 @@ Spejsowa tablica ogłoszeń. Zakaz prowadzenia dyskusji. Na Telegramie włączon
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-offtopic:hackerspace.pl">#hs-ldz-offtopic:hackerspace.pl</a></td> </tr>
 </table>
 
-Drugi kanał HS-u, używany do rozmów na luźniejsze tematy i do postowania memów.
+Drugi kanał HS-u, używany do rozmów na luźniejsze tematy i do postowania memów. Nazwa pochodzi od jednorożca – symbolu Łodzi.
 
 ### HSŁ: posty wyklęte
 <table>
