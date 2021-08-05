@@ -14,6 +14,7 @@
   * [[Forma prawna]]
     * [[Dane do faktury]]
   * [[Infrastruktura]]
+    * [[Czaty HSŁ]]
     * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
     * [[WC]]
     * [[Wodociągi]]
