@@ -4,6 +4,7 @@
 * [[O nas]]
 
   * [[Wartości HSŁ]]
+    * [[Do-ocracy]]
   * [[Ludzie]]
 
 * [[Organizacja]]
@@ -52,7 +53,6 @@
 * [[Więcej]]
 
   * [[Pomóż|Potrzebujemy pomocy z...]]
-  * [[Do-ocracy]]
   * [[Porównanie HS-ów|Porównanie HSów]]
   * [[Inne, śmieci itp.]]
   * [[Pierwszy kontakt: wskazówki]]
