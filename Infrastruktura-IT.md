@@ -30,8 +30,8 @@
  * [hakierspejs-netzwerk/wiki](http://www.github.com/hakierspejs/hakierspejs-netzwerk/wiki)
 
 
-## Sieć i hosting
- * [[Infrastruktura::Strona HSŁ]]
+## Development aplikacji webowych i hosting
+ * [[Strona HSŁ|Infrastruktura::Strona HSŁ]]
  * [[Domeny|Infrastruktura::Domeny]]
  * [[Github|Infrastruktura::Github]]
  * [[Serwer w HSWAW|Infrastruktura::VM]]
