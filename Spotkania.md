@@ -75,7 +75,7 @@ Współrzędne GPS: 51.7677759,19.4125613 (nie sprawdzone, na ile jest to dokła
 
 #### Spotkania
 
-Pierwsze spotkanie odbyło się 6 czerwca. Ze względu na specyfikę, trzeba brać pod uwagę przewidywaną pogodę i przygotować wcześniej rzeczy pod piknik: koc, granulat dla hakerów, krem z filtrem i artykuły higieniczne (zwłaszcza w okresie pandemii). Nigdy nie można wykluczyć deszczu, więc zalecany jest także zestaw ciepłych ubrań oraz parasol.
+Pierwsze spotkanie odbyło się 6 czerwca 2020. Ze względu na specyfikę, trzeba brać pod uwagę przewidywaną pogodę i przygotować wcześniej rzeczy pod piknik: koc, granulat dla hakerów, krem z filtrem i artykuły higieniczne (zwłaszcza w okresie pandemii). Nigdy nie można wykluczyć deszczu, więc zalecany jest także zestaw ciepłych ubrań oraz parasol.
 
 
 ## Online
