@@ -25,8 +25,7 @@
     * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
     * [[Redirector|Infrastruktura::Redirector]]
     * [[Współdzielony kalendarz i lista kontaktów]]
-  * [[Infrastruktura fizyczna – siedziba|Miejsce::Miejsce]]
-    * [[Lokalizacja|Miejsce::Lokalizacja]]
+  * [[Infrastruktura fizyczna – siedziba|Miejsce::Lokalizacja]]
     * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
     * [[Wyposażenie|Miejsce::Wyposażenie]]
       * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
