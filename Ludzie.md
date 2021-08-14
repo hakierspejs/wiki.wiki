@@ -1,4 +1,4 @@
-HS jest zbudowany z ludzi. Poniższy autogenerowany diagram pokazuje, kto kontroluje poszczególne podprojekty:
+Poniższy autogenerowany diagram pokazuje, kto kontroluje poszczególne elementy infrastruktury HS-u:
 
 ![kto co kontroluje - diagram](https://raw.githubusercontent.com/hakierspejs/wiki/master/media-w-wiki/kto-co-kontroluje.svg)
 
