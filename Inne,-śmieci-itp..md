@@ -5,3 +5,5 @@
 ### Wynajem lokalu
 * [[Przegląd lokali na wynajem w Łodzi. Fundusz 1000 - 1500.]] – poza samym przeglądem lokali, potencjalnie ciekawe informacje dotyczące samego wynajmowania – do ew. przejrzenia i zintegrowania z sekcją Lokal/Wynajem
 * [[Soft do wynajmu mieszkania - prototyp]] – nie mamy chyba innej, bardziej aktualnej dokumentacji tego softu... więc w sumie nie wiem, czy to nie powinno być w infrastrukturze, bo ten soft jednak jest, i potencjalnie pewnie jeszcze będzie używany
+### Rejestracja stowarzyszenia
+* [[Forma prawna]]
