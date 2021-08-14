@@ -19,9 +19,9 @@
   * [[Onboarding]]
 
 * [[Infrastruktura]] IT
-  * [[Czaty HSŁ]]
   * [[Kanały komunikacji]]
-  * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
+    * [[Czaty HSŁ]]
+  * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
   * [[Redirector|Infrastruktura::Redirector]]
   * [[Współdzielony kalendarz i lista kontaktów]]
 * [[Infrastruktura]] fizyczna – siedziba
