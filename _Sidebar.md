@@ -31,10 +31,11 @@
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
-  * [[WC]]
-  * [[Wodociągi]]
-  * [[Energetyka]]
-  * [[Okna|Miejsce::Okna]]
+  * Instalacje
+    * [[WC]]
+    * [[Wodociągi]]
+    * [[Energetyka]]
+    * [[Okna|Miejsce::Okna]]
   * [Chciejlista](https://github.com/hakierspejs/wiki/wiki/Chciejlista)
   * [[Poszukiwanie nowego lokalu|Miejsce::Wynajem]]
     * [[Wizja|Miejsce::Wizja]] 
