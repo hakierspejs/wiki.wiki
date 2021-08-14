@@ -3,8 +3,13 @@
 Hakierspejs to przestrzeń na realizację różnego rodzaju kreatywnych projektów oraz skupianie wokół nich społeczności. Lubimy tworzyć, hakować, psuć, naprawiać, eksperymentować, pomagać sobie nawzajem i wymieniać się pomysłami. Lubimy też ruchy [wolnej kultury](https://pl.wikipedia.org/wiki/Ruch_wolnej_kultury) i [wolnego i otwartego oprogramowania](https://pl.wikipedia.org/wiki/Wolne_i_otwarte_oprogramowanie). Inne źródła definicji: [wikipedia](https://pl.wikipedia.org/wiki/Hackerspace), [HSWAW](https://hackerspace.pl/about), [HSKRK](https://phabricator.hskrk.pl/w/about/definicja/).
 
 ## Jak dołączyć do HS?
+Ciągle jesteśmy na początkowym etapie egzystencji, jednak mamy już grupę ludzi, którzy tworzą aktywną społeczność i której możesz być częścią. Możesz tworzyć HS razem z nami poprzez spotkania i wspólne projekty.
 
-Właśnie udało nam się zarejestrować jako stowarzyszenie i jesteśmy w trakcie przygotowywania procedur przyjmowania nowych członków. Już niebawem będzie to możliwe! Tymczasem bez względu na oficjalne członkostwo, możesz tworzyć HS razem z nami poprzez spotkania i wspólne projekty. Dołącz na Telegramie, IRC-u, [Matrix](https://github.com/hakierspejs/wiki/wiki/Infrastruktura#Matrix), zapisz się na listę mailingową i zaangażuj się! Ciągle jesteśmy na początkowym etapie egzystencji, jednak mamy już grupę ludzi, którzy tworzą aktywną społeczność i której możesz być częścią.
+Możesz:
+* być członkiem naszej społeczności – dołącz do naszych [[internetowych czatów|Czaty HSŁ]], [zapisz się na listę mailingową](https://lista.hs-ldz.pl/), bierz udział w [[spotkaniach|Spotkania]] – część z nich odbywa się zdalnie, a część fizycznie w naszej [[siedzibie|Miejsce::Lokalizacja]] – to nic nie kosztuje,
+* zostać członkiem [[stowarzyszenia|Stowarzyszenie]] – złóż [deklarację członkowską](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf), zacznij płacić [[składki|Finanse]] i uzyskaj prawo do pełnego korzystania z infrastruktury HS-u, łącznie ze wstępem do siedziby w dowolnym momencie.
+
+Zaangażuj się! 
 
 ## Kiedy powstał Hakierspejs?
 
