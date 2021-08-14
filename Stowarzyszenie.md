@@ -1,6 +1,6 @@
 Nadzór nad infrastrukturą łódzkiego Hakierspejsu stanowi **Stowarzyszenie Hakierspejs Łódź**, zarejestrowane w Sądzie Rejonowym dla Łodzi-Śródmieścia. Szczegółowe dane stowarzyszenia można znaleźć [w KRS-ie](https://krs.hs-ldz.pl/).
 
-Zgodnie ze [statutem](https://statut.hs-ldz.pl/), bycie członkiem stowarzyszenia zobowiązuje do regularnego opłacania [[składek|Finanse]] oraz daje przywilej niemal nieograniczonego korzystania z infrastruktury Hakierspejsu, w tym do samodzielnego wstępu do jego siedziby.
+Zgodnie ze [statutem](https://statut.hs-ldz.pl/), bycie członkiem stowarzyszenia zobowiązuje do regularnego opłacania [[składek|Finanse]] oraz daje przywilej niemal nieograniczonego korzystania z infrastruktury Hakierspejsu, w tym samodzielnego wstępu do jego siedziby.
 
 Aby zostać członkiem, przeczytaj [statut](https://statut.hs-ldz.pl/), upewnij się, czy zgadzasz się z jego zapisami, wypełnij [deklarację członkowską](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf) i dostarcz ją komuś z Zarządu. Następnie zgłoś się do Aleksego (@a44ce20e03 na Telegramie), by nadał ci dostęp do siedziby poprzez elektrozamek.
 
