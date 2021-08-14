@@ -25,7 +25,7 @@
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
   * [[Redirector|Infrastruktura::Redirector]]
   * [[Współdzielony kalendarz i lista kontaktów]]
-* [[Infrastruktura]] fizyczna – siedziba
+* [[Infrastruktura fizyczna – siedziba|Siedziba HSŁ – spis treści]]
   * [[Dojazd i przydatne obiekty w okolicy|Miejsce::Lokalizacja]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
   * [[Wyposażenie|Miejsce::Wyposażenie]]
