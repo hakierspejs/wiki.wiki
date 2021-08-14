@@ -19,10 +19,12 @@
   * [[Współdzielony kalendarz i lista kontaktów]]
 
 ## Marketing i media społecznościowe
-
- * [[Meetup|Infrastruktura::Meetup]]
- * [[Facebook|Infrastruktura::Facebook]]
- * [[Naklejki|Infrastruktura::Naklejki]]
+* [[Marketing i media społecznościowe]]
+  * Meetup
+  * Facebook
+  * Mobilizon
+  * Logo HSŁ
+  * Naklejki
 
 ## Sieć i hosting
 
