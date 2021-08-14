@@ -28,7 +28,7 @@
   * [[Marketing i media społecznościowe]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
   * Webdev i hosting
-    * [[Serwer w HSWAW|Infrastruktura::VM]]
+    * [[Serwer w HSWAW|Infrastruktura::Serwer w HSWAW]]
     * [[Strona HSŁ|Infrastruktura::Strona HSŁ]]
     * [[Domeny|Infrastruktura::Domeny]]
     * [[GitHub|Infrastruktura::Github]]
