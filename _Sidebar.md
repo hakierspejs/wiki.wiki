@@ -10,20 +10,22 @@
   
   * [[Spotkania]]
     * [[Notatki|Spotkania::Notatki]]
-  * [[Finanse]]
-  * [[Forma prawna]]
+  * [[Stowarzyszenie]]
+    * [[Finanse]]
     * [[Dane do faktury]]
-  * [[Infrastruktura]]
+  * [[Infrastruktura]] IT
     * [[Czaty HSŁ]]
+    * [[Kanały komunikacji]]
+    * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
+    * [[Redirector|Infrastruktura::Redirector]]
+    * [[Współdzielony kalendarz i lista kontaktów]]
+  * [[Infrastruktura]] fizyczna
     * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
     * [[WC]]
     * [[Wodociągi]]
     * [[Energetyka]]
-    * [[Redirector|Infrastruktura::Redirector]]
     * [[Reklama]]
     * [[Rozwiązywanie problemów]]
-    * [[Współdzielony kalendarz i lista kontaktów]]
-  * [[Kanały komunikacji]]
   * [[Wypożyczanie]]
   * [[Onboarding]]
 
