@@ -26,13 +26,15 @@
   * Logo HSŁ
   * Naklejki
 
-## Sieć i hosting
+## Sieć i serwery w siedzibie
+ * [hakierspejs-netzwerk/wiki](http://www.github.com/hakierspejs/hakierspejs-netzwerk/wiki)
 
+
+## Sieć i hosting
+ * [[Infrastruktura::Strona HSŁ]]
  * [[Domeny|Infrastruktura::Domeny]]
  * [[Github|Infrastruktura::Github]]
- * [[VM|Infrastruktura::VM]]
- * [[Infrastruktura::Strona HSŁ]]
- * [hakierspejs-netzwerk/wiki](http://www.github.com/hakierspejs/hakierspejs-netzwerk/wiki)
+ * [[Serwer w HSWAW|Infrastruktura::VM]]
 
 
 
