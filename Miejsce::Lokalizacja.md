@@ -62,11 +62,6 @@ Lokal znajduje się w sąsiedztwie placu Barlickiego – przy samym HS-ie mamy d
    * tramwajem 8 lub 10 do przystanku Mickiewicza/Żeromskiego, stamtąd tramwajem 15 lub 17 (przystanek na wiadukcie) do przystanku Gdańska/Zielona i dalej dojście pieszo – ta opcja prawdopodobnie będzie najszybsza.
 7. Samochodem nawet w weekend nie będzie można przejechać Zieloną na wprost przez al. Kościuszki – rekomendowany dojazd z kierunku północnego/północno-wschodniego przez ul. Jaracza – Więckowskiego, z kierunku południowego/południowo-wschodniego przez ul. Tuwima – Struga.
 
-## Podlegamy pod urzędy
-* Sąd rejestrowy (stowarzyszenie): Sąd Rejonowy dla Łodzi Śródmieścia w Łodzi - XX Wydział Gospodarczy KRS, 90-203 Łódź, ul. Pomorska 37
-* Urząd skarbowy: Urząd Skarbowy Łódź-Polesie, 90-646 Łódź, ul. 6 Sierpnia 86A
-* Poczta (przesyłki awizowane): Urząd Pocztowy Łódź 36, 90-435 Łódź, ul. Andrzeja Struga 27A, czynne tylko w dni robocze od 8:00 do 20:00
-
 ## Sklepy
 
 ### Spożywcze
