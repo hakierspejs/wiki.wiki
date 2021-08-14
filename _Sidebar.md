@@ -27,7 +27,11 @@
     * [[Współdzielony kalendarz i lista kontaktów]]
   * [[Marketing i media społecznościowe]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
+  * [[Serwer w HSWAW|Infrastruktura::VM]]
+  * [[Domeny|Infrastruktura::Domeny]]
+  * [[GitHub|Infrastruktura::Github]]
   * [[Redirector|Infrastruktura::Redirector]]
+
 * [[Infrastruktura fizyczna – siedziba|Siedziba HSŁ – spis treści]]
   * [[Dojazd i przydatne obiekty w okolicy|Miejsce::Lokalizacja]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
