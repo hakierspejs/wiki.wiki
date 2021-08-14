@@ -9,3 +9,4 @@
 * [[Forma prawna]]
 ### Lokal
 * [[Miejsce::Wyposażenie]] – spis wyposażenia lokalu i ewentualnych braków z początku jego funkcjonowania
+* [[HS rzeczy niezbędne]] – w zasadzie to samo, co wcześniej, ale skupione bardziej na tym, czego nam brakuje – teraz zastąpione przez [[chciejlistę|Chciejlista]]
