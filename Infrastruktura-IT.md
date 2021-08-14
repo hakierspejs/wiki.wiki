@@ -1,13 +1,10 @@
 ## Komunikacja
-
- * Chaty:
-     * [[Telegram|Infrastruktura::Telegram]]
-        * [[Mariuszbot|Infrastruktura::Mariuszbot]]
-     * [[IRC|Infrastruktura::IRC]]
-     * [[Matrix|Infrastruktura::Matrix]]
- * [[Lista mailingowa|Infrastruktura::Lista mailingowa]]
- * [[Forum|Infrastruktura::Forum]]
- * [[Mumble|Infrastruktura::Mumble]]
+* [[Kanały komunikacji]]
+  * [[Czaty HSŁ]]
+    * [[Telegram|Infrastruktura::Telegram]]
+      * [[Mariuszbot|Infrastruktura::Mariuszbot]]
+    * [[IRC|Infrastruktura::IRC]]
+    * [[Matrix|Infrastruktura::Matrix]]
 
 ## Bazy danych
 
