@@ -1,7 +1,1 @@
-## [[Spotkania]]
-## [[Finanse]]
-## [[Forma prawna]]
-## [[Infrastruktura]]
-## [[Kontakt]]
-## [[Wypożyczanie]] rzeczy - reguły
-## [[Onboarding]]
+W tej części Wiki znajdują się informacje dotyczące spraw organizacyjnych i społecznych HS-u.
