@@ -19,7 +19,7 @@
   * [[Wypożyczanie]]
   * [[Onboarding]]
 
-* [[Infrastruktura]] IT
+* [[Infrastruktura IT]]
   * [[Kanały komunikacji]]
     * [[Czaty HSŁ]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
