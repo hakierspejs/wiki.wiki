@@ -22,3 +22,8 @@ Komisja Rewizyjna kontroluje działania Zarządu.
 
 ## Walne Zebranie Członków
 Walne Zebranie tworzone jest przez wszystkich członków stowarzyszenia. Jest to najwyższa władza w naszej organizacji. Szczegółowe jej obowiązki i przywileje opisuje [statut](https://statut.hs-ldz.pl/), jednak najważniejszą rolą jest wybieranie składu Zarządu i Komisji Rewizyjnej. Decyzje Walnego Zebrania podejmowane są w formie uchwał podczas regularnych (tzw. zwyczajnych) lub dodatkowych nieregularnych (tzw. nadzwyczajnych) obrad.
+
+## Podlegamy pod urzędy
+* Sąd rejestrowy (stowarzyszenie): Sąd Rejonowy dla Łodzi Śródmieścia w Łodzi - XX Wydział Gospodarczy KRS, 90-203 Łódź, ul. Pomorska 37
+* Urząd skarbowy: Urząd Skarbowy Łódź-Polesie, 90-646 Łódź, ul. 6 Sierpnia 86A
+* Poczta (przesyłki awizowane): Urząd Pocztowy Łódź 36, 90-435 Łódź, ul. Andrzeja Struga 27A, czynne tylko w dni robocze od 8:00 do 20:00
