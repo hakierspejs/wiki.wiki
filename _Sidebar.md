@@ -22,9 +22,10 @@
 * [[Infrastruktura IT]]
   * [[Kanały komunikacji]]
     * [[Czaty HSŁ]]
+  * [[Bazy danych]]
+    * [[Współdzielony kalendarz i lista kontaktów]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
   * [[Redirector|Infrastruktura::Redirector]]
-  * [[Współdzielony kalendarz i lista kontaktów]]
 * [[Infrastruktura fizyczna – siedziba|Siedziba HSŁ – spis treści]]
   * [[Dojazd i przydatne obiekty w okolicy|Miejsce::Lokalizacja]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
