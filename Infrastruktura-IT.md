@@ -11,11 +11,12 @@
   * Forum
 
 ## Bazy danych
-
- * [[Pad|Infrastruktura::Pad]]
- * [[Grafana|Infrastruktura::Grafana]]
- * [[Współdzielony kalendarz i lista kontaktów]]
- * [[Infrastruktura::at]]
+* [[Bazy danych]]
+  * Pad
+  * Grafana
+  * Wiki
+  * At
+  * [[Współdzielony kalendarz i lista kontaktów]]
 
 ## Marketing i media społecznościowe
 
