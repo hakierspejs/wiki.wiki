@@ -30,10 +30,7 @@
  * [[Infrastruktura::Strona HSŁ]]
  * [hakierspejs-netzwerk/wiki](http://www.github.com/hakierspejs/hakierspejs-netzwerk/wiki)
 
-## Siedziba
 
- * [Zamek](https://github.com/hakierspejs/hsldz_totp_lock/tree/main/docs/) (**TODO: dopisać więcej**)
- * [[Infrastruktura::Temperatura]]
 
 ## Nowy wpis - szkielet
 
