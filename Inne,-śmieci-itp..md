@@ -7,3 +7,5 @@
 * [[Soft do wynajmu mieszkania - prototyp]] – nie mamy chyba innej, bardziej aktualnej dokumentacji tego softu... więc w sumie nie wiem, czy to nie powinno być w infrastrukturze, bo ten soft jednak jest, i potencjalnie pewnie jeszcze będzie używany
 ### Rejestracja stowarzyszenia
 * [[Forma prawna]]
+### Lokal
+* [[Miejsce::Wyposażenie]] – spis wyposażenia lokalu i ewentualnych braków z początku jego funkcjonowania
