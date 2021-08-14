@@ -41,7 +41,7 @@ Istnieje też wersja w negatywie. Pierwsze logo HS-u, jakie powstało. Do uzupe�
 Logo naszkicowane przez @kujaw i odrysowane w Inkscape przez @q3k. 
 
 ## Naklejki
-**Opis/zastosowanie:** promocja HSŁ
+**Opis/zastosowanie:** promocja HSŁ; powstały naklejki w oparciu o oba loga
 
 **Migracja:** nie dotyczy
 
