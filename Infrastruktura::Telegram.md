@@ -1,5 +1,7 @@
 # Telegram - kanały
 
+Zobacz też: [[Mariuszbot|Infrastruktura::Mariuszbot]].
+
 ## Główny: t.me/hakierspejs
 
 **Opis/zastosowanie:** Podstawowe narzędzie komunikacji. Dołączyć do grupy może każdy pod tym [linkiem](https://t.me/hakierspejs). Telegram to dobry kompromis jako narzędzie do komunikacji dla hackerów (aplikacje dla klientów mają otwarty kod źródłowy). Jednocześnie, jeżeli ktoś czuje się bardziej komfortowo z IRC, to może dalej z niego korzystać. Bramka, która wymienia wiadomości między IRC a grupą na Telegramie, zadba o reszte.
