@@ -18,12 +18,14 @@
   * [[Rozwiązywanie problemów]]
   * [[Wypożyczanie]]
   * [[Onboarding]]
+  * [[Marketing i media społecznościowe]]
 
 * [[Infrastruktura IT]]
   * [[Kanały komunikacji]]
     * [[Czaty HSŁ]]
   * [[Bazy danych]]
     * [[Współdzielony kalendarz i lista kontaktów]]
+  * [[Marketing i media społecznościowe]]
   * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
   * [[Redirector|Infrastruktura::Redirector]]
 * [[Infrastruktura fizyczna – siedziba|Siedziba HSŁ – spis treści]]
