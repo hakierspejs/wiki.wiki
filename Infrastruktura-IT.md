@@ -32,9 +32,10 @@
 
 ## Development aplikacji webowych i hosting
  * [[Strona HSŁ|Infrastruktura::Strona HSŁ]]
+ * [[Serwer w HSWAW|Infrastruktura::Serwer w HSWAW]]
  * [[Domeny|Infrastruktura::Domeny]]
  * [[Github|Infrastruktura::Github]]
- * [[Serwer w HSWAW|Infrastruktura::VM]]
+ * [[Redirector|Infrastruktura::Redirector]]
 
 
 
