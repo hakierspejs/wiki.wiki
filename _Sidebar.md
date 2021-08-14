@@ -13,36 +13,37 @@
   * [[Stowarzyszenie]]
     * [[Finanse]]
     * [[Dane do faktury]]
-  * [[Infrastruktura]] IT
+  * [[Promocja HS-u|Reklama]]
+  * [[Rozwiązywanie problemów]]
+  * [[Wypożyczanie]]
+  * [[Onboarding]]
+
+* [[Infrastruktura]]
+  * Infrastruktura IT
     * [[Czaty HSŁ]]
     * [[Kanały komunikacji]]
     * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
     * [[Redirector|Infrastruktura::Redirector]]
     * [[Współdzielony kalendarz i lista kontaktów]]
-  * [[Infrastruktura]] fizyczna
-    * [Sieć i serwery](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
+  * [[Infrastruktura fizyczna – siedziba|Miejsce::Miejsce]]
+    * [[Lokalizacja|Miejsce::Lokalizacja]]
+    * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
+    * [[Wyposażenie|Miejsce::Wyposażenie]]
+      * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
+      * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
+      * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
     * [[WC]]
     * [[Wodociągi]]
     * [[Energetyka]]
-    * [[Reklama]]
-    * [[Rozwiązywanie problemów]]
-  * [[Wypożyczanie]]
-  * [[Onboarding]]
-
-* [[Miejsce|Miejsce::Miejsce]]
-
-  * [[Lokalizacja|Miejsce::Lokalizacja]]
-  * [[Wizja|Miejsce::Wizja]]
-  * [[Wynajem|Miejsce::Wynajem]]
-    * [[Lokale miejskie|Miejsce::Wynajem::Lokale miejskie]]
-    * [[Lokale miejskie – edycja 2|Miejsce::Wynajem::Lokale miejskie – edycja 2]]
-    * [[Lokale miejskie – edycja 3|Miejsce::Wynajem::Lokale miejskie – edycja 3]]
-  * [[Wyposażenie|Miejsce::Wyposażenie]]
-    * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
-    * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
-    * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
+    * [[Okna|Miejsce::Okna]]
     * [Chciejlista](https://github.com/hakierspejs/wiki/wiki/Chciejlista)
-  * [[Okna|Miejsce::Okna]]
+    * [[Poszukiwanie nowego lokalu|Miejsce::Wynajem]]
+      * [[Wizja|Miejsce::Wizja]] 
+      * [[Lokale miejskie|Miejsce::Wynajem::Lokale miejskie]]
+      * [[Lokale miejskie – edycja 2|Miejsce::Wynajem::Lokale miejskie – edycja 2]]
+      * [[Lokale miejskie – edycja 3|Miejsce::Wynajem::Lokale miejskie – edycja 3]]
+    
+  
 
 * [[Projekty]]
 
