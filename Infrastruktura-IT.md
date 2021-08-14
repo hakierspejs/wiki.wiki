@@ -1,5 +1,3 @@
-# Infrastruktura HSŁ - spis treści
-
 ## Komunikacja
 
  * Chaty:
