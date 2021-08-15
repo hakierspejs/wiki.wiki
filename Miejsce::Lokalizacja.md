@@ -65,7 +65,7 @@ W pobliżu na ul. Gdańskiej (przystanek Gdańska/Zielona):
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 10A/10B w kierunku Retkini, wysiąść przy Żeromskiego pod wiaduktem, tam przesiąść się do autobusu 74A/74B lub ewentualnie 74C jadącego w kierunku północnym; z 74A/74B wysiadamy na pl. Barlickiego, z 74C na przystanku Gdańska/Zielona
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 9 w kierunku Dw. Łódź Żabieniec, wysiąść przy Tuwima na wiadukcie, pod wiaduktem przesiadamy się do autobusu 83 jadącego w kierunku zachodnim; z 83 wysiadamy na pl. Barlickiego
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 7 w kierunku Północnej; wysiadamy na Zachodnia/Więckowskiego, skąd mamy ok. 800 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą, lub też można podejść jedną przecznicę do Piotrkowskiej (równoległa do Zachodniej) i przy niej wsiąść w autobus Z13, z którego wysiadamy na pl. Barlickiego
-    * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na jeden z tramwajów: 10A/10B, 9, 7, a także 8A/8B – do Żeromskiego jedzie tak samo, jak 10A/10B
+    * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na jeden z tramwajów: 10A/10B, 9, 7, a także 8A/8B – do Żeromskiego jedzie tak samo, jak 10A/10B; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
 
 ## Sklepy
 
