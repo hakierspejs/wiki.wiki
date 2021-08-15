@@ -57,8 +57,8 @@ W pobliżu na ul. Gdańskiej (przystanek Gdańska/Zielona):
 ### Pociąg – dojazd z dworców
 * z dw. Fabrycznego – bezpośrednio autobus Z13 (kierunek Legionów/Włókniarzy – uwaga, przy dworcu na tym samym przystanku stają autobusy w obu kierunkach), wysiadamy na pl. Barlickiego
 * z dw. Kaliskiego:
-  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód) lub 86B (kierunek pl. Wolności), wysiadamy na pl. Barlickiego
-  * z przystanku na al. Włókniarzy – autobusowy, przy pobliskiej ulicy z wiaduktem drogowym, przystanek po stronie dworca: autobus 65A (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego
+  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód) lub 86B (kierunek pl. Wolności), wysiadamy na pl. Barlickiego – _opcja rekomendowana (większa częstotliwość połączeń)_
+  * z przystanku na al. Włókniarzy – autobusowy, przy pobliskiej ulicy z wiaduktem drogowym, przystanek po stronie dworca: autobus 65A (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego – _uwaga, kursy raz na pół godziny_
 * z dw. Widzew:
   * najwygodniej chyba przesiąść się na dowolny lokalny pociąg do dw. Fabrycznego (w pociągach ŁKA i Polregio na terenie Łodzi uznawane są wszystkie bilety MPK, a bilety __strefowe__ ŁKA i Polregio uznawane są przez MPK; jedne i drugie kosztują tyle samo dla danego czasu przejazdu), i tam przesiąść się do autobusu Z13
   * alternatywą jest przejazd tramwajem z przesiadką na autobus np.
