@@ -2,11 +2,11 @@ Ta strona dokumentuje lokalizację Hakierspejsu oraz jej okolicę z perspektywy 
 
 ## Dokładny adres
 
-Nasz lokal nie ma ścisłego numeru mieszkania (nie możemy jeszcze też się nazywać stowarzyszeniem), więc adres brzmiałby chyba:
+Nasz lokal nie ma ścisłego numeru mieszkania, więc adres brzmiałby chyba:
 
-Hakierspejs
-pierwszy lokal po prawej w bramie
-ul. Zielona 30
+Hakierspejs 
+pierwszy lokal po prawej w bramie 
+ul. Zielona 30 
 90-414 Łódź
 
 * [Google Maps](https://goo.gl/maps/XC74GE1oHAA8xfcy6)
