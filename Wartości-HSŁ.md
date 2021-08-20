@@ -8,7 +8,7 @@ _Poniżej jest tylko szkic opisu wartości. Potrzeba go rozwinąć. Nie krępuj 
 
 ## Ciekawość, ciągłe eksperymentowanie
 
-Bycie hakerem to bycie ciekawym tego, jak rzeczy działają i jak jeszcze mogłyby działać. Motywuje nas możliwość tworzenia i zmieniania rzeczy zamiast bycia ich biernym użytkownikiem. Zrozumienie otaczającego nas świata jest też wartością samo w sobie.
+Bycie hakerem to bycie ciekawym tego, jak rzeczy działają i jak jeszcze mogłyby działać. Motywuje nas możliwość tworzenia i zmieniania rzeczy zamiast bycia ich biernym użytkownikiem. Zrozumienie otaczającego nas świata jest też wartością samą w sobie.
 
 ## Nieprofesjonalizm, nieformalizm
 
