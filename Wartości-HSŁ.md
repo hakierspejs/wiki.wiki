@@ -4,7 +4,7 @@
 
 ---
 
-***UWAGA**: jak przy każdej próbie zdefiniowania jakiejś wystarczająco dużej społeczności, do każdej reguły znajdzie się wyjątek. Lista wartości którą tu zebrano jest subiektywnym odczuciem członków HSŁ i ma raczej z grubsza dać obraz tego, jacy jesteśmy i w którym kierunku dążymy, a nie być listą reguł do sztywnego przestrzegania.
+**UWAGA**: jak przy każdej próbie zdefiniowania jakiejś wystarczająco dużej społeczności, do każdej reguły znajdzie się wyjątek. Lista wartości którą tu zebrano jest subiektywnym odczuciem członków HSŁ i ma raczej z grubsza dać obraz tego, jacy jesteśmy i w którym kierunku dążymy, a nie być listą reguł do sztywnego przestrzegania.
 
 <!-- 
 
