@@ -1,4 +1,10 @@
-**UWAGA**: jak przy każdej próbie zdefiniowania jakiejś wystarczająco dużej społeczności, do każdej reguły znajdzie się wyjątek. Lista wartości którą tu zebrano jest subiektywnym odczuciem członków HSŁ i ma raczej z grubsza dać obraz tego, jacy jesteśmy i w którym kierunku dążymy, a nie być listą reguł do sztywnego przestrzegania.
+---
+
+**UWAGA! Ta strona ma charakter historyczny. Aktualna wersja strony z wartościami HSŁ jest [na stronie WWW HS-u](https://lodz.hackerspace.pl/ourvalues.html).**
+
+---
+
+***UWAGA**: jak przy każdej próbie zdefiniowania jakiejś wystarczająco dużej społeczności, do każdej reguły znajdzie się wyjątek. Lista wartości którą tu zebrano jest subiektywnym odczuciem członków HSŁ i ma raczej z grubsza dać obraz tego, jacy jesteśmy i w którym kierunku dążymy, a nie być listą reguł do sztywnego przestrzegania.
 
 <!-- 
 
