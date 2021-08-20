@@ -3,7 +3,7 @@
 * [[Strona główna|Home]]
 * [[O nas]]
 
-  * [[Wartości HSŁ]]
+  * [Wartości HSŁ](https://lodz.hackerspace.pl/ourvalues.html)
     * [[Do-ocracy]]
   * [[Ludzie]]
 
