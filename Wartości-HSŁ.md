@@ -1,6 +1,6 @@
 ---
 
-**UWAGA! Ta strona ma charakter historyczny. Aktualna wersja strony z wartościami HSŁ jest [na stronie WWW HS-u](https://lodz.hackerspace.pl/ourvalues.html).**
+**UWAGA! Ta strona ma charakter historyczny. Prosimy o nie edytowanie tutaj. Aktualna wersja strony z wartościami HSŁ jest [na stronie WWW HS-u](https://lodz.hackerspace.pl/ourvalues.html).**
 
 ---
 
