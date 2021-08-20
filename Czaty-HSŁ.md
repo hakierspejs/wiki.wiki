@@ -35,7 +35,7 @@ Drugi kanał HS-u, używany do rozmów na luźniejsze tematy i do postowania mem
 <tr> <td>Celowo nie podajemy linka – komu zależy, ten znajdzie.</td> </tr>
 </table>
 
-Kanał z ograniczoną do minimum moderacją, poza kontrolą Zarządu Stowarzyszenia (uprawnienia moderacyjne mają @ksiezak – chwilowo zrobił sobie przerwę – oraz @kpc). Można pisać o polityce i sprawach kontrowersyjnych. Jeśli masz wątpliwości, czy daną rzecz możesz zapostować na głównym kanale – najlepiej napisz tutaj.
+Kanał z ograniczoną do minimum moderacją, poza kontrolą Zarządu Stowarzyszenia (uprawnienia moderacyjne ma @kpc). Można pisać o polityce i sprawach kontrowersyjnych. Jeśli masz wątpliwości, czy daną rzecz możesz zapostować na głównym kanale – najlepiej napisz tutaj.
 
 ### HSŁ: Spacerspejs
 <table>
