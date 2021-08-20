@@ -7,7 +7,7 @@
 
 **Migracja:** -
 
-**Kto kontroluje:** administratorzy: @ksiezak, @thinkofher
+**Kto kontroluje:** administratorzy: @thinkofher
 
 ## hs-ldz-offtopic:hackerspace.pl
 
@@ -17,7 +17,7 @@
 
 **Migracja:** -
 
-**Kto kontroluje:** administratorzy: @ksiezak, @thinkofher
+**Kto kontroluje:** administratorzy: @thinkofher
 
 ## hs-ldz-spacerspejs:hackerspace.pl
 
@@ -27,4 +27,4 @@
 
 **Migracja:** -
 
-**Kto kontroluje:** administratorzy: @ksiezak
+**Kto kontroluje:** administratorzy:
