@@ -38,4 +38,4 @@ Zobacz też: [[Mariuszbot|Infrastruktura::Mariuszbot]].
 
 **Opis/zastosowanie**: Nieoficjalny, niemoderowany kanał. Powstał w odpowiedzi na potrzebę porozmawiania o rzeczach okołopolitycznych/kontrowersyjnych - takich, co do których były wątpliwości czy pasują do atmosfery na 🦄postach.
 
-**Kto kontroluje**: @kpc21, @ksiezak
+**Kto kontroluje**: @kpc21
