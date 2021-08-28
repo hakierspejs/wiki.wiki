@@ -40,3 +40,11 @@ Część treści była/jest migrowana z Padów na Wiki.
 ## Współdzielony kalendarz i lista kontaktów
 Więcej: [[Współdzielony kalendarz i lista kontaktów]]
 
+## Trello
+**Opis:** Spejsowy Kanban board. Odnotowujemy tam rzeczy do zrobienia w Spejsie i odhaczamy, co już zostało zrobione.
+
+**Koszty:** 0
+
+**Migracja:** jest w planach, ale będzie musiała być zrobiona ręcznie
+
+**Kto kontroluje:** @d33tah – admin, ale pozostałe osoby też mogą zapraszać nowych członków: @cytP540, @asweeney, @BluRaf, @ddzieduch, @marti, @pzduniak, @kpc, @pmysl, @nuke, @thinkofher, @tomaszpabich
