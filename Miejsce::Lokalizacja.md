@@ -93,11 +93,11 @@ Są na Żeromskiego w kierunku placu Barlickiego.
 
 ## Sklep elektroniczny
 
-**GZZ Zieleniewicz na Północnej**? jest coś bliżej? – dojazd tramwaj 15/17 – 7 minut do Pomorska/Wschodnia i dalej 350 m z buta
+**GZZ Zieleniewicz na Północnej**? jest coś bliżej? – dojazd tramwaj 15 – 7 minut do Pomorska/Wschodnia i dalej 350 m z buta, bądź 5 do Nowomiejska/Północna i 250 m z buta
 
-**Elektra na Kopcińskiego przy Narutowicza** – dojazd tramwaj 9/13 – 15-17 minut do Narutowicza/Kopcińskiego (od 26 kwietnia: Z13 lub ew. tramwaj 12, będzie zdecydowanie dłużej i wolniej) i dalej 100 m z buta
+**Elektra na Kopcińskiego przy Narutowicza** – dojazd autobus Z13 – 20 minut do Narutowicza/Kopcińskiego i dalej 100 m z buta
 
-**Zieleniewicz na Rzgowskiej** – dojazd autobusem 74 do pl. Niepodległości 16-20 minut + 200 m piechotą
+**Zieleniewicz na Rzgowskiej** – dojazd autobusem 74A/74B do pl. Niepodległości 21 minut + 200 m piechotą
 
 ## Paczkomaty
 
