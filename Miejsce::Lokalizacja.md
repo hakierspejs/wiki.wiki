@@ -24,7 +24,7 @@ Alternatywnie, można też parkować w rejonie placu Barlickiego, ale te miejsca
 
 Jeśli jedziesz do Spejsu z kierunku wschodniego, podczas dojazdu uważaj na zamknięcie ulicy Zielonej przy skrzyżowaniu z Zachodnią/Kościuszki:
 
-![Mapa zmian tras](https://www.skyscrapercity.com/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.skyscrapercity.com/attachments/1617876805037-png.1326172/)
+![Mapa objazdów](https://www.skyscrapercity.com/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.skyscrapercity.com/attachments/1617876805037-png.1326172/)
 
 Polecamy przejazd ul. Więckowskiego (z północy) lub Andrzeja Struga (z południa).
 
@@ -38,7 +38,8 @@ Aktualne prace remontowe na terenie miasta znacznie zmieniają sposób dojazdu d
 
 Z powodu budowy stacji tunelu średnicowego pod ul. Zieloną, tą ulicą nie kursują aktualnie tramwaje. Najbliższy czynny przystanek tramwajowy to Gdańska/Zielona. Zatrzymują się tam tramwaje:
 * 5 na trasie objazdowej – spełnia też rolę standardowej linii 12 (kierunki: Teofilów, Żabieniec, Limanowskiego, Stare Bałuty, pl. Wolności, Kopernika, Karolew, w weekendy: Retkinia)
-* 15, także na objeździe i także po trasie 12 (kierunki: Stoki, kampus UŁ, Pomorska, pl. Wolności, Kopernika, Karolew)
+* 15 (kierunki: Stoki, kampus UŁ, Pomorska, pl. Wolności, kampus PŁ, Rondo Lotników, Paderewskiego, Chojny)
+* 17 (kierunki: Stoki, kampus UŁ, Pomorska, pl. Wolności, kampus PŁ, Rondo Lotników, Ruda Pabianicka, Ikea)
 
 Osobom, które chcą dojść do HS-u od tramwaju na ul. Zachodniej i Kościuszki zwracamy uwagę, że nie ma możliwości przejścia ul. Zieloną od Kościuszki do Wólczańskiej – idź Więckowskiego lub 6 Sierpnia! Z tramwaju jadącego w kierunku północnym możesz wysiąść przy Więckowskiego. Dojście od Zachodniej/Kościuszki do Spejsu to ok. 800–1000 metrów!
 
@@ -46,7 +47,7 @@ Osobom, które chcą dojść do HS-u od tramwaju na ul. Zachodniej i Kościuszki
 
 Odjeżdżające z przystanków przy pl. Barlickiego – przy samym HS-ie:
 * 65A/65B (lotnisko, dw. Kaliski, Żubardź, Julianów, Bałuty, Radogoszcz Wschód)
-* 74A/74B (pl. Niepodległości, Rondo Lotników Lwowskich, Polibuda, Zdrowie, Złotno)
+* 74A/74B (pl. Niepodległości, kampus PŁ, Zdrowie, Złotno)
 * 83 (centrum tj. Tuwima/Nawrot, Złotno, Teofilów)
 * 86B (Retkinia, dw. Kaliski, Stare Polesie)
 * Z13 (Legionów/Włókniarzy, północne rejony centrum, dw. Fabryczny, kampus UŁ, Zarzew, Dąbrowa)
@@ -54,11 +55,12 @@ Odjeżdżające z przystanków przy pl. Barlickiego – przy samym HS-ie:
 ### Pociąg – dojazd z dworców
 * z dw. Fabrycznego – bezpośrednio autobus Z13 (kierunek Legionów/Włókniarzy – uwaga, przy dworcu na tym samym przystanku stają autobusy w obu kierunkach), wysiadamy na pl. Barlickiego
 * z dw. Kaliskiego:
-  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód) lub 86B (kierunek pl. Wolności), wysiadamy na pl. Barlickiego – _opcja rekomendowana (większa częstotliwość połączeń)_; ewentualnie tramwaj 5 lub 15 z tego samego przystanku, wysiadamy na Gdańska/Zielona (nieco dłuższa odległość dojścia do Spejsu)
+  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód) lub 86B (kierunek pl. Wolności), wysiadamy na pl. Barlickiego – _opcja rekomendowana (większa częstotliwość połączeń)_; ewentualnie tramwaj 5 z tego samego przystanku, wysiadamy na Gdańska/Zielona (nieco dłuższa odległość dojścia do Spejsu)
   * z przystanku na al. Włókniarzy – autobusowy, przy pobliskiej ulicy z wiaduktem drogowym, przystanek po stronie przeciwnej względem dworca: autobus 65A (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego – _uwaga, kursy raz na pół godziny_
 * z dw. Widzew:
   * najwygodniej chyba przesiąść się na dowolny lokalny pociąg do dw. Fabrycznego (w pociągach ŁKA i Polregio na terenie Łodzi uznawane są wszystkie bilety MPK, a bilety __strefowe__ ŁKA i Polregio uznawane są przez MPK; jedne i drugie kosztują tyle samo dla danego czasu przejazdu), i tam przesiąść się do autobusu Z13
-  * alternatywą jest przejazd tramwajem z przesiadką na autobus np.
+  * alternatywą jest przejazd tramwajem z ewentualną przesiadką na autobus np.
+    * dojść do Ronda Inwalidów, wsiąść w tramwaj 10A/10B w kierunku Retkini, wysiadamy przy Żeromskiego i tam przesiadamy się na tramwaj 15/17 w kierunku Telefoniczna Zajezdnia, wysiadamy na Gdańska/Zielona
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 9 w kierunku Dw. Łódź Żabieniec, wysiąść przy Tuwima na wiadukcie, pod wiaduktem przesiadamy się do autobusu 83 jadącego w kierunku zachodnim; z 83 wysiadamy na pl. Barlickiego
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 7 w kierunku Północnej; wysiadamy na Zachodnia/Więckowskiego, skąd mamy ok. 800 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą, lub też na tym samym skrzyżowaniu przesiąść się do autobusu Z13 jadącego w kierunku zachodnim (do Legionów/Włókniarzy), z którego wysiadamy na pl. Barlickiego
     * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na tramwaj 9 lub 7; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
