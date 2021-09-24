@@ -46,7 +46,8 @@
     * [[Wodociągi]]
     * [[Energetyka]]
     * [[Okna|Miejsce::Okna]]
-  * [Chciejlista](https://github.com/hakierspejs/wiki/wiki/Chciejlista)
+  * [Chciejlista](https://chciejlista.hs-ldz.pl)
+  * [HSŁ Lost&Found](https://pad.hs-ldz.pl/lostandfound)
   * [[Poszukiwanie nowego lokalu|Miejsce::Wynajem]]
     * [[Wizja|Miejsce::Wizja]] 
     * [[Lokale miejskie|Miejsce::Wynajem::Lokale miejskie]]
