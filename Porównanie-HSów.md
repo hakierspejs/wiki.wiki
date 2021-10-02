@@ -9,6 +9,7 @@
 |Lista mailingowa|[mailman, HSWAW](https://lists.hackerspace.pl/mailman/listinfo/waw)<br />(archiwa po zapisie)|[Google Groups](https://groups.google.com/forum/?fromgroups#!forum/hackerspace-krk)<br />(archiwa publiczne)|[mailman, HSWRO](https://lists.hswro.org/mailman/)<br />(archiwa po zapisie)|**brak?**||[mailman, HSSIL](https://lists.hs-silesia.pl/archives/open/)<br />(archiwa publiczne)
 |Chat|#hackerspace-pl na Freenode|[Telegram](https://t.me/hackerspace_krk)|[Telegram](https://t.me/hackerspace_wroclaw)|prywatny Slack, IRC|[Matrix](https://matrix.to#/#hs3:matrix.org) (ogólnodostępny), [Slack](https://hs3city.slack.com) (tylko członkowie)|#hackerspace-silesia na Freenode
 |Finanse|[dashboard](https://kasownik.hackerspace.pl/), [wątek (loginwall)](https://lists.hackerspace.pl/mailman/private/waw/2020-March/050056.html)|[wątek](https://groups.google.com/forum/?fromgroups#!topic/hackerspace-krk/seeF26xc1j0)|?|?|?|? [dashboard](https://finanse.hs-silesia.pl/)
+|Cechy charakterystyczne|[bgp.wtf](https://bgp.wtf/)|
 
 # Miejsca
 ## [Waw](https://hackerspace.pl/about)
