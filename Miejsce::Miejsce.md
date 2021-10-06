@@ -3,8 +3,8 @@
 Hakierspejs od czwartku 17 września 2020 korzysta z lokalu przy ul. **Zielonej 30** w Łodzi. Współrzędne geograficzne: [**51.76954° N, 19.44514° E**](https://www.openstreetmap.org/#map=19/51.76950/19.44489). Powierzchnia lokalu to ok. 30 mkw., z kuchnią i WC.
 
 Link do Google Street View, gdzie widać dokładne położenie siedziby:
-
-https://www.google.com/maps/@51.7696336,19.4451098,3a,28y,162.25h,90.39t/data=!3m6!1e1!3m4!1swwKSSU4fcdRi0NPA-WMYJg!2e0!7i13312!8i6656
+51
+https://www.google.com/maps/%4051.7696336,19.4451098,3a,28y,162.25h,90.39t/data=!3m6!1e1!3m4!1swwKSSU4fcdRi0NPA-WMYJg!2e0!7i13312!8i6656
 
 Wejść można przez witrynę lub przez bramę (pierwsze drzwi po prawej, jest na nich pinpad, nie pomylisz). O kod do bramy zapytaj na chacie, ktoś ci go podeśle na priva.
 
