@@ -14,8 +14,8 @@ Szczegółowa rola Zarządu opisana jest w [statucie](https://statut.hs-ldz.pl/)
 
 ## Komisja Rewizyjna
 Aktualny skład Komisji Rewizyjnej to:
-* vacat
-* @Keijo
+* @cytP450
+* @Keij0
 * @pzduniak
 
 Komisja Rewizyjna kontroluje działania Zarządu.
