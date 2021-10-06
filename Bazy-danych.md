@@ -47,4 +47,4 @@ Więcej: [[Współdzielony kalendarz i lista kontaktów]]
 
 **Migracja:** jest w planach, prawdopodobnie na Phabricatora (choć pytanie, co z tym, że projekt został porzucony), ale będzie musiała być zrobiona ręcznie
 
-**Kto kontroluje:** @d33tah – admin, ale pozostałe osoby też mogą zapraszać nowych członków: @cytP540, @asweeney, @BluRaf, @ddzieduch, @marti, @pzduniak, @kpc, @pmysl, @nuke, @thinkofher, @tomaszpabich
+**Kto kontroluje:** @d33tah – admin, ale pozostałe osoby też mogą zapraszać nowych członków
