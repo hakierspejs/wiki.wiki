@@ -25,7 +25,7 @@
 
 **Migracja:** Nie jest to jedyna platforma, na której udostępniamy wydarzenia.
 
-**Kto kontroluje:** @kujaw, @thinkofher
+**Kto kontroluje:** @kujaw, @thinkofher, @d33tah
 
 ## Logo HSŁ
 Na ten moment HSŁ ma dwa loga i nie ustaliliśmy jeszcze, które jest lepsze i będzie tym docelowym. Aktualnie jedno i drugie jest zamiennie używane w identyfikacji wizualnej HSŁ. Oba opierają się na figurach z [gry w życie](https://pl.wikipedia.org/wiki/Gra_w_%C5%BCycie), z tym, że logo nr 1 opiera się figurze szybowca (_glider_), będącej ogólnie uznanym symbolem społeczności hakerów, natomiast logo nr 2 opiera się na figurze łodzi (_boat_), co nawiązuje do naszego miasta.
