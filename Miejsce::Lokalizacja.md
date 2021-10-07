@@ -47,7 +47,7 @@ Osobom, które chcą dojść do HS-u od tramwaju na ul. Zachodniej i Kościuszki
 
 Odjeżdżające z przystanków przy pl. Barlickiego – przy samym HS-ie:
 * 65A/65B (lotnisko, dw. Kaliski, Żubardź, Julianów, Bałuty, Radogoszcz Wschód)
-* 74A/74B (pl. Niepodległości, kampus PŁ, Zdrowie, Złotno)
+* 72A/72B (Janów, Olechów, Dąbrowa, Chojny, pl. Niepodległości, kampus PŁ, Zdrowie, Złotno)
 * 83 (centrum tj. Tuwima/Nawrot, Złotno, Teofilów)
 * 86B (Retkinia, dw. Kaliski, Stare Polesie)
 * Z13 (Legionów/Włókniarzy, północne rejony centrum, dw. Fabryczny, kampus UŁ, Zarzew, Dąbrowa)
