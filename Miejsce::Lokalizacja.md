@@ -70,9 +70,9 @@ Odjeżdżające z przystanków przy pl. Barlickiego – przy samym HS-ie:
 ## Rower
 
 Najbliższe stacje Łódzkiego Roweru Publicznego:
-* 26. Plac Barlickiego (Mała przy Zielonej) – 15 stanowisk – 170 m od HS-u
-* 70. Pogonowskiego/6 Sierpnia – 12 stanowisk – 400 m od HS-u
-* 23. Żeligowskiego/Zielona (plac Hallera) – 15 stanowisk – 500 m od HS-u
+* 26 – Plac Barlickiego (Mała przy Zielonej) – 15 stanowisk – 170 m od HS-u
+* 70 – Pogonowskiego/6 Sierpnia – 12 stanowisk – 400 m od HS-u
+* 23 – Żeligowskiego/Zielona (plac Hallera) – 15 stanowisk – 500 m od HS-u
 
 Prywatny rower można zostawić w podwórzu kamienicy lub ewentualnie wstawić do spejsu (ale jest ciasno).
 
