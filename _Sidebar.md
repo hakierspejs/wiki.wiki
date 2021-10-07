@@ -1,3 +1,8 @@
+<!--
+W linkach kierujących poza to wiki używaj, proszę, symbolu 🔗.
+Przykład:
+* [Jakiś link 🔗](http://example.com)
+-->
 # Spis treści
 
 * [[Strona główna|Home]]
