@@ -84,7 +84,7 @@ Prywatny rower można zostawić w podwórzu kamienicy lub ewentualnie wstawić d
 
 * targ na placu Barlickiego – w halach są spożywczaki i piekarnie
 
-* przy pl. Barlickiego jest też Żabka oraz długo otwarty niezależny spożywczak
+* przy pl. Barlickiego jest też Żabka oraz długo otwarty niezależny spożywczak (Bene Delikatesy)
 
 * Tesco na Gdańskiej 81 (8 min. spacerem)
 
