@@ -3,7 +3,7 @@
 * [[Strona główna|Home]]
 * [[O nas]]
 
-  * [Wartości HSŁ](https://lodz.hackerspace.pl/ourvalues.html)
+  * [Wartości HSŁ 🔗](https://lodz.hackerspace.pl/ourvalues.html)
     * [[Do-ocracy]]
   * [[Ludzie]]
 
@@ -26,7 +26,7 @@
   * [[Bazy danych]]
     * [[Współdzielony kalendarz i lista kontaktów]]
   * [[Marketing i media społecznościowe]]
-  * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
+  * [Sieć i serwery – architektura 🔗](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
   * Webdev i hosting
     * [[Serwer w HSWAW|Infrastruktura::Serwer w HSWAW]]
     * [[Strona HSŁ|Infrastruktura::Strona HSŁ]]
@@ -36,7 +36,7 @@
 
 * [[Infrastruktura fizyczna – siedziba|Siedziba HSŁ – spis treści]]
   * [[Dojazd i przydatne obiekty w okolicy|Miejsce::Lokalizacja]]
-  * [Sieć i serwery – architektura](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
+  * [Sieć i serwery – architektura 🔗](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
   * Wyposażenie
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
@@ -46,8 +46,8 @@
     * [[Wodociągi]]
     * [[Energetyka]]
     * [[Okna|Miejsce::Okna]]
-  * [Chciejlista](https://chciejlista.hs-ldz.pl)
-  * [HSŁ Lost&Found](https://pad.hs-ldz.pl/lostandfound)
+  * [Chciejlista 🔗](https://chciejlista.hs-ldz.pl)
+  * [HSŁ Lost&Found 🔗](https://pad.hs-ldz.pl/lostandfound)
   * [[Poszukiwanie nowego lokalu|Miejsce::Wynajem]]
     * [[Wizja|Miejsce::Wizja]] 
     * [[Lokale miejskie|Miejsce::Wynajem::Lokale miejskie]]
