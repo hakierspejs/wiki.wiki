@@ -52,6 +52,14 @@ Odjeżdżające z przystanków przy pl. Barlickiego – przy samym HS-ie:
 * 86B (Retkinia, dw. Kaliski, Stare Polesie)
 * Z13 (Legionów/Włókniarzy, północne rejony centrum, dw. Fabryczny, kampus UŁ, Zarzew, Dąbrowa)
 
+### Autobus nocny
+
+750 m od HS-u, na ul. Kościuszki między Zieloną a Andrzeja Struga (najlepiej dojść ulicą 6 Sierpnia – uwaga na brak przejścia Zieloną), znajduje się centralny przystanek autobusów nocnych, z którego rozjeżdżają się one do wszystkich rejonów miasta.
+
+Na nieco bliższym przystanku – Więckowskiego/Pogonowskiego, 350 m od HS-u, można wsiąść w linię N3 w kierunku Kozin, Cyganki, Teofilowa.
+
+550 m od HS-u, na przystanku 1 Maja/Pogonowskiego, wsiąść można w linię N3 w kierunku przeciwnym – w stronę centrum (okolice Galerii Łódzkiej), ul. Kilińskiego, pl. Niepodległości, Chojen, Kurczaków.
+
 ### Pociąg – dojazd z dworców
 * z dw. Fabrycznego – bezpośrednio autobus Z13 (kierunek Legionów/Włókniarzy – uwaga, przy dworcu na tym samym przystanku stają autobusy w obu kierunkach), wysiadamy na pl. Barlickiego
 * z dw. Kaliskiego:
