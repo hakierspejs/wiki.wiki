@@ -43,6 +43,7 @@ Przykład:
   * [[Dojazd i przydatne obiekty w okolicy|Miejsce::Lokalizacja]]
   * [Sieć i serwery – architektura 🔗](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
   * Wyposażenie
+    * [[Wyposażenie]]
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
