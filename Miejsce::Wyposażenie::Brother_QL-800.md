@@ -16,4 +16,4 @@ Przykładowy papier:
 
 https://www.x-kom.pl/p/393684-tasmy-do-drukarki-brother-tasma-ciagla-szeroka-62mm-dk22205.html
 
-Etykieta wychodzi wtedy ~10gr.
+Etykieta wychodzi wtedy ~10gr/5cm.
