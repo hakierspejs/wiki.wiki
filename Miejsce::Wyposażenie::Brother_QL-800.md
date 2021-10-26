@@ -9,3 +9,11 @@ brother_ql -m QL-800 -p /dev/usb/lp0 print -l 62 label.png
 ```
 
 `62` to szerokość taśmy. Obraz powinien mieć dokładnie 628 pikseli szerokości i dowolną wysokość.
+
+## Papier
+
+Przykładowy papier:
+
+https://www.x-kom.pl/p/393684-tasmy-do-drukarki-brother-tasma-ciagla-szeroka-62mm-dk22205.html
+
+Etykieta wychodzi wtedy ~10gr.
