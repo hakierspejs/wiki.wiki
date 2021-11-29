@@ -16,7 +16,7 @@ Things to do/think of:
 ## meble
   - czy ktoś nie ma niepotrzebnych mebli typu: fotele, kanapy, stoły, krzesła, szafki?
     - kujaw zaoferował wieszak ścienny na ubrania
-    - instrukcja obsługi do foteli, bo nieoczywiste: https://www.profim.pl/download/direct/045d0c18715ebb56ad97e632a7d2eb13
+    - instrukcja obsługi do foteli, bo nieoczywiste: https://api.profim.pl/uploads/files/instruction/classic/playa/arca-lazo-perfo-iii-playa-raya-instrukcja-uzytkowania.pdf
   - rzeczy wystawiane za darmo/za niskie kwoty na OLX
     - [jest tego sporo, szczególnie jeśli chodzi o kanapy i fotele](https://www.olx.pl/dom-ogrod/meble/lodz/?search[filter_float_price%3Ato]=10)
   - transport
