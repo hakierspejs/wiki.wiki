@@ -46,6 +46,7 @@ Przykład:
     * [[Wyposażenie]]
     * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
+    * [[Drukarka etykiet|Miejsce::Wyposażenie::Brother_QL 800]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
   * Instalacje
     * [[WC]]
