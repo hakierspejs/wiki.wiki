@@ -16,21 +16,15 @@ ul. Zielona 30 \
 
 ## Dojazd samochodem
 
-Naprzeciwko spejsu na placu po wyburzonej kamienicy znajdują się dzikie miejsca parkingowe. Możesz tam parkować, jeśli niestraszna jest ci nierówna nawierzchnia. Uważaj na pozbawioną pokrywy studzienkę przy ścianie kamienicy z prawej strony (patrząc od ul. Zielonej).
-
-Możesz też zaparkować w podwórzu naszej kamienicy – odezwij się do kogoś z członków stowarzyszenia, kto jest aktualnie w Spejsie (lub daj znać na kanale Telegram/Matrix/IRC) – otworzymy ci bramę. Uwaga – wjazd jest ciasny.
+Możesz zaparkować w podwórzu naszej kamienicy – odezwij się do kogoś z członków stowarzyszenia, kto jest aktualnie w Spejsie (lub daj znać na kanale Telegram/Matrix/IRC) – otworzymy ci bramę. Uwaga – wjazd jest ciasny.
 
 Alternatywnie, można też parkować w rejonie placu Barlickiego, ale te miejsca parkingowe objęte są [strefą płatnego parkowania](http://lodz.spp24.pl) – jesteśmy w podstrefie B. Jeśli nie wiesz, jak długo będziesz parkować, zamiast parkomatów polecamy płatność przez aplikację CityParkApp lub SkyCash – w przeciwieństwie do płatności parkomatem, płacąc aplikacją nie musisz się deklarować, jak długo będziesz stać. Po prostu klikasz w aplikacji rozpoczęcie, a później zakończenie parkowania, a opłata zostaje naliczona automatycznie i pobrana z karty płatniczej lub z wirtualnej "skarbonki" w aplikacji. Parkowanie w strefie po godzinie 18:00 i w weekendy oraz święta jest bezpłatne.
 
-Jeśli jedziesz do Spejsu z kierunku wschodniego, podczas dojazdu uważaj na zamknięcie ulicy Zielonej przy skrzyżowaniu z Zachodnią/Kościuszki:
-
-![Mapa objazdów](https://www.skyscrapercity.com/cdn-cgi/image/format=auto,onerror=redirect,width=1920,height=1920,fit=scale-down/https://www.skyscrapercity.com/attachments/1617876805037-png.1326172/)
-
-Polecamy przejazd ul. Więckowskiego (z północy) lub Andrzeja Struga (z południa).
+Jeśli jedziesz do Spejsu z kierunku wschodniego, podczas dojazdu uważaj na zamknięcie ulicy Zielonej przy skrzyżowaniu z Zachodnią/Kościuszki. Polecamy przejazd ul. Więckowskiego (z północy) lub Andrzeja Struga (z południa).
 
 ## Pieszo oraz transport publiczny
 
-Kierując się do HS-u pieszo, rowerem lub hulajnogą, uważaj na zamknięcie ulicy Zielonej przy skrzyżowaniu z Zachodnią/Kościuszki (mapka powyżej). __Nie ma możliwości__ dostania się Zieloną do tego skrzyżowania nie tylko samochodem, ale __nawet pieszo, rowerem czy hulajnogą__! Musisz ominąć plac budowy jedną z sąsiednich ulic: 6 Sierpnia lub Więckowskiego.
+Kierując się do HS-u pieszo, rowerem lub hulajnogą, uważaj na zamknięcie ulicy Zielonej przy skrzyżowaniu z Zachodnią/Kościuszki. __Nie ma możliwości__ dostania się Zieloną do tego skrzyżowania nie tylko samochodem, ale __nawet pieszo, rowerem czy hulajnogą__! Musisz ominąć plac budowy jedną z sąsiednich ulic: 6 Sierpnia lub Więckowskiego.
 
 Aktualne prace remontowe na terenie miasta znacznie zmieniają sposób dojazdu do HS-u komunikacją miejską.
 
