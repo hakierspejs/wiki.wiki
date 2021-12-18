@@ -1,3 +1,7 @@
+***
+[This page also has an __ENGLISH VERSION__!](https://github.com/hakierspejs/wiki-en/wiki/About-us)
+***
+
 Nadzór nad infrastrukturą łódzkiego Hakierspejsu stanowi **Stowarzyszenie Hakierspejs Łódź**, zarejestrowane w Sądzie Rejonowym dla Łodzi-Śródmieścia. Szczegółowe dane stowarzyszenia można znaleźć [w KRS-ie](https://krs.hs-ldz.pl/).
 
 Zgodnie ze [statutem](https://statut.hs-ldz.pl/), bycie członkiem stowarzyszenia zobowiązuje do regularnego opłacania [[składek|Finanse]] oraz daje przywilej niemal nieograniczonego korzystania z infrastruktury Hakierspejsu, w tym samodzielnego wstępu do jego siedziby.
