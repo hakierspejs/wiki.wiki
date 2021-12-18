@@ -1,3 +1,7 @@
+***
+[This page also has an __ENGLISH VERSION__!](https://github.com/hakierspejs/wiki-en/wiki/About-us)
+***
+
 Ta strona dokumentuje lokalizację Hakierspejsu oraz jej okolicę z perspektywy dostępności transportu publicznego i innych placówek.
 
 ## Dokładny adres
