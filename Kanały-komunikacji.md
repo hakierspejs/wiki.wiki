@@ -14,13 +14,13 @@ Lista poszczególnych czatów wraz z linkami dla Telegrama, IRC-a i Matrixa znaj
 ### Mumble
 Używany do rozmów głosowych. Tutaj odbywa się większość zdalnych spotkań, czasem robimy też spontaniczne zdzwonki.
 
-**Opis/zastosowanie:** Serwer do rozmów głosowych dostępny pod domeną `junkcc.net`
+**Opis/zastosowanie:** Serwer do rozmów głosowych dostępny pod domeną `hs-ldz.pl`
 
-**Koszty:** 0 zł / miesiąc, jako iż obecny serwer jest wykorzystywany przez właściciela również do innych celów
+**Koszty:** 0
 
 **Migracja:** Kwestia przeniesienia konfiguracji (o ile jest co przenosić)
 
-**Kto kontroluje:** @BluRaf
+**Kto kontroluje:** @BluRaf, ktokolwiek z dostępem root na VM-ce.
 
 ### Inne komunikatory głosowe
 Mumble nie ma funkcji udostępniania pulpitu. Gdy jest nam potrzebna, zazwyczaj korzystamy z [Jitsi](https://meet.jit.si).
