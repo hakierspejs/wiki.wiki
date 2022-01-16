@@ -48,6 +48,7 @@ Przykład:
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
     * [[Drukarka etykiet|Miejsce::Wyposażenie::Brother_QL 800]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
+    * [[Laptop na drzwiach wejściowych|Drzwi frontowe#ekran-następne-spotkanie]]
   * Instalacje
     * [[WC]]
     * [[Wodociągi]]
