@@ -33,7 +33,7 @@ o tym, że składka już została zaksięgowana oraz przypomnień o zaleganiu ze
 składkami.
 
 #### Czy można przekazać 1% podatku PIT na Hakierspejs?
-Nie, nie mamy statusu Organizacji Pożytku Publicznego.
+Nie, nie mamy statusu Organizacji Pożytku Publicznego. Jak najbardziej zachęcamy do przekazania Twojego 1% na wybrany przez Ciebie szczytny cel.
 
 ## Proces decyzyjny
 
