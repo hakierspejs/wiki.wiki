@@ -22,7 +22,7 @@ Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w te
 **Numer konta Hakierspejsu**: 56 1140 2004 0000 3902 8108 9394 (mBank)
 
 **Tytuł przelewu**: 
-* ** dla nie-członków**: "darowizna na cele statutowe"
+* **dla nie-członków**: "darowizna na cele statutowe"
 * **dla członków**: "[ksywka] – składka członkowska – [okres]", np. "d33tah – składka członkowska – pełna miesięczna", lub z podaniem konkretnego miesiąca
 
 **Nazwa odbiorcy**: Stowarzyszenie Hakierspejs Łódź, KRS 0000890497
