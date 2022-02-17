@@ -32,6 +32,9 @@ swojego adresu e-mail. Dzięki temu możliwe będzie otrzymywanie potwierdzeń
 o tym, że składka już została zaksięgowana oraz przypomnień o zaleganiu ze
 składkami.
 
+#### Czy można przekazać 1% podatku PIT na Hakierspejs?
+Nie, nie mamy statusu Organizacji Pożytku Publicznego.
+
 ## Proces decyzyjny
 
 W jaki sposób podejmowana jest decyzja o tym, na co Hakierspejs wyda część
