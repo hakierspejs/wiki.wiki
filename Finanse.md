@@ -23,7 +23,7 @@ Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w te
 
 **Tytuł przelewu**: 
 * **dla nie-członków**: "darowizna na cele statutowe"
-* **dla członków**: "[ksywka] – składka członkowska – [okres]", np. "d33tah – składka członkowska – pełna miesięczna", lub z podaniem konkretnego miesiąca
+* **dla członków** (jeśli złożyłeś deklarację członkowską i została ona zaakceptowana na spotkaniu Zarządu): "[ksywka] – składka członkowska – [okres]", np. "d33tah – składka członkowska – pełna miesięczna", lub z podaniem konkretnego miesiąca
 
 **Nazwa odbiorcy**: Stowarzyszenie Hakierspejs Łódź, KRS 0000890497
 
