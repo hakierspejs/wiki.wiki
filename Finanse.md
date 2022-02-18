@@ -15,7 +15,7 @@ naszych przychodach i wydatkach można znaleźć na
 
 Jeśli nie jesteś jeszcze formalnym członkiem HS-u, możesz nas wspierać darowiznami. Przyjmujemy dowolne kwoty, jednak jeśli chcesz nas wspierać regularnie, sugerujemy comiesięczne wpłacanie kwoty **100 zł**.
 
-Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** (oczywiście można też wpłacać większe kwoty). W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem.
+Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś/łaś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** (oczywiście można też wpłacać większe kwoty). W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem.
 
 Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w ten sposób nie zapomnisz o kolejnej wpłacie.
 
@@ -23,7 +23,7 @@ Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w te
 
 **Tytuł przelewu**: 
 * **dla nie-członków**: "darowizna na cele statutowe"
-* **dla członków**: "[ksywka] – składka członkowska – [okres]", np. "d33tah – składka członkowska – pełna miesięczna", lub z podaniem konkretnego miesiąca<br /><em>(tj. jeśli złożyłeś deklarację członkowską i została ona zaakceptowana na spotkaniu Zarządu)</em>
+* **dla członków**: "[ksywka] – składka członkowska – [okres]", np. "d33tah – składka członkowska – pełna miesięczna", lub z podaniem konkretnego miesiąca<br /><em>(tj. jeśli złożyłeś/łaś deklarację członkowską i została ona zaakceptowana na spotkaniu Zarządu)</em>
 
 **Nazwa odbiorcy**: Stowarzyszenie Hakierspejs Łódź, KRS 0000890497
 
