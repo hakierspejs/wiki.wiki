@@ -20,7 +20,7 @@ ul. Zielona 30 \
 
 ## Dojazd samochodem
 
-Możesz zaparkować w podwórzu naszej kamienicy – odezwij się do kogoś z członków stowarzyszenia, kto jest aktualnie w Spejsie (lub daj znać na kanale Telegram/Matrix/IRC) – otworzymy ci bramę. Uwaga – wjazd jest ciasny.
+Możesz zaparkować w podwórzu naszej kamienicy – odezwij się do kogoś z członków stowarzyszenia, kto jest aktualnie w Spejsie (ewentualnie daj znać na kanale Telegram/Matrix/IRC lub zadzwoń na telefon stacjonarny w spejsie: 42 203 20 50) – otworzymy ci bramę. Uwaga – wjazd jest ciasny.
 
 Alternatywnie, można też parkować w rejonie placu Barlickiego, ale te miejsca parkingowe objęte są [strefą płatnego parkowania](http://lodz.spp24.pl) – jesteśmy w podstrefie B. Jeśli nie wiesz, jak długo będziesz parkować, zamiast parkomatów polecamy płatność przez aplikację CityParkApp lub SkyCash – w przeciwieństwie do płatności parkomatem, płacąc aplikacją nie musisz się deklarować, jak długo będziesz stać. Po prostu klikasz w aplikacji rozpoczęcie, a później zakończenie parkowania, a opłata zostaje naliczona automatycznie i pobrana z karty płatniczej lub z wirtualnej "skarbonki" w aplikacji. Parkowanie w strefie po godzinie 18:00 i w weekendy oraz święta jest bezpłatne.
 
