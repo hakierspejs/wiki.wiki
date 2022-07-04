@@ -34,7 +34,7 @@ FONT=Open-Sans-Regular
 # paperwidth vs. imageheight: `~/.local/bin/brother_ql info labels`
 # available fonts: `convert -list font`
 
-magick -font ${FONT} -pointsize ${FONTSIZE} -size x${IMAGEHEIGHT} caption:"${1}" -rotate 90 png:- | ~/.local/bin/brother_ql -m QL-800 -p /dev/usb/lp0 print -l ${PAPERWIDTH} -
+magick -font ${FONT} -pointsize ${FONTSIZE} label:"${1}" -extent x${IMAGEHEIGHT} -rotate 90 png:- | ~/.local/bin/brother_ql -m QL-800 -p /dev/usb/lp0 print -l ${PAPERWIDTH} -
 ```
 
 Tekst do wydruku podajemy jako argument CLI skryptu.
