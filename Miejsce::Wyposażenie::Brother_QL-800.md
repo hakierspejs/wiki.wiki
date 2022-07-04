@@ -36,3 +36,5 @@ FONT=Open-Sans-Regular
 
 magick -font ${FONT} -pointsize ${FONTSIZE} -size x${IMAGEHEIGHT} caption:${1} -rotate 90 png:- | ~/.local/bin/brother_ql -m QL-800 -p /dev/usb/lp0 print -l ${PAPERWIDTH} -
 ```
+
+Tekst do wydruku podajemy jako argument CLI skryptu.
