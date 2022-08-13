@@ -78,6 +78,20 @@ Współrzędne GPS: 51.7677759,19.4125613 (nie sprawdzone, na ile jest to dokła
 Pierwsze spotkanie odbyło się 6 czerwca 2020. Ze względu na specyfikę, trzeba brać pod uwagę przewidywaną pogodę i przygotować wcześniej rzeczy pod piknik: koc, granulat dla hakerów, krem z filtrem i artykuły higieniczne (zwłaszcza w okresie pandemii). Nigdy nie można wykluczyć deszczu, więc zalecany jest także zestaw ciepłych ubrań oraz parasol.
 
 
+### [Górka widokowa na Rogach](https://goo.gl/maps/YyyeEUoqPyL9TYU89)
+
+#### Opis
+
+Górka z widokiem na panoramę miasta, położona w północno-wschodniej części Łodzi.
+
+#### Lokalizacja
+
+Współrzędne GPS: 51.816574, 19.497031 (nie sprawdzone, na ile jest to dokładne).
+
+#### Spotkania
+
+Miejsce, w którym odbywa się kolejna edycja hackpikników, tym razem zorientowanych na tematykę radiową – w 2022 roku. Lubiane przez miłośników radia z uwagi na wysokość nad poziomem terenu i wynikające z tego korzystne warunki propagacyjne. Na miejscu jest kilka ławeczek, ale, jak wyżej, nie zaszkodzi mieć swój koc, podobnie jak ubrania chroniące przed deszczem.
+
 ## Online
 
 * pierwsze spotkanie w tym trybie rozpoczęło się na jit.si, jednak ze względu na problemy techniczne przenieśliśmy się na Mumble -- więcej informacji [[Infrastruktura#Mumble]]
