@@ -1,7 +1,7 @@
 ## [Meetup](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/)
 **Opis:** konto na meetup.com, stronie na której ogłasza się tzw. meetupy, czyli spotkania o różnej tematyce. Jesteśmy tam, bo nie chcieliśmy zaczynać od Facebooka i sam meetup ogarnia nam promocję naszej grupy w ramach zainteresowań. Ma też społeczność użytkowników w Łodzi.
 
-**Koszty:** [Opis na ich stronie](https://help.meetup.com/hc/en-us/articles/360001620472-Organizer-subscription-pricing) ; pierwsze 6 miesięcy kosztowało w ramach promocji 164zł.
+**Koszty:** [Opis na ich stronie](https://help.meetup.com/hc/en-us/articles/360001620472-Organizer-subscription-pricing) ; pierwsze 6 miesięcy kosztowało w ramach promocji 164 zł.
 
 **Migracja:** stracimy historię meetupów oraz przestaniemy przyciągać ludzi, którzy stamtąd się o nas dowiedzieli. Also, żeby boty działały, trzeba będzie przepisać/przemigrować z [meetupscrapera](https://github.com/hakierspejs/meetupscraper).
 
@@ -45,4 +45,6 @@ Logo naszkicowane przez @kujaw i odrysowane w Inkscape przez @q3k.
 
 **Migracja:** nie dotyczy
 
-**Kto kontroluje:** są dostępne na CC0 jako SVG, każdy może robić co chce. W wersji wydrukowanej kilka osób w HSŁ ma parę nadmiarowych sztuk. Wydruk ogarniał @kszmigiel. Firma która tym się zajęła to: http://www.magmedia.pl/naklejki_samoprzylepne.php - wychodziło 50-100gr za naklejkę ~4x3cm z wycięciem (20 na arkusz). W razie czego q3k ogarnia inną firmę, którą poleca. 
+**Kto kontroluje:** są dostępne na CC0 jako SVG, każdy może robić co chce. W wersji wydrukowanej kilka osób w HSŁ ma parę nadmiarowych sztuk. Wydruk ogarniał @kszmigiel. Firma która tym się zajęła to: http://www.magmedia.pl/naklejki_samoprzylepne.php - wychodziło 50-100 gr za naklejkę ~4x3 cm z wycięciem (20 na arkusz). W razie czego q3k ogarnia inną firmę, którą poleca. 
+
+Inne naklejki przygotował też @kujaw.
