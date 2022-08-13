@@ -25,7 +25,7 @@ Patrz też: [[Pierwszy kontakt: wskazówki]]
 ### Przed wizytą
 
 * Zerknij w kalendarz, żeby wiedzieć czy cokolwiek zostało już zaplanowane (np warsztaty) i nie ma "konfliktu interesów" o przestrzeń,
-* Zerknij w naszą [chciejlistę](https://pad.hs-ldz.pl/zJTFVOuMSLCqr8MAXqGnjQ) i sprawdź, czy nie masz czegoś co przydałoby się innym,
+* Zerknij w naszą [chciejlistę](https://chciejlista.hs-ldz.pl) i sprawdź, czy nie masz czegoś co przydałoby się innym,
 * Jeśli masz trochę nadmiarowego czasu, pingnij zarząd żeby spytać czy nie możesz kupić czegoś dla spejsu ;)
 * Upewnij się, czy potrzebne ci rzeczy są na wyposażeniu, a jeśli nie ma, rozważ zabranie swoich. Czy na pewno nie brakuje ci czegoś, co jest potrzebne dla Twojego projektu? Wielokrotne powroty do domu lub sklepu (jeżeli w ogóle jest otwarty) po przydatne drobiazgi potrafią być frustrujące...
 * Jeżeli planujesz samotną wizytę, upewnij się że masz uprawnienia do otwierania spejsu elektronicznym zamkiem. Miej też plan B - w razie awarii zamka trzeba będzie skontaktować się z zarządem lub odpuścić sobie wizytę.
