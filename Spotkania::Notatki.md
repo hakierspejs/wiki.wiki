@@ -1,4 +1,4 @@
-Na każdym spotkaniu staramy się prowadzić notatki, w których zebrane są luźne myśli uczestników, pomysły i plany na przyszłe spotkania.
+Do maja 2021 na każdym spotkaniu staraliśmy się prowadzić notatki, w których zebrane były luźne myśli uczestników, pomysły i plany na przyszłe spotkania.
 
 Oto lista notatek, które powstały w 2021 roku:
 
