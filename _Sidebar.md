@@ -28,6 +28,7 @@ Przykład:
 * [[Infrastruktura IT]]
   * [[Kanały komunikacji]]
     * [[Czaty HSŁ]]
+      * [[Mostkowanie kanałów]]
   * [[Bazy danych]]
     * [[Współdzielony kalendarz i lista kontaktów]]
   * [[Marketing i media społecznościowe]]
