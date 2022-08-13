@@ -16,7 +16,7 @@
 
 **Migracja:** nie dotyczy
 
-**Kto kontroluje**: @Martti25, @nikolaad, @BluRaf
+**Kto kontroluje**: @Martti25, @nikolaad, @BluRaf, @SP7Q
 
 ## [Mobilizon](https://mobilizon.pl/@hakierspejs_lodz)
 **Opis/zastosowanie:** Wolna i sfederowana platforma do organizacji wydarzeń, podobna do Meetup.com. 
