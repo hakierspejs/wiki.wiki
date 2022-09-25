@@ -1,6 +1,6 @@
 ## Stan obecny
 
-Hakierspejs od czwartku 17 września 2020 korzysta z lokalu przy ul. **Zielonej 30** w Łodzi. Współrzędne geograficzne: [**51.76954° N, 19.44514° E**](https://www.openstreetmap.org/#map=19/51.76950/19.44489). Powierzchnia lokalu to ok. 130 mkw., z kuchnią i WC.
+Hakierspejs od czwartku 17 września 2020 korzysta z lokalu przy ul. **Zielonej 30** w Łodzi. Współrzędne geograficzne: [**51.76954° N, 19.44514° E**](https://www.openstreetmap.org/#map=19/51.76950/19.44489). Powierzchnia lokalu to ok. 130 mkw., bez kuchni i z WC.
 
 Link do Google Street View, gdzie widać dokładne położenie siedziby:
 51
