@@ -11,7 +11,7 @@ Nasz lokal nie ma ścisłego numeru mieszkania, więc adres brzmiałby chyba:
 Hakierspejs \
 lokal w poprzek bramy na końcu podwórka \
 ul. Zielona 30 \
-90-414 Łódź
+90-604 Łódź
 
 * [Google Maps](https://goo.gl/maps/XC74GE1oHAA8xfcy6)
 * [Google Street View](https://goo.gl/maps/Kivi148ZxdPJc2KP9)
