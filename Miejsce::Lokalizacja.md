@@ -9,12 +9,12 @@ Ta strona dokumentuje lokalizację Hakierspejsu oraz jej okolicę z perspektywy 
 Nasz lokal nie ma ścisłego numeru mieszkania, więc adres brzmiałby chyba:
 
 Hakierspejs \
-pierwszy lokal po prawej w bramie \
+lokal w poprzek bramy na końcu podwórka \
 ul. Zielona 30 \
 90-414 Łódź
 
 * [Google Maps](https://goo.gl/maps/XC74GE1oHAA8xfcy6)
-* [Google Street View](https://goo.gl/maps/Kivi148ZxdPJc2KP9) (dawny sklep ODZIEŻ)
+* [Google Street View](https://goo.gl/maps/Kivi148ZxdPJc2KP9)
 * [OpenStreetMap](https://www.openstreetmap.org/?mlat=51.76951&mlon=19.44514#map=19/51.76951/19.44514&layers=N)
 * [UMP-pcPL](http://mapa.ump.waw.pl/ump-www/?zoom=17&lat=51.76951&lon=19.44514&layers=B000000FFFFTFF&mlat=51.76957&mlon=19.44520)
 
