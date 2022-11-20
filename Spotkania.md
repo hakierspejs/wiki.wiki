@@ -60,7 +60,11 @@ Kino mieści się pod adresem ul. Rewolucji 1905 roku 78/80.
 
 #### Spotkania
 
-Mamy możliwość organizacji nocnego haczenia. Wydarzenie zostanie ogłoszone asap.
+<s>Mamy możliwość organizacji nocnego haczenia. Wydarzenie zostanie ogłoszone asap.</s> Chyba już nie, kino zakończyło działalność 19 listopada 2022 :(
+
+Nie zdążyliśmy. A mieliśmy już umówione spotkanie w kinie, bodaj jakoś w marcu 2019 roku...
+
+Na kilka dni przed nim przyszedł do Polski Covid i wprowadzono pierwszy lockdown – teraz kino się zamyka.
 
 
 ### [Altanka na Zdrowiu](https://goo.gl/maps/h18uohKsXMZCon478)
