@@ -30,7 +30,7 @@ Miejsce, w którym spotykaliśmy się przed pandemią Covid-19, gdy nie mieliśm
 
 #### Opis
 
-Centrum Kreatywności FABRYKA to miejsce, którego celem jest inspirowanie i wspieranie nowych inicjatyw, startupów. To przestrzeń pełna wydarzeń, eventów i spotkań z ciekawymi ludźmi, gdzie kultura łączy się z technologią. Centrum wyposażone jest w nowoczesny sprzęt technologiczny, który ma służyć w pracy młodym przedsiębiorcom, twórcom i całej lokalnej społeczności oraz pomagać im rozwijać siebie i swoje pomysły. CK Fabryka powstała dzięki inicjatywie ŁSSE i ZIPSEE Cyfrowa Polska.
+> Centrum Kreatywności FABRYKA to miejsce, którego celem jest inspirowanie i wspieranie nowych inicjatyw, startupów. To przestrzeń pełna wydarzeń, eventów i spotkań z ciekawymi ludźmi, gdzie kultura łączy się z technologią. Centrum wyposażone jest w nowoczesny sprzęt technologiczny, który ma służyć w pracy młodym przedsiębiorcom, twórcom i całej lokalnej społeczności oraz pomagać im rozwijać siebie i swoje pomysły. CK Fabryka powstała dzięki inicjatywie ŁSSE i ZIPSEE Cyfrowa Polska.
 
 #### Lokalizacja
 
