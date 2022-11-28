@@ -2,7 +2,7 @@ Zapraszamy na otwarte spotkania odbywające się co 2 tygodnie we wtorki, od god
 
 Część spotkań poświęconych jest konkretnej tematyce, część to spotkania bez tematu, na których zajmujemy się tym, co tylko nam przyjdzie do głowy.
 
-Spotkania odbywają się w Łodzi przy ul. Zielonej 30, w siedzibie Hakierspejsu.
+Spotkania odbywają się w Łodzi przy ul. Zielonej 30, w siedzibie Hakierspejsu. Jeśli nie znasz hasła do bramy – napisz na czacie lub – jeśli z Ata wynika, że ktoś już jest w środku – zadzwoń na spejsowy telefon (42 203 20 50). Ktoś cię wpuści!
 
 ---
 
