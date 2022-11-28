@@ -53,8 +53,8 @@ Na nieco bliższym przystanku – Więckowskiego/Pogonowskiego, 350 m od HS-u, m
 ### Pociąg – dojazd z dworców
 * z dw. Fabrycznego – bezpośrednio autobus Z13 (kierunek Legionów/Włókniarzy – przystanek w kierunku __wschodnim__!), wysiadamy na pl. Barlickiego
 * z dw. Kaliskiego:
-  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód) lub 86B (kierunek pl. Wolności), wysiadamy na pl. Barlickiego – _opcja rekomendowana (większa częstotliwość połączeń)_; ewentualnie tramwaj 5 z tego samego przystanku, wysiadamy na Gdańska/Zielona (nieco dłuższa odległość dojścia do Spejsu)
-  * z przystanku na al. Włókniarzy – autobusowy, przy pobliskiej ulicy z wiaduktem drogowym, przystanek po stronie przeciwnej względem dworca: autobus 65A (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego – _uwaga, kursy raz na pół godziny_
+  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego lub autobus 86 z tego samego przystanku, wysiadamy na Gdańska/Zielona (nieco dłuższa odległość dojścia do Spejsu)
+  * z przystanku na al. Włókniarzy – autobusowy, przy pobliskiej ulicy z wiaduktem drogowym, przystanek po stronie przeciwnej względem dworca: autobus 65A (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego – na tym samym przystanku zatrzymują się także 65B i 86
 * z dw. Widzew:
   * najwygodniej chyba przesiąść się na dowolny lokalny pociąg do dw. Fabrycznego (w pociągach ŁKA i Polregio na terenie Łodzi uznawane są wszystkie bilety MPK, a bilety __strefowe__ ŁKA i Polregio uznawane są przez MPK; jedne i drugie kosztują tyle samo dla danego czasu przejazdu), i tam przesiąść się do autobusu Z13
   * alternatywą jest przejazd tramwajem z ewentualną przesiadką na autobus np.
