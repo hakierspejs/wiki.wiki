@@ -19,7 +19,6 @@ Przykład:
   * [[Stowarzyszenie]]
     * [[Finanse]]
     * [[Dane do faktury]]
-  * [[Promocja HS-u|Reklama]]
   * [[Rozwiązywanie problemów]]
   * [[Wypożyczanie]]
   * [[Onboarding]]
