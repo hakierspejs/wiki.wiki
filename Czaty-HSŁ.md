@@ -4,7 +4,7 @@
 
 Nasza aktywność online skupia się przede wszystkim na naszych __czatach__. Ponieważ są wśród nas osoby o różnych preferencjach co do używanych komunikatorów internetowych, te same czaty dostępne są w formie kanałów na [[IRC-u|Infrastruktura::IRC]], [[Matrixie|Infrastruktura::Matrix]] i [[Telegramie|Infrastruktura::Telegram]] – połączonych ze sobą poprzez bridge. Aktualnie (na koniec listopada 2022) zdecydowanie najpopularniejszym komunikatorem jest u nas Telegram, [ale dzięki mostkowaniu](https://github.com/hakierspejs/wiki/wiki/Mostkowanie-kana%C5%82%C3%B3w) w rozmowach uczestniczą też osoby logujące się z Matrixa i IRC-a.
 
-Uwaga techniczna – przy pisaniu na IRC-u, jeśli nie było na nim przez dłuższy czas aktywności, pierwsze wiadomości mogą nie zostać przekazane na pozostałe czaty – wynika to z ograniczeń technicznych rozwiązań wykorzystywanych przez nas do mostkowania czatów.
+Uwaga techniczna – przy pisaniu na IRC-u, jeśli nie było na nim przez dłuższy czas aktywności, pierwsze wiadomości mogą nie zostać przekazane na pozostałe czaty – wynika to z ograniczeń technicznych rozwiązań wykorzystywanych przez nas do mostkowania czatów. By mostkowanie działało – na czacie musi być obecny użytkownik `appservice-irc`.
 
 > Jeśli czujesz potrzebę domostkowania kolejnego komunikatora – przeczytaj [disclaimer](#Disclaimer).
 
