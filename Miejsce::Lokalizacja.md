@@ -1,5 +1,5 @@
 ***
-[This page also has an __ENGLISH VERSION__!](https://github.com/hakierspejs/wiki-en/wiki/About-us)
+[This page also has an __ENGLISH VERSION__!](https://github.com/hakierspejs/wiki-en/wiki/Location,-access-and-useful-objects-in-the-neighborhood)
 ***
 
 Ta strona dokumentuje lokalizację Hakierspejsu oraz jej okolicę z perspektywy dostępności transportu publicznego i innych placówek.
