@@ -118,7 +118,7 @@ Są na Żeromskiego w kierunku placu Barlickiego.
 ## Gastronomia
 
 ### Kebab
-~Za rogiem, na Żeromskiego, niemal na wprost rynku, jest lokal z kebabem – podróba Zahira (bodaj Friends Kebab). Nie jest może najlepsze, ale jest zjadliwe.~ Aktualnie Friends się zamknął, ale w tym samym lokalu ma się otworzyć Zahir.
+Za rogiem, na Żeromskiego, niemal na wprost rynku, jest Zahir Kebab.
 
 W Spejsie jest ulotka Zahira. Jesteśmy w zasięgu dowozów.
 
