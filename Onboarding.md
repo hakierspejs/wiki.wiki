@@ -50,7 +50,7 @@ Nie mamy zbyt wielu ustalonych zasad, przede wszystkim obowiązują nas zasady w
 
 ### Zanim wyjdziesz ze spejsu
 
-* Posprzątaj po sobie. Odłóż używane przez ciebie rzeczy z powrotem na półki, postaraj się żeby stół był pusty i gotowy dla następnej osoby. Najlepiej żeby był w stanie nie gorszym niż pierwotnie zastany.
+* Posprzątaj po sobie. Odłóż używane przez ciebie rzeczy z powrotem na półki, postaraj się żeby stół był pusty i gotowy dla następnej osoby. Najlepiej żeby był w stanie nie gorszym niż pierwotnie zastany. Jeśli z konieczności zostawiasz "na widoku" jakiś rozgrzebany projekt – daj znać na [HSŁ24](https://czaty.hs-ldz.pl) i zadeklaruj się, kiedy po sobie posprzątasz.
 
 ### Zamykanie spejsu
 
