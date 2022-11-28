@@ -60,8 +60,8 @@ Na nieco bliższym przystanku – Więckowskiego/Pogonowskiego, 350 m od HS-u, m
   * alternatywą jest przejazd tramwajem z ewentualną przesiadką na autobus np.
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 10A/10B w kierunku Retkini, wysiadamy przy Żeromskiego i tam przesiadamy się na tramwaj 15/17 w kierunku Telefoniczna Zajezdnia, wysiadamy na Gdańska/Zielona
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 9 w kierunku Helenówka, wysiąść przy Tuwima na wiadukcie, pod wiaduktem przesiadamy się do autobusu 83 jadącego w kierunku zachodnim; z 83 wysiadamy na pl. Barlickiego
-    * dojść do Ronda Inwalidów, wsiąść w tramwaj 7 w kierunku Północnej; wysiadamy na Zachodnia/Więckowskiego, skąd mamy ok. 800 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą, lub też na tym samym skrzyżowaniu przesiąść się do autobusu Z13 jadącego w kierunku zachodnim (do Legionów/Włókniarzy), z którego wysiadamy na pl. Barlickiego
-    * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na tramwaj 9 lub 7; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
+    * dojść do Ronda Inwalidów, wsiąść w tramwaj 6 w kierunku Zgierza; wysiadamy na Zachodnia/Więckowskiego, skąd mamy ok. 800 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą, lub też na tym samym skrzyżowaniu przesiąść się do autobusu Z13 jadącego w kierunku zachodnim (do Legionów/Włókniarzy), z którego wysiadamy na pl. Barlickiego
+    * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na tramwaj 9 lub 6; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
 
 [[Taryfa biletowa MPK – poradnik dla przyjezdnych z innych miast|Miejsce::Lokalizacja::Taryfa biletowa MPK]]
 
