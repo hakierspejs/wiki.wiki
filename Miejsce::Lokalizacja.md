@@ -34,21 +34,13 @@ Aktualne prace remontowe na terenie miasta znacznie zmieniają sposób dojazdu d
 
 ### Tramwaje
 
-Z powodu budowy stacji tunelu średnicowego pod ul. Zieloną, tą ulicą nie kursują aktualnie tramwaje. Najbliższy czynny przystanek tramwajowy to Gdańska/Zielona. Zatrzymują się tam tramwaje:
-* 5 na trasie objazdowej – spełnia też rolę standardowej linii 12 (kierunki: Teofilów, Żabieniec, Limanowskiego, Stare Bałuty, pl. Wolności, Kopernika, Karolew, w weekendy: Retkinia)
-* 15 (kierunki: Stoki, kampus UŁ, Pomorska, pl. Wolności, kampus PŁ, Rondo Lotników, Paderewskiego, Chojny)
-* 17 (kierunki: Stoki, kampus UŁ, Pomorska, pl. Wolności, kampus PŁ, Rondo Lotników, Ruda Pabianicka, Ikea)
+Z powodu budowy stacji tunelu średnicowego pod ul. Zieloną, tą ulicą nie kursują aktualnie tramwaje. Najbliższy czynny przystanek tramwajowy to Gdańska/Zielona. 
 
 Osobom, które chcą dojść do HS-u od tramwaju na ul. Zachodniej i Kościuszki zwracamy uwagę, że nie ma możliwości przejścia ul. Zieloną od Kościuszki do Wólczańskiej – idź Więckowskiego lub 6 Sierpnia! Z tramwaju jadącego w kierunku północnym możesz wysiąść przy Więckowskiego. Dojście od Zachodniej/Kościuszki do Spejsu to ok. 800–1000 metrów!
 
 ### Autobusy
 
-Odjeżdżające z przystanków przy pl. Barlickiego – przy samym HS-ie:
-* 65A/65B (lotnisko, dw. Kaliski, Żubardź, Julianów, Bałuty, Radogoszcz Wschód)
-* 72A/72B (Janów, Olechów, Dąbrowa, Chojny, pl. Niepodległości, kampus PŁ, Zdrowie, Złotno)
-* 83 (centrum tj. Tuwima/Nawrot, Złotno, Teofilów)
-* 86B (Retkinia, dw. Kaliski, Stare Polesie)
-* Z13 (Legionów/Włókniarzy, północne rejony centrum, dw. Fabryczny, kampus UŁ, Zarzew, Dąbrowa)
+Odjeżdżające z przystanków przy pl. Barlickiego – przy samym HS-ie.
 
 ### Autobus nocny
 
