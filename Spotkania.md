@@ -2,7 +2,7 @@ Zapraszamy na otwarte spotkania odbywające się co 2 tygodnie we wtorki, od god
 
 Część spotkań poświęconych jest konkretnej tematyce, część to spotkania bez tematu, na których zajmujemy się tym, co tylko nam przyjdzie do głowy.
 
-Spotkania odbywają się w Łodzi przy ul. Zielonej 30, w [[siedzibie Hakierspejsu|Miejsce::Miejsce]]. Jeśli nie znasz hasła do bramy – napisz na czacie lub – jeśli z Ata wynika, że ktoś już jest w środku – zadzwoń na spejsowy telefon (42 203 20 50). Ktoś cię wpuści!
+Spotkania odbywają się w Łodzi przy ul. Zielonej 30, w [[siedzibie Hakierspejsu|Miejsce::Miejsce]]. Jeśli nie znasz hasła do bramy, a z Ata wynika, że ktoś już jest w środku – napisz na czacie lub zadzwoń na spejsowy telefon (42 203 20 50). Ktoś cię wpuści!
 
 Poza powyższym – szczególnie w sezonie letnim – zdarza się nam organizować spotkania w plenerze, wspólne spacery i inne eventy. Zachęcamy do śledzenia naszego [Meetupa](https://www.meetup.com/pl-PL/hakierspejs-%C5%82od%C5%BA/). Jeśli jesteś zainteresowany wspólnymi wyjściami, dołącz też do [czatu Spacerspejs](https://github.com/hakierspejs/wiki/wiki/Czaty%20HS%C5%81#hs%C5%82-spacerspejs).
 
