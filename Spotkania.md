@@ -1,4 +1,8 @@
-Zapraszamy na otwarte spotkania odbywające się co 2 tygodnie we wtorki, od godziny 19:00 (często ktoś jest już wcześniej – sprawdź [Ata](https://at.hs-ldz.pl)!). Termin najbliższego spotkania znajdziesz na naszej [stronie WWW](https://hs-ldz.pl).
+Zapraszamy na otwarte spotkania odbywające się co 2 tygodnie we wtorki, od godziny 19:00. Często ktoś jest już wcześniej – sprawdź [Ata](https://at.hs-ldz.pl)!) Termin najbliższego spotkania znajdziesz na naszej [stronie WWW](https://hs-ldz.pl).
+
+Część spotkań poświęconych jest konkretnej tematyce, część to spotkania bez tematu, na których zajmujemy się tym, co tylko nam przyjdzie do głowy.
+
+---
 
 Poniżej znajdziesz listę innych, niż [[siedziba|Miejsce::Miejsce]] miejsc, w których się spotykaliśmy, planowaliśmy (pierwsze spotkanie w kinie Bodo było już zaplanowane... ale kilka dni później wprowadzono pierwszy lockdown :( ) lub planujemy spotykać, a także kanałów komunikacji, których używamy do organizacji spotkań online.
 
