@@ -7,11 +7,11 @@ Informacja może być przydatna dla osób spoza Łodzi, chcących odwiedzić ł�
 * często, jako ukłon wobec pasażerów z uwagi na dużą liczbę trwających remontów, wydłużane są czasy przejazdu na biletach 20-minutowych do 40 minut, a na 40-minutowych do 60 minut
   * wówczas bilety 60-minutowe nie mają sensu
   * paradoksem wówczas jest to, że bilet ważny np. 40 minut nadal nazywa się "biletem 20-minutowym"
-  * aktualnie (przełom sierpnia/września 2021) taka sytuacja ma miejsce
+  * aktualnie (przełom listopada/grudnia 2022) taka sytuacja ma miejsce
 * są też bilety dobowe – ważne do północy danego dnia
 * aktualne ceny biletów najlepiej sprawdzić [na stronie MPK](http://mpk.lodz.pl/showarticleslist.action?category=1267&Aktualna+taryfa)
 * w niemal każdym autobusie i tramwaju jest biletomat, biletów nie sprzedaje natomiast kierowca/motorniczy
-  * wyjątkami od tej zasady są autobusy: 6 (nie mylić z tramwajem 6), 61, 201 i 202 – tam nie ma możliwości kupienia biletu w autobusie
+  * wyjątkami od tej zasady są autobusy: 201 i 202 – tam nie ma możliwości kupienia biletu w autobusie
   * awaria biletomatu zwalnia z kary za brak biletu
   * bilet z biletomatu nie jest ważny od momentu zakupu, trzeba go skasować w kasowniku
   * większość biletomatów przyjmuje tylko płatności kartami (zbliżeniowe lub na PIN), niektóre – płatności zbliżeniowe kartami oraz gotówkę (monety)
