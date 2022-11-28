@@ -8,36 +8,37 @@ Poza powyższym – szczególnie w sezonie letnim – zdarza się nam organizowa
 
 ---
 
-Poniżej znajdziesz listę innych, niż [[siedziba|Miejsce::Miejsce]] miejsc, w których się spotykaliśmy, planowaliśmy (pierwsze spotkanie w kinie Bodo było już zaplanowane... ale kilka dni później wprowadzono pierwszy lockdown :( ) lub planujemy spotykać, a także kanałów komunikacji, których używamy do organizacji spotkań online.
+Poniżej lista innych, niż siedziba miejsc, z których gościnności w przeszłości korzystaliśmy. Może być przydatna przy planowaniu spotkań, do których z jakichś powodów nasza siedziba się nie nadaje.
 
-## Miejsca
-
-```
-TODO: Dopisać Centrum Kreatywności Fabryka
-```
-
-<!--
-
-- adres
-- kontakt
-- reguły
-
--->
+## Lokale
 
 ### [OPUS](https://opus.org.pl/) <sup>([**FB**](https://www.facebook.com/CentrumOPUS))</sup>
 
 #### Opis
 
-Centrum OPUS zajmuje się pomocą w założeniu różnego rodzaju organizacji pozarządowych. Można tam uzyskać informacje czy wskazówki potrzebne przy rejestracji zrzeszeń. Dla Hakierspejsu Centrum OPUS pełni rolę inkubatora z racji wypożyczania sali potrzebnej na nasze spotkania – na chwilę obecną jest to nasze główne miejsce do spotkań na żywo.
+Centrum OPUS zajmuje się pomocą w założeniu różnego rodzaju organizacji pozarządowych. Można tam uzyskać informacje czy wskazówki potrzebne przy rejestracji zrzeszeń.
 
 #### Lokalizacja
 
-* Łódź, Narutowicza 8/10 (dawny Empik), następnie po schodach na I piętro i korytarzem w prawo, salka po lewej.
+* Łódź, Narutowicza 8/10 (dawny Empik).
 
-#### Spotkania
-* Co 2 tyg. w środy o 17.
+#### Uwagi
 
-Spotkania w OPUSie itd. są **chwilowo zawieszone** z wiadomego powodu. Aktualnie wszystkie spotkania odbywają się **online**.
+Miejsce, w którym spotykaliśmy się przed pandemią Covid-19, gdy nie mieliśmy jeszcze siedziby. 
+
+### [Centrum Kreatywności Fabryka](https://www.facebook.com/CKFabryka/)
+
+#### Opis
+
+Centrum Kreatywności FABRYKA to miejsce, którego celem jest inspirowanie i wspieranie nowych inicjatyw, startupów. To przestrzeń pełna wydarzeń, eventów i spotkań z ciekawymi ludźmi, gdzie kultura łączy się z technologią. Centrum wyposażone jest w nowoczesny sprzęt technologiczny, który ma służyć w pracy młodym przedsiębiorcom, twórcom i całej lokalnej społeczności oraz pomagać im rozwijać siebie i swoje pomysły. CK Fabryka powstała dzięki inicjatywie ŁSSE i ZIPSEE Cyfrowa Polska.
+
+#### Lokalizacja
+
+* Łódź, Tymienieckiego 22G (na terenie ŁSSE).
+
+#### Uwagi
+
+Miało tam miejsce jedno spotkanie – pierwsze po rozluźnieniu lockdownów związanych z pandemią Covid-19 i tuż przed wynajęciem naszego pierwszego lokalu.
 
 
 ### [6. dzielnica](https://szostadzielnica.pl/) <sup>([**FB**](https://www.facebook.com/6dzielnica/))
@@ -49,31 +50,12 @@ Spotkania w OPUSie itd. są **chwilowo zawieszone** z wiadomego powodu. Aktualni
 
 Lokal mieści się pod adresem Łódź, ul. Piotrkowska 102, II Piętro
 
-#### Spotkania
+#### Uwagi
 
-Pierwsze spotkanie w pubie „6 dzielnica” miało miejsce 29 stycznia. Można jeszcze skorzystać z tej opcji w przyszłości.
-
-
-### [BODO](https://kinobodo.pl) <sup>([**FB**](https://www.facebook.com/KinoBodo))</sup>
-
-#### Opis
-
-> To kameralne miejsce, które oprócz spełniania swej podstawowej funkcji jest jednocześnie wielozadaniową instytucją kulturalną.
-Obok typowego repertuaru kinowego prezentujemy również tematyczne pokazy i przeglądy filmowe, a także festiwale.
+To tam miało miejsce kilka pierwszych spotkań, które zainicjowały naszą działalność!
 
 
-#### Lokalizacja
-
-Kino mieści się pod adresem ul. Rewolucji 1905 roku 78/80.
-
-#### Spotkania
-
-<s>Mamy możliwość organizacji nocnego haczenia. Wydarzenie zostanie ogłoszone asap.</s> Chyba już nie, kino zakończyło działalność 19 listopada 2022 :(
-
-Nie zdążyliśmy. A mieliśmy już umówione spotkanie w kinie, bodaj jakoś w marcu 2020 roku...
-
-Na kilka dni przed nim przyszedł do Polski Covid i wprowadzono pierwszy lockdown – teraz kino się zamyka.
-
+## Plener
 
 ### [Altanka na Zdrowiu](https://goo.gl/maps/h18uohKsXMZCon478)
 
@@ -85,9 +67,9 @@ Altanka w parku im. Józefa Piłsudskiego ("park na Zdrowiu"), która służy na
 
 Współrzędne GPS: 51.7677759,19.4125613 (nie sprawdzone, na ile jest to dokładne).
 
-#### Spotkania
+#### Uwagi
 
-Pierwsze spotkanie odbyło się 6 czerwca 2020. Ze względu na specyfikę, trzeba brać pod uwagę przewidywaną pogodę i przygotować wcześniej rzeczy pod piknik: koc, granulat dla hakerów, krem z filtrem i artykuły higieniczne (zwłaszcza w okresie pandemii). Nigdy nie można wykluczyć deszczu, więc zalecany jest także zestaw ciepłych ubrań oraz parasol.
+Miejsce, w którym spotykaliśmy się regularnie w 2020 roku w okresie letnim. Miejsce nad wodą, gdzie można rozłożyć koc i cieszyć się kontaktem z naturą.
 
 
 ### [Górka widokowa na Rogach](https://goo.gl/maps/YyyeEUoqPyL9TYU89)
@@ -100,12 +82,6 @@ Górka z widokiem na panoramę miasta, położona w północno-wschodniej częś
 
 Współrzędne GPS: 51.816574, 19.497031 (nie sprawdzone, na ile jest to dokładne).
 
-#### Spotkania
+#### Uwagi
 
-Miejsce, w którym odbywa się kolejna edycja hackpikników, tym razem zorientowanych na tematykę radiową – w 2022 roku. Lubiane przez miłośników radia z uwagi na wysokość nad poziomem terenu i wynikające z tego korzystne warunki propagacyjne. Na miejscu jest kilka ławeczek, ale, jak wyżej, nie zaszkodzi mieć swój koc, podobnie jak ubrania chroniące przed deszczem.
-
-## Online
-
-* pierwsze spotkanie w tym trybie rozpoczęło się na jit.si, jednak ze względu na problemy techniczne przenieśliśmy się na Mumble -- więcej informacji [[Infrastruktura#Mumble]]
-* ~~zwyczajowo spotykamy się wieczorami we wtorki i/lub piątki; aktualnie wtorki przeznaczamy na tematy związane z organizacją hackerspace'u, a w piątki robimy spotkania tematyczne~~
-* aktualna informacja o terminie najbliższego spotkania zawsze na [lodz.hackerspace.pl](https://lodz.hackerspace.pl)
+Tutaj latem 2022 roku odbywały się spotkania zorientowane na tematykę radiową. Lubiane przez miłośników radia z uwagi na wysokość nad poziomem terenu i wynikające z tego korzystne warunki propagacyjne. Na miejscu jest kilka ławeczek, ale, jak wyżej, nie zaszkodzi mieć swój koc, podobnie jak ubrania chroniące przed deszczem.
