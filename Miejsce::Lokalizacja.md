@@ -51,7 +51,7 @@ Na nieco bliższym przystanku – Więckowskiego/Pogonowskiego, 350 m od HS-u, m
 550 m od HS-u, na przystanku 1 Maja/Pogonowskiego, wsiąść można w linię N3 w kierunku przeciwnym – w stronę centrum (okolice Galerii Łódzkiej), ul. Kilińskiego, pl. Niepodległości, Chojen, Kurczaków.
 
 ### Pociąg – dojazd z dworców
-* z dw. Fabrycznego – bezpośrednio autobus Z13 (kierunek Legionów/Włókniarzy – uwaga, przy dworcu na tym samym przystanku stają autobusy w obu kierunkach), wysiadamy na pl. Barlickiego
+* z dw. Fabrycznego – bezpośrednio autobus Z13 (kierunek Legionów/Włókniarzy – przystanek w kierunku __wschodnim__!), wysiadamy na pl. Barlickiego
 * z dw. Kaliskiego:
   * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód) lub 86B (kierunek pl. Wolności), wysiadamy na pl. Barlickiego – _opcja rekomendowana (większa częstotliwość połączeń)_; ewentualnie tramwaj 5 z tego samego przystanku, wysiadamy na Gdańska/Zielona (nieco dłuższa odległość dojścia do Spejsu)
   * z przystanku na al. Włókniarzy – autobusowy, przy pobliskiej ulicy z wiaduktem drogowym, przystanek po stronie przeciwnej względem dworca: autobus 65A (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego – _uwaga, kursy raz na pół godziny_
