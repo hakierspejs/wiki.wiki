@@ -1,4 +1,4 @@
-W ramach HS-u spotykamy się regularnie. Kiedy to możliwe, staramy spotykać się na żywo. Niestety tak się akurat złożyło, że powstanie Hakierspejsu nałożyło się w czasie z wybuchem światowej epidemii koronawirusa SARS-CoV-2 (tzw. Covid-19), przez co dotychczas większość spotkań odbyła się w formie online'owych zdzwonek...
+Zapraszamy na otwarte spotkania odbywające się co 2 tygodnie we wtorki, od godziny 19:00 (często ktoś jest już wcześniej – sprawdź [Ata](https://at.hs-ldz.pl)!). Termin najbliższego spotkania znajdziesz na naszej [https://hs-ldz.pl stronie WWW].[dfsd](www)
 
 Poniżej znajdziesz listę innych, niż [[siedziba|Miejsce::Miejsce]] miejsc, w których się spotykaliśmy, planowaliśmy (pierwsze spotkanie w kinie Bodo było już zaplanowane... ale kilka dni później wprowadzono pierwszy lockdown :( ) lub planujemy spotykać, a także kanałów komunikacji, których używamy do organizacji spotkań online.
 
