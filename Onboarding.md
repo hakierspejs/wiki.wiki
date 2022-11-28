@@ -33,7 +33,6 @@ Patrz też: [[Pierwszy kontakt: wskazówki]]
 ### Zaraz po przyjściu
 
 * Włącz sobie ogrzewanie, zwłaszcza jeśli właśnie jest zima. Spejs będzie się chwilę rozgrzewał.
-* Dla uniknięcia strat ciepła, warto zamknąć wewnętrzną (drewnianą) część drzwi wejściowych i zasunąć kotarę oddzielającą główne pomieszczenie od zaplecza.
 * Jeśli zastajesz spejs w niezadowalającym stanie, daj innym **kulturalnie** znać na chacie lub forum, razem ze zdjęciem. Nie daj się ponieść, nie obrażaj ani nie wskazuj palcem, ale jednocześnie reaguj adekwatnie do powagi sytuacji.
 
 ### W spejsie
