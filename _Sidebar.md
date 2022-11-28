@@ -61,6 +61,6 @@ Przykład:
 * [[Więcej]]
 
   * [[Pomóż|Potrzebujemy pomocy z...]]
-  * [[Porównanie HS-ów|Porównanie HSów]]
+  * [[Inne hackerspace'y w Polsce|Porównanie HSów]]
   * [[Inne, śmieci itp.]]
   * [[Pierwszy kontakt: wskazówki]]
