@@ -12,6 +12,11 @@
 ### Wynajem lokalu
 * [[Przegląd lokali na wynajem w Łodzi. Fundusz 1000 - 1500.]] – poza samym przeglądem lokali, potencjalnie ciekawe informacje dotyczące samego wynajmowania – do ew. przejrzenia i zintegrowania z sekcją Lokal/Wynajem
 * [[Soft do wynajmu mieszkania - prototyp]] – nie mamy chyba innej, bardziej aktualnej dokumentacji tego softu... więc w sumie nie wiem, czy to nie powinno być w infrastrukturze, bo ten soft jednak jest, i potencjalnie pewnie jeszcze będzie używany
+* [[Poszukiwanie nowego lokalu|Miejsce::Wynajem]]
+  * [[Wizja|Miejsce::Wizja]] 
+  * [[Lokale miejskie|Miejsce::Wynajem::Lokale miejskie]]
+  * [[Lokale miejskie – edycja 2|Miejsce::Wynajem::Lokale miejskie – edycja 2]]
+  * [[Lokale miejskie – edycja 3|Miejsce::Wynajem::Lokale miejskie – edycja 3]]
 ### Rejestracja stowarzyszenia
 * [[Forma prawna]]
 * [[Lista członków wg 29 września 2020]]
