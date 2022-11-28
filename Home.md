@@ -14,7 +14,7 @@ We are a hackerspace in Łódź, Poland. We exist since 2020, January 15th (our 
 
 Check the date of the next meeting / open day on [Meetup](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/).
 
-The most important information about Hackerspace Łódź is available in English on our [English-language wiki](https://github.com/hakierspejs/wiki-en/wiki)!
+The most important information about Hackerspace Łódź is available in English on our __[English-language wiki](https://github.com/hakierspejs/wiki-en/wiki)__!
 
 ## Hakierspejs – spis treści
 
