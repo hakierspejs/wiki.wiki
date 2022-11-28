@@ -1,4 +1,4 @@
-|-|Warszawa|Kraków|Wrocław|Trójmiasto|Pomorze|Silesia
+|-|Warszawa|Kraków|Wrocław|Trójmiasto|Pomorze|~Silesia~
 |---|---|---|---|---|---|---
 |Forma prawna|Stowarzyszenie|Fundacja|Stowarzyszenie|Część fundacji ([CODE:ME](https://wiki.hs3.pl/codeme))|Stowarzyszenie|Stowarzyszenie
 |Dokument|[Statut](https://wiki.hackerspace.pl/_media/hackorg:statut_warszawski_hackerspace-v1.1.pdf)|[Statut](https://phabricator.hskrk.pl/w/dokumenty/statut/)|[Statut](https://github.com/HackerspaceWroclaw/Documents/blob/master/Statut%20HSWro.pdf)|[Konstytucja](https://wiki.hs3.pl/dokumenty/konstytucja)|[Statut](https://pomorze.hackerspace.pl/assets/status_hsp.pdf)|[Statut](https://github.com/hackerspace-silesia/statut)
