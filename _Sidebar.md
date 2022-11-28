@@ -51,11 +51,6 @@ Przykład:
   * Instalacje
   * [Chciejlista 🔗](https://chciejlista.hs-ldz.pl)
   * [HSŁ Lost&Found 🔗](https://pad.hs-ldz.pl/lostandfound)
-  * [[Poszukiwanie nowego lokalu|Miejsce::Wynajem]]
-    * [[Wizja|Miejsce::Wizja]] 
-    * [[Lokale miejskie|Miejsce::Wynajem::Lokale miejskie]]
-    * [[Lokale miejskie – edycja 2|Miejsce::Wynajem::Lokale miejskie – edycja 2]]
-    * [[Lokale miejskie – edycja 3|Miejsce::Wynajem::Lokale miejskie – edycja 3]]
     
   
 
