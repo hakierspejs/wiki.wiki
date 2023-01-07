@@ -20,7 +20,7 @@ Używany do rozmów głosowych. Tutaj odbywa się większość zdalnych spotkań
 
 **Migracja:** Kwestia przeniesienia konfiguracji (o ile jest co przenosić)
 
-**Kto kontroluje:** @BluRaf, ktokolwiek z dostępem root na VM-ce.
+**Kto kontroluje:** ktokolwiek z dostępem root na VM-ce.
 
 ### Inne komunikatory głosowe
 Mumble nie ma funkcji udostępniania pulpitu. Gdy jest nam potrzebna, zazwyczaj korzystamy z [Jitsi](https://meet.jit.si).
