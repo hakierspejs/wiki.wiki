@@ -5,7 +5,7 @@
 
 **Migracja:** stracimy historię meetupów oraz przestaniemy przyciągać ludzi, którzy stamtąd się o nas dowiedzieli. Also, żeby boty działały, trzeba będzie przepisać/przemigrować z [meetupscrapera](https://github.com/hakierspejs/meetupscraper).
 
-**Kto kontroluje:** @d33tah (organizer), @Martti25 (co-organizer), @biniu (co-organizer) @kszmigiel (co-organizer), @nikolaad (co-organizer), @Keij0 (co-organizer)
+**Kto kontroluje:** @d33tah (organizer), @biniu (co-organizer), @kszmigiel (co-organizer), @Keij0 (co-organizer), @thinkofher (co-organizer), @SP7Q (co-organizer), @kpc21 (co-organizer)
 
 
 ## [Facebook](https://www.facebook.com/hakierspejs)
@@ -16,7 +16,7 @@
 
 **Migracja:** nie dotyczy
 
-**Kto kontroluje**: @Martti25, @nikolaad, @BluRaf, @SP7Q
+**Kto kontroluje**: @SP7Q, @thinkofher
 
 ## [Mobilizon](https://mobilizon.pl/@hakierspejs_lodz)
 **Opis/zastosowanie:** Wolna i sfederowana platforma do organizacji wydarzeń, podobna do Meetup.com. 
