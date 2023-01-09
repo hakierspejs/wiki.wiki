@@ -9,18 +9,20 @@ Zgodnie ze [statutem](https://statut.hs-ldz.pl/), bycie członkiem stowarzyszeni
 Jeśli chcesz zostać członkiem, przeczytaj [statut](https://statut.hs-ldz.pl/), upewnij się, czy zgadzasz się z jego zapisami, wypełnij [deklarację członkowską](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf) i dostarcz ją komuś z Zarządu. Następnie zgłoś się do Aleksego (@a44ce20e03 na Telegramie), by nadał ci dostęp do siedziby poprzez elektrozamek. Przeczytaj [[onboarding]].
 
 ## Zarząd
-Aktualny skład Zarządu to:
+Aktualny skład Zarządu (kadencja 20 grudnia 2022-19 grudnia 2024) to:
 * @d33tah
-* @gazowany_smalec
+* @kujaw
 * @thinkofher
+* @SP7Q
 
 Szczegółowa rola Zarządu opisana jest w [statucie](https://statut.hs-ldz.pl/), ale sprowadza się ona przede wszystkim do dbania o stan finansów Hakierspejsu oraz do reprezentowania naszej organizacji przed innymi organizacjami oraz przed władzami. W praktyce Zarząd zajmuje się też rozwiązywaniem konfliktów powstających w naszej społeczności.
 
 ## Komisja Rewizyjna
-Aktualny skład Komisji Rewizyjnej to:
+Aktualny skład Komisji Rewizyjnej (kadencja 20 grudnia 2022-19 grudnia 2024) to:
 * @cytP450
-* @Keij0
 * @pzduniak
+* @krcz
+* @kpc
 
 Komisja Rewizyjna kontroluje działania Zarządu.
 
