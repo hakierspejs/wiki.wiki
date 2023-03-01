@@ -1,10 +1,10 @@
 ## Komunikacja
 * [[Kanały komunikacji]]
   * [[Czaty HSŁ]]
+    * [[Matrix|Infrastruktura::Matrix]]
     * [[Telegram|Infrastruktura::Telegram]]
       * [[Mariuszbot|Infrastruktura::Mariuszbot]]
     * [[IRC|Infrastruktura::IRC]]
-    * [[Matrix|Infrastruktura::Matrix]]
   * Mumble
   * Inne komunikatory głosowe
   * Lista mailingowa
