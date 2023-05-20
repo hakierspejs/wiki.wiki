@@ -56,7 +56,7 @@ Choć mogłoby się wydawać, że jest inaczej, nie tylko piwnicą człowiek ży
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/+3A84Gc2v__A2MWM0">t.me/+3A84Gc2v__A2MWM0</a></td> </tr>
 <tr> <td><strong>IRC</strong></td> <td>--</td> </tr>
-<tr> <td><strong>Matrix</strong></td> <td>--</td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td>#hs-ldz-ai:matrix.org</td> </tr>
 </table>
 
 Kanał do rozmowy na tematy związane z AI. Stworzony aby główny chat nie był taki monotematyczny podczas hype'u na ChatGPT ;)
