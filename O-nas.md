@@ -10,7 +10,7 @@ Hakierspejs to przestrzeń na realizację różnego rodzaju kreatywnych projekt�
 Ciągle jesteśmy na początkowym etapie egzystencji, jednak mamy już grupę ludzi, którzy tworzą aktywną społeczność i której możesz być częścią. Możesz tworzyć HS razem z nami poprzez spotkania i wspólne projekty.
 
 Możesz:
-* być członkiem naszej społeczności – dołącz do naszych [[internetowych czatów|Czaty HSŁ]], [zapisz się na listę mailingową](https://lista.hs-ldz.pl/), bierz udział w [[spotkaniach|Spotkania]] – część z nich odbywa się zdalnie, a część fizycznie w naszej [[siedzibie|Miejsce::Lokalizacja]] – to nic nie kosztuje,
+* być członkiem naszej społeczności – dołącz do naszych [[internetowych czatów|Czaty HSŁ]], [zapisz się na listę mailingową](https://lista.hs-ldz.pl/), bierz udział w [[spotkaniach|Spotkania]] w naszej [[siedzibie|Miejsce::Lokalizacja]] – to nic nie kosztuje,
 * zostać członkiem [[stowarzyszenia|Stowarzyszenie]] – złóż [deklarację członkowską](https://raw.githubusercontent.com/hakierspejs/statut/master/deklaracja/deklaracja.pdf), zacznij płacić [[składki|Finanse]] i uzyskaj prawo do pełnego korzystania z infrastruktury HS-u, łącznie ze wstępem do siedziby w dowolnym momencie.
 
 Zaangażuj się! 
