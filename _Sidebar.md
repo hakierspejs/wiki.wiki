@@ -44,7 +44,7 @@ Przykład:
   * [Sieć i serwery – architektura 🔗](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
   * Wyposażenie
     * [[Wyposażenie]]
-    * [[Serwer Fujitsu|Miejsce::Wyposażenie::Serwer Fujitsu]]
+    * [[Serwer Fujitsu (stary)|Miejsce::Wyposażenie::Serwer Fujitsu]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
     * [[Drukarka etykiet|Miejsce::Wyposażenie::Brother_QL 800]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
