@@ -45,7 +45,7 @@ Przykład:
   * Wyposażenie
     * [[Wyposażenie]]
     * [[Serwer Fujitsu RX300 S7|Miejsce::Wyposażenie::Serwer Fujitsu RX300 S7]]
-    * [[Serwer Fujitsu (stary)|Miejsce::Wyposażenie::Serwer Fujitsu]]
+    * [[Serwer Fujitsu RX300 S5|Miejsce::Wyposażenie::Serwer Fujitsu RX300 S5]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
     * [[Drukarka etykiet|Miejsce::Wyposażenie::Brother_QL 800]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
