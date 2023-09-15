@@ -55,7 +55,7 @@ Nie mamy zbyt wielu ustalonych zasad, przede wszystkim obowiązują nas zasady w
 
 Obowiązują te same instrukcje co przy "zanim wyjdziesz" plus:
 
-* Wyłącz ogrzewanie (przełącznikiem na grzejniku, żeby dało się go zdalnie włączyć).
+* Wyłącz ogrzewanie.
 * Sprawdź czy nie pozostawiasz zagrożenia dla innych, w szczególności pożarowego. Wyłącz sprzęt typu lutownice itd. Jeśli zamykasz spejs, nie zakładaj, że zrobił to ktoś inny.
 * Wyrzuć odpady bio (przez kilka dni do wizyty następnej osoby może się z tego rozwinąć zaawansowana forma życia).
 * Zgaś wszystkie światła.
