@@ -1,4 +1,4 @@
-# Serwer Fujitsu
+# Serwer Fujitsu RX300 S5
 
 Nuke dostał to od swojego znajomego.
 
