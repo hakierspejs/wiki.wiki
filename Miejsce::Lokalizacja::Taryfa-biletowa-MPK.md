@@ -7,7 +7,7 @@ Informacja może być przydatna dla osób spoza Łodzi, chcących odwiedzić ł�
 * często, jako ukłon wobec pasażerów z uwagi na dużą liczbę trwających remontów, wydłużane są czasy przejazdu na biletach 20-minutowych do 40 minut, a na 40-minutowych do 60 minut
   * wówczas bilety 60-minutowe nie mają sensu
   * paradoksem wówczas jest to, że bilet ważny np. 40 minut nadal nazywa się "biletem 20-minutowym"
-  * aktualnie (przełom listopada/grudnia 2022) taka sytuacja ma miejsce
+  * aktualnie (połowa września 2023) taka sytuacja ma miejsce
 * są też bilety dobowe – ważne do północy danego dnia
 * aktualne ceny biletów najlepiej sprawdzić [na stronie MPK](http://mpk.lodz.pl/showarticleslist.action?category=1267&Aktualna+taryfa)
 * w niemal każdym autobusie i tramwaju jest biletomat, biletów nie sprzedaje natomiast kierowca/motorniczy
