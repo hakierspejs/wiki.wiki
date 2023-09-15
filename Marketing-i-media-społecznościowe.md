@@ -41,8 +41,9 @@ Istnieje też wersja w negatywie. Pierwsze logo HS-u, jakie powstało. Do uzupe�
 
 ### Logo nr 2
 <img src="https://forum.hs-ldz.pl/user_avatar/forum.hs-ldz.pl/kujaw/120/177_2.png" width="120px" />
+<img src="https://lodz.hackerspace.pl/assets/logo.svg" width="120px" />
 
-Logo naszkicowane przez @kujaw i odrysowane w Inkscape przez @q3k. 
+Logo naszkicowane przez @kujaw i odrysowane w Inkscape przez @q3k. Wersja z literami na zielonym tle przeznaczona jest do używania loga na ciemnym tle.
 
 ## Naklejki
 **Opis/zastosowanie:** promocja HSŁ; powstały naklejki w oparciu o oba loga
