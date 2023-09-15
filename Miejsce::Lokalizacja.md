@@ -36,7 +36,7 @@ Aktualne prace remontowe na terenie miasta znacznie zmieniają sposób dojazdu d
 
 Z powodu budowy stacji tunelu średnicowego pod ul. Zieloną, tą ulicą nie kursują aktualnie tramwaje. Najbliższy czynny przystanek tramwajowy to Gdańska/Zielona. 
 
-Osobom, które chcą dojść do HS-u od tramwaju na ul. Zachodniej i Kościuszki zwracamy uwagę, że nie ma możliwości przejścia ul. Zieloną od Kościuszki do Wólczańskiej – idź Więckowskiego lub 6 Sierpnia! Z tramwaju jadącego w kierunku północnym możesz wysiąść przy Więckowskiego. Dojście od Zachodniej/Kościuszki do Spejsu to ok. 800–1000 metrów!
+Osobom, które chcą dojść do HS-u od tramwaju na ul. Zachodniej i Kościuszki zwracamy uwagę, że nie ma możliwości przejścia ul. Zieloną od Kościuszki do Wólczańskiej – idź Więckowskiego lub 6 Sierpnia! Z tramwaju można wysiąść na tymczasowym przystanku przy ul. 6 Sierpnia. Dojście od Zachodniej/Kościuszki do Spejsu to ok. 750 metrów!
 
 ### Autobusy
 
@@ -53,14 +53,14 @@ Na nieco bliższym przystanku – Więckowskiego/Pogonowskiego, 350 m od HS-u, m
 ### Pociąg – dojazd z dworców
 * z dw. Fabrycznego – bezpośrednio autobus Z13 (kierunek Legionów/Włókniarzy – przystanek w kierunku __wschodnim__!), wysiadamy na pl. Barlickiego
 * z dw. Kaliskiego:
-  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego lub autobus 86 z tego samego przystanku, wysiadamy na Gdańska/Zielona (nieco dłuższa odległość dojścia do Spejsu)
+  * z przystanku na al. Bandurskiego – tramwajowo-autobusowy, pod wiaduktem kolejowym: autobus 65B (kierunek Radogoszcz Wschód) lub autobus 86 z tego samego przystanku, wysiadamy na pl. Barlickiego
   * z przystanku na al. Włókniarzy – autobusowy, przy pobliskiej ulicy z wiaduktem drogowym, przystanek po stronie przeciwnej względem dworca: autobus 65A (kierunek Radogoszcz Wschód), wysiadamy na pl. Barlickiego – na tym samym przystanku zatrzymują się także 65B i 86
 * z dw. Widzew:
   * najwygodniej chyba przesiąść się na dowolny lokalny pociąg do dw. Fabrycznego (w pociągach ŁKA i Polregio na terenie Łodzi uznawane są wszystkie bilety MPK, a bilety __strefowe__ ŁKA i Polregio uznawane są przez MPK; jedne i drugie kosztują tyle samo dla danego czasu przejazdu), i tam przesiąść się do autobusu Z13
   * alternatywą jest przejazd tramwajem z ewentualną przesiadką na autobus np.
-    * dojść do Ronda Inwalidów, wsiąść w tramwaj 10A/10B w kierunku Retkini, wysiadamy przy Żeromskiego i tam przesiadamy się na tramwaj 15/17 w kierunku Telefoniczna Zajezdnia, wysiadamy na Gdańska/Zielona
+    * dojść do Ronda Inwalidów, wsiąść w tramwaj 10A/10B w kierunku Retkini, wysiadamy przy Żeromskiego i tam przesiadamy się na tramwaj 15 w kierunku Gdańska/Legionów, wysiadamy na Gdańska/Zielona
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 9 w kierunku Helenówka, wysiąść przy Tuwima na wiadukcie, pod wiaduktem przesiadamy się do autobusu 83 jadącego w kierunku zachodnim; z 83 wysiadamy na pl. Barlickiego
-    * dojść do Ronda Inwalidów, wsiąść w tramwaj 6 w kierunku Zgierza; wysiadamy na Zachodnia/Więckowskiego, skąd mamy ok. 800 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą, lub też na tym samym skrzyżowaniu przesiąść się do autobusu Z13 jadącego w kierunku zachodnim (do Legionów/Włókniarzy), z którego wysiadamy na pl. Barlickiego
+    * dojść do Ronda Inwalidów, wsiąść w tramwaj 6 w kierunku Zgierza; wysiadamy na Zachodnia/6 Sierpnia, skąd mamy ok. 750 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą
     * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na tramwaj 9 lub 6; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
 
 [[Taryfa biletowa MPK – poradnik dla przyjezdnych z innych miast|Miejsce::Lokalizacja::Taryfa biletowa MPK]]
@@ -82,11 +82,11 @@ Prywatny rower można zostawić w podwórzu kamienicy lub ewentualnie wstawić d
 
 * targ na placu Barlickiego – w halach są spożywczaki i piekarnie
 
-* przy pl. Barlickiego jest też Żabka oraz długo otwarty niezależny spożywczak (Bene Delikatesy)
+* Żabka przy pl. Barlickiego lub na Zielonej przy Pogonowskiego
 
-* Tesco na Gdańskiej 81 (8 min. spacerem)
+* Netto na Gdańskiej 81 (8 min. spacerem)
 
-* Lidl na Żeromskiego 48 (2 min. spacerem)
+* Lidl na Żeromskiego 48 (5 min. spacerem)
 
 * najbliższy duży hipermarket to Auchan w Manufakturze – odległość 2,5 km autem, 2 km piechotą, komunikacją dojazd upierdliwy (najsensowniej chyba z buta do przystanku Gdańska/Zielona – 300 m, tramwajem do Gdańska/Legionów – 3 min., następnie piechotą do Manu – 250 m i przez całe Manu do Auchana – 500 m)
 
@@ -101,6 +101,10 @@ Prywatny rower można zostawić w podwórzu kamienicy lub ewentualnie wstawić d
 ## Bankomaty
 
 Są na Żeromskiego w kierunku placu Barlickiego.
+
+## Apteka
+
+Przynajmniej dwie przy pl. Barlickiego, przy czym jedna "Dbam o Zdrowie" na rogu Zielona/Żeromskiego, druga "Cito" na Żeromskiego.
 
 ## Sklep elektroniczny
 
@@ -129,7 +133,6 @@ Ha-long za rogiem na Żeromskiego.
 W Spejsie jest ulotka Biesiadowa. Jesteśmy w zasięgu dowozów.
 
 ### Dania kuchni polskiej
+"Zielona Mila" niemal naprzeciwko HS-u. Jest zjadliwe i w dni robocze otwarte do 18:00.
 
 ## Pub
-
-Covid, i tak są zamknięte.
