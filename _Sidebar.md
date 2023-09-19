@@ -28,6 +28,7 @@ Przykład:
   * [[Kanały komunikacji]]
     * [[Czaty HSŁ]]
       * [[Mostkowanie kanałów]]
+    * [[Lista mailingowa]]
   * [[Bazy danych]]
     * [[Współdzielony kalendarz i lista kontaktów]]
     * [[Keycloak]]
