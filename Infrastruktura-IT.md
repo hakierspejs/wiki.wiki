@@ -7,8 +7,8 @@
     * [[IRC|Infrastruktura::IRC]]
   * Mumble
   * Inne komunikatory głosowe
-  * Lista mailingowa
-  * Forum
+  * [[Lista mailingowa]]
+  * [[Forum]]
 
 ## Bazy danych
 * [[Bazy danych]]
