@@ -5,8 +5,8 @@
     * [[Telegram|Infrastruktura::Telegram]]
       * [[Mariuszbot|Infrastruktura::Mariuszbot]]
     * [[IRC|Infrastruktura::IRC]]
-  * Mumble
-  * Inne komunikatory głosowe
+  * [[Mumble]]
+  * [[Inne komunikatory głosowe]]
   * [[Lista mailingowa]]
   * [[Forum]]
 
