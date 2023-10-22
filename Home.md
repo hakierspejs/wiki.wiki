@@ -22,6 +22,7 @@ ls * | rg -v '^Home.md$' | sed -e 's/\.md$/]]/g' -e 's/^/## [[/g' | sort
 
 ### [[O nas]]
 ### [[Organizacja]]
+### [[Infrastruktura IT]]
 ### [[Miejsce|Miejsce::Miejsce]]
 ### [[Projekty]]
 ### [[Więcej]]
