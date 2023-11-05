@@ -18,7 +18,8 @@
 Czynsz i rachunki kosztują ich 6000 zł/mies.
 
 Lokal w budynku ~wyglądającym na biurowy/ex-szkolny?~ na terenie osiedla mieszkaniowego.
-Budynek spółdzielni poligraficznej, z którą są zaprzyjaźnieni. Dawniej spółdzielnia zajmowała cały budynek, obecnie tylko piwnicę, a resztę pomieszczeń wynajmuje – m.in. HSWaw.
+
+Budynek spółdzielni poligraficznej, z którą są zaprzyjaźnieni. Dawniej spółdzielnia zajmowała cały budynek, obecnie tylko piwnicę, a resztę pomieszczeń wynajmuje – m.in. parter wynajmuje HSWaw.
 
 ## [Kra](https://phabricator.hskrk.pl/w/about/siedziba/)
 > Hackerspace mieści się w Krakowie przy ulicy Zacisze 5/P1
