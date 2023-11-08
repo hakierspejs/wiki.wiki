@@ -1,5 +1,9 @@
 Drukarka użyczona przez **krcz**.
 
+## Drukowanie sieciowe
+
+Interfejs do drukarki jest wystawiony w sieci wewnętrznej HS-u pod adresem [http://10.14.22.43:5001](http://10.14.22.43:5001).
+
 ## Drukowanie png
 
 Labelki najlepiej drukować przy użyciu skryptu [brother\_ql](https://github.com/pklaus/brother_ql). Skryptowi należy dostarczyć obrazek w formacie png:
