@@ -1,1 +1,1 @@
-.
+[https://g.hs-ldz.pl]
