@@ -32,6 +32,7 @@ Przykład:
   * [[Bazy danych]]
     * [[Współdzielony kalendarz i lista kontaktów]]
     * [[Keycloak]]
+    * [[GNU JDB]]
   * [[Marketing i media społecznościowe]]
   * [Sieć i serwery – architektura 🔗](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)
   * Webdev i hosting
