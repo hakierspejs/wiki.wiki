@@ -26,7 +26,7 @@ Budynek [spółdzielni poligraficznej](http://pspzjednoczenie.pl), z którą są
 
 > Obecny (drugi z kolei) lokal ma mniej więcej 100m² powierzchni. Układ pomieszczeń jest dużo lepszy niż w poprzedniej siedzibie i pozwala delikatnie "rozwinąć skrzydła". Dodatkowo jest możliwość najęcia dodatkowego pomieszczenia - jeśli pozwolą wpływy z darowizn. (Tak nieśmiało powiem że można by tam uruchomić np chillroom)
 
-Lokal mają w piwnicy, składa się z aż 4 pomieszczeń. Sala ogólna do spotkań, szkoleń itp. (nazywają to softroomem), lab elektroniczny, hardroom, „magazynek” (także z miejscami do pracy).
+Lokal mają w piwnicy, składa się z aż 4 pomieszczeń. Sala ogólna do spotkań, szkoleń itp. (nazywają to softroomem), lab elektroniczny, hardroom, „magazynek” (także z miejscami do pracy). Ostatnio wynajęli kolejne pomieszczenie służące w założeniu jako cold storage.
 
 ### [Wcześniejsza siedziba](https://phabricator.hskrk.pl/w/about/siedziba/pierwsza/)
 Hackerspace mieścił się w Krakowie przy ulicy Radziwiłłowskiej 20, mieszkanie 2.
