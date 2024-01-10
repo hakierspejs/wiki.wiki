@@ -13,10 +13,9 @@ Wejść można przez bramę. O kod do bramy zapytaj na chacie, ktoś ci go pode�
 Klucze do spejsu mają:
 
 * @d33tah
-* @cytP450
+* @cytP450 (?)
 * @kujaw
-* @pmysl
-* @kszmigiel
+* @kpc
 
 ## Przed wyjściem ze spejsu
 
