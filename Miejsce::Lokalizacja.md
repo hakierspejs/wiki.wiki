@@ -114,6 +114,8 @@ Przynajmniej dwie przy pl. Barlickiego, przy czym jedna "Dbam o Zdrowie" na rogu
 
 **Zieleniewicz na Rzgowskiej** – dojazd autobusem 74A/74B do pl. Niepodległości 21 minut + 200 m piechotą
 
+**Limanowskiego 13** przed Zachodnią, jadąc od Bałuckiego – w dni robocze otwarty do 18:00
+
 ## Paczkomaty
 
 * [LOD50M, ul. Zielona 51 (koło Pogonowskiego)](https://inpost.pl/paczkomat-lodz-lod50m-zielona-paczkomaty-lodzkie)
