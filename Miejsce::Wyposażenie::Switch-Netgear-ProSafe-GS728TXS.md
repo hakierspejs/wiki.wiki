@@ -12,3 +12,6 @@ Pinout (patrząc na front switcha / stronę z portami Ethernet – rząd oznaczo
 * 1 – Rx
 * 4 – Tx
 * 6 – GND
+
+Do trybu recovery wchodzi się wybierając 2 po pojawieniu się prompta na boocie. Opcją "9  - Activate Backup Image" wybiera się, z jakiego obrazu ma się zabootować – za każdym wybraniem tej opcji rotuje się między /dev/mtd2 a /dev/mtd3.
+
