@@ -15,3 +15,5 @@ Pinout (patrząc na front switcha / stronę z portami Ethernet – rząd oznaczo
 
 Do trybu recovery wchodzi się wybierając 2 po pojawieniu się prompta na boocie. Opcją "9  - Activate Backup Image" wybiera się, z jakiego obrazu ma się zabootować – za każdym wybraniem tej opcji rotuje się między /dev/mtd2 a /dev/mtd3.
 
+Management domyślnie jest na http://192.168.0.239. Defaultowe hasło to password.
+
