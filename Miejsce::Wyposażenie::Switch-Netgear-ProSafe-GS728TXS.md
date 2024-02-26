@@ -1,0 +1,14 @@
+Porty od 17 do 24 (zaklejone naklejką) są martwe. Obsługujący je ASIC jest wylutowany z płyty.
+
+Porty SFP (od 25 do 28) nie były testowane.
+
+Port konsolowy jest na płycie – czarne gniazdo 10-pin. 
+
+Pinout (patrząc na front switcha / stronę z portami Ethernet – rząd oznaczony nieparzystymi numerkami od strony krawędzi płyty):
+```
+1 3 5 7 9
+2 4 6 8 10
+```
+* 1 – Rx
+* 4 – Tx
+* 6 – GND
