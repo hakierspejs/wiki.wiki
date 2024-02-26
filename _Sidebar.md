@@ -50,6 +50,7 @@ Przykład:
     * [[Serwer Fujitsu RX300 S7|Miejsce::Wyposażenie::Serwer Fujitsu RX300 S7]]
     * [[Serwer Fujitsu RX300 S5|Miejsce::Wyposażenie::Serwer Fujitsu RX300 S5]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
+    * [[Switch NetGear ProSafe GS728TXS|Miejsce::Wyposażenie::Switch Netgear ProSafe GS728TXS]]
     * [[Drukarka etykiet|Miejsce::Wyposażenie::Brother_QL 800]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
   * Instalacje
