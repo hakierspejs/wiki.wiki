@@ -17,5 +17,10 @@ Do trybu recovery wchodzi się wybierając 2 po pojawieniu się prompta na booci
 
 /dev/mtd3 miał wersję 6.1.0.12, /dev/mtd2 6.1.0.27 – aktualizuję tę ostatnią do 6.1.0.39...
 
+Nie udało się:
+`Warning[0]: Device revision (0x12) is newer than driver revision (0x11)`
+`Validating the backup image /dev/mtd2 failed rc = 0PCI unit 0: Dev 0xb321, Rev 0x12, Chip BCM56321_B1, Driver BCM56334_B0`
+Próbuję z 6.1.0.36 ...
+
 Management domyślnie jest na http://192.168.0.239. Defaultowe hasło to password.
 
