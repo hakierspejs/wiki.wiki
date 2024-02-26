@@ -19,6 +19,7 @@ Do trybu recovery wchodzi się wybierając 2 po pojawieniu się prompta na booci
 
 Nie udało się:
 `Warning[0]: Device revision (0x12) is newer than driver revision (0x11)`
+
 `Validating the backup image /dev/mtd2 failed rc = 0PCI unit 0: Dev 0xb321, Rev 0x12, Chip BCM56321_B1, Driver BCM56334_B0`
 Próbuję z 6.1.0.36 ...
 
