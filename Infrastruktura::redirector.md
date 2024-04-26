@@ -2,7 +2,7 @@ Pisane na szybko.
 
 HSŁ używa do wielu rzeczy subdomen. Wszystkie domeny hs-ldz.pl domyślnie wskazują na naszą VMkę. Na VMce stoi Traefik, który automatycznie zamawia certyfikaty Let's Encrypt dla wszystkich subdomen jakie rozpoznaje. Aby dodać nowe przekierowanie:
 
-1. Przejdź jako root do katalogu `/home/pmysl/redirector`
+1. Przejdź jako root do katalogu `/opt/hsl-services/redirector`
 2. Dopisz subdomenę w `docker-compose.yml`, w linii z "traefik.http.routers.wiki.rule".
 
 Przykład przed: 
