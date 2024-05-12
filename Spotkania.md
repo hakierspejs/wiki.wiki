@@ -85,3 +85,18 @@ Współrzędne GPS: 51.816574, 19.497031 (nie sprawdzone, na ile jest to dokład
 #### Uwagi
 
 Tutaj latem 2022 roku odbywały się spotkania zorientowane na tematykę radiową. Lubiane przez miłośników radia z uwagi na wysokość nad poziomem terenu i wynikające z tego korzystne warunki propagacyjne. Na miejscu jest kilka ławeczek, ale, jak wyżej, nie zaszkodzi mieć swój koc, podobnie jak ubrania chroniące przed deszczem.
+
+
+### [Parking "kaloryfer" przy Wycieczkowej](https://maps.app.goo.gl/XhdHoyBfp1VyX5vk8)
+
+#### Opis
+
+Polanka przy parkingu na skraju Lasu Łagiewnickiego.
+
+#### Lokalizacja
+
+Współrzędne GPS: 51.823955165410496, 19.488102500482213 (nie sprawdzone, na ile jest to dokładne).
+
+#### Uwagi
+
+Tutaj w 2023 roku odbyło się spotkania zorientowane na tematykę radiową. Na miejscu jest kilka ławeczek, ale, jak wyżej, nie zaszkodzi mieć swój koc, podobnie jak ubrania chroniące przed deszczem.
