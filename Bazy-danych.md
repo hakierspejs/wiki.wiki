@@ -29,7 +29,7 @@ Część treści była/jest migrowana z Padów na Wiki.
 **Kto kontroluje:** każdy, kto ma uprawnienia do spejsowego GitHuba
 
 ## [At](https://at.hs-ldz.pl)
-**Opis:** Pokazuje, kto aktualnie jest w Spejsie. Opiera się o skanowanie sieci wifi i matchowanie urządzeń po adresach MAC. Jeśli nie ma cię w Acie, zarejestruj się na [at.hs-ldz.pl](https://at.hs-ldz.pl) i dodaj adres MAC swojego urządzenia.
+**Opis:** Pokazuje, kto aktualnie jest w Spejsie. Opiera się o skanowanie sieci wifi i matchowanie urządzeń po adresach MAC. Jeśli nie ma cię w Acie, zarejestruj się na [at.hs-ldz.pl](https://at.hs-ldz.pl) i dodaj adres MAC swojego urządzenia. W przypadku nowszych urządzeń mobilnych, zwróć uwagę na to, by wyłączyć funkcję rotowania ("anonimizacji") adresu MAC w ustawieniach połączenia sieciowego.
 
 **Koszty:** 0, pomijając koszty działania sieci wifi w spejsie (która i tak jest potrzebna) oraz prąd do RPi, na których chodzi "spejsowy" moduł od ata
 
