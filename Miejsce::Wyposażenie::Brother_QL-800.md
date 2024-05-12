@@ -2,7 +2,8 @@ Drukarka użyczona przez **krcz**.
 
 ## Drukowanie sieciowe
 
-Interfejs do drukarki jest wystawiony w sieci wewnętrznej HS-u pod adresem [http://10.14.22.43:5001](http://10.14.22.43:5001).
+~Interfejs do drukarki jest wystawiony w sieci wewnętrznej HS-u pod adresem [http://10.14.22.43:5001](http://10.14.22.43:5001).~
+Tymczasowo nie działa, pad karty SD...
 
 ## Drukowanie png
 
