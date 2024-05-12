@@ -25,7 +25,7 @@ Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w te
 * **dla nie-członków**: "darowizna na cele statutowe"
 * **dla członków**: "[ksywka] – składka członkowska – [okres]", np. "d33tah – składka członkowska – pełna miesięczna", lub z podaniem konkretnego miesiąca<br /><em>(tj. jeśli złożyłeś/łaś deklarację członkowską i została ona zaakceptowana poprzez podpis członka Zarządu)</em>
 
-Oczywiście jeśli jesteś członkiem, nic nie stoi na przeszkodzie wpłacaniu, poza składkami, dodatkowych darowizn -- plusem tego jest, że w przeciwieństwie do składki, darowiznę na cele statutowe możesz odliczyć od podstawy opodatkowania w corocznym rozliczeniu PIT.
+Oczywiście jeśli jesteś członkiem, nic nie stoi na przeszkodzie wpłacaniu, poza składkami, dodatkowych darowizn – plusem tego jest, że w przeciwieństwie do składki, darowiznę na cele statutowe możesz odliczyć od podstawy opodatkowania w corocznym rozliczeniu PIT.
 
 **Nazwa odbiorcy**: Stowarzyszenie Hakierspejs Łódź, KRS 0000890497
 
