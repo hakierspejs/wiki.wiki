@@ -1,6 +1,6 @@
 Listę hostuje nam [Hackerspace Warszawa](https://hackerspace.pl/). Używają oni projektu [Mailman](http://www.list.org/).
 
-### [Archiwum](https://lists.hackerspace.pl/pipermail/lodz/)  
+### [Archiwum](https://archiwum.hs-ldz.pl/)  
 ### [Zapisz się](https://lists.hackerspace.pl/mailman/listinfo/lodz)
 
 ## GMail a nadwrażliwy antyspam
