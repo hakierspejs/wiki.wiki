@@ -4,6 +4,8 @@
 
 Nasza aktywność online skupia się przede wszystkim na naszych __czatach__. Ponieważ są wśród nas osoby o różnych preferencjach co do używanych komunikatorów internetowych, te same czaty dostępne są w formie kanałów na [[Matrixie|Infrastruktura::Matrix]] i [[Telegramie|Infrastruktura::Telegram]] – połączonych ze sobą poprzez bridge. Aktualnie (na koniec listopada 2022) zdecydowanie najpopularniejszym komunikatorem jest u nas Telegram, [ale dzięki mostkowaniu](https://github.com/hakierspejs/wiki/wiki/Mostkowanie-kana%C5%82%C3%B3w) w rozmowach uczestniczą też osoby logujące się z Matrixa.
 
+Ta strona jest łatwo dostępna poprzez alias [czaty.hs-ldz.pl](https://czaty.hs-ldz.pl)
+
 > Jeśli czujesz potrzebę domostkowania kolejnego komunikatora – przeczytaj [disclaimer](#Disclaimer).
 
 ## Nasze czaty
