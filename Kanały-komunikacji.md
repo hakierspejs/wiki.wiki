@@ -3,13 +3,12 @@
 ## Komunikacja natychmiastowa (synchroniczna)
 
 ### [[Czaty HSŁ]]
-Nasz podstawowy kanał komunikacji. Dzięki magii mostków, ten sam czat dostępny jest poprzez trzy różne komunikatory:
+Nasz podstawowy kanał komunikacji. Dzięki magii mostków, ten sam czat dostępny jest poprzez dwa różne komunikatory:
 
 * [[Telegram|Infrastruktura::Telegram]]
-* [[IRC|Infrastruktura::IRC]]
 * [[Matrix|Infrastruktura::Matrix]]
 
-Lista poszczególnych czatów wraz z linkami dla Telegrama, IRC-a i Matrixa znajduje się na stronie [[Czaty HSŁ]].
+Lista poszczególnych czatów wraz z linkami dla Telegrama i Matrixa znajduje się na stronie [[Czaty HSŁ]].
 
 ### Mumble
 Używany do rozmów głosowych. Tutaj odbywa się większość zdalnych spotkań, czasem robimy też spontaniczne zdzwonki.
