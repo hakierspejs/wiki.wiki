@@ -60,6 +60,6 @@ Mimo, że od strony technicznej jest to czat, z uwagi na to, że jest używany d
 
 TODO: udokumentować co autor mógł mieć na myśli + dodać linki do wszystkich kanałów powiązanych z danym medium.
 
-Macierz wymaga aktualizacji – aktualnie mamy więcej, niż 2 kanały, a poza Telegramem i IRC-em jest jeszcze Matrix.
+Macierz wymaga aktualizacji – aktualnie mamy więcej, niż 2 kanały, a zamiast IRC-a jest Matrix.
 
 Hipotetycznym asynchronicznym kanałem audio mogłaby być jakaś forma poczty głosowej.
