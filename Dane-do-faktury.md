@@ -8,3 +8,4 @@ ul. Zielona 30 l.u. 3
 
 NIP 7272848877
 ```
+Ta strona jest łatwo dostępna pod aliasem [faktura.hs-ldz.pl](https://faktura.hs-ldz.pl).
