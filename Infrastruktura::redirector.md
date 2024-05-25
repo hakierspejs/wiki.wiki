@@ -18,4 +18,4 @@ traefik.http.routers.wiki.rule: "Host(`wiki.hs-ldz.pl`) || Host(`code.hs-ldz.pl`
 ```
 
 3. Dopisz w main.go nowe przekierowanie,
-4. Przebuduj i zrestartuj projekt wykonując `sudo docker-compose up -d --build --force-recreate`
+4. Przebuduj i zrestartuj projekt wykonując `sudo docker compose up -d --build --force-recreate`
