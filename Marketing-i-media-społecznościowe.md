@@ -45,6 +45,8 @@ Istnieje też wersja w negatywie. Pierwsze logo HS-u, jakie powstało. Do uzupe�
 
 Logo naszkicowane przez @kujaw i odrysowane w Inkscape przez @q3k. Wersja z literami na zielonym tle przeznaczona jest do używania loga na ciemnym tle.
 
+[**Pliki SVG z logo nr 2**](https://github.com/hakierspejs/wiki/tree/master/media-w-wiki/logo)
+
 ## Naklejki
 **Opis/zastosowanie:** promocja HSŁ; powstały naklejki w oparciu o oba loga
 
