@@ -53,6 +53,7 @@ Przykład:
     * [[Switch NetGear ProSafe GS728TXS|Miejsce::Wyposażenie::Switch Netgear ProSafe GS728TXS]]
     * [[Drukarka etykiet|Miejsce::Wyposażenie::Brother_QL 800]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
+    * [[Drukarka 3D Ender 3|Drukarka 3D Ender 3]]
   * Instalacje
   * [Chciejlista 🔗](https://chciejlista.hs-ldz.pl)
   * [HSŁ Lost&Found 🔗](https://pad.hs-ldz.pl/lostandfound)
