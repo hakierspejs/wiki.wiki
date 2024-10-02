@@ -47,6 +47,7 @@ Przykład:
   * [Sieć i serwery – architektura 🔗](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
   * Wyposażenie
     * [[Wyposażenie]]
+    * [[Kolumny Audio|Miejsce::Wyposażenie::Kolumny Audio]]
     * [[Serwer Fujitsu RX300 S7|Miejsce::Wyposażenie::Serwer Fujitsu RX300 S7]]
     * [[Serwer Fujitsu RX300 S5|Miejsce::Wyposażenie::Serwer Fujitsu RX300 S5]]
     * [[Serwer Dell|Miejsce::Wyposażenie::Serwer Dell]]
