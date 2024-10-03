@@ -8,6 +8,12 @@ Aby móc skorzystać z tej możliwości wystarczy upewnić się, że jesteś po�
 
 Gdzie *adres-ip-receivera* możesz odczytać z naklejki, która jest umieszczona na wzmacniaczu. 
 
+Po zakończonym użyciu kolumn można usunać wirtualne urządzenie:
+
+``pactl unload-module module-tunnel-sink``
+
 ## Szczegóły techniczne
 
-Receiver audio oparty jest o Raspberry PI 1 Model B, który posiada zainstalowanego Alpine Linux z uruchomionym serwerem Pulseaudio. SBC podpięte jest przewodowo do switcha 100 Mbps. Testy wykazały, że łącząc się po sieci WLAN można czasem spodziewać się cięcia dźwięku, stąd zaleca się być połączonym przez Ethernet.
+Receiver audio oparty jest o Raspberry PI 1 Model B, który posiada zainstalowanego Alpine Linux z uruchomionym serwerem Pulseaudio. SBC podpięte jest przewodowo do switcha 100 Mbps. 
+
+Testy wykazały, że łącząc się po sieci WLAN można czasem spodziewać się cięcia dźwięku, stąd zaleca się być połączonym przez Ethernet. 
