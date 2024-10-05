@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/hakierspejs/wiki/master/media-w-wiki/logo/png/dla-jasnego-tla.png" width="120px" align="right" />
 
-Jesteśmy hackerspace'em w Łodzi. Istniejemy od 15 stycznia 2020 r. (data pierwszego spotkania). Robimy projekty. Nasza aktywność on-line skupia się na [[Telegramie, Matrixie oraz IRC-u|Czaty HSŁ]]. Mamy siedzibę przy ulicy [[Zielonej 30|Miejsce::Miejsce]].
+Jesteśmy hackerspace'em w Łodzi. Istniejemy od 15 stycznia 2020 r. (data pierwszego spotkania). Robimy projekty. Nasza aktywność on-line skupia się na [[Telegramie i Matrixie|Czaty HSŁ]]. Mamy siedzibę przy ulicy [[Zielonej 30|Miejsce::Miejsce]].
 
 Sprawdź datę najbliższego spotkania / drzwi otwartych na [Meetupie](https://www.meetup.com/Hakierspejs-%C5%81od%C5%BA/).
 
