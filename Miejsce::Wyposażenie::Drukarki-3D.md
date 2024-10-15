@@ -1,3 +1,19 @@
+# Lista Drukarek
+W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na stan techniczny używalności. Wyróżnia się dwa rodzaje: 
+
+**Drukarki aktywne** to drukarki stojące w Mainroomie, które zwykle nadają się do użycia bez ingerencji bądź wymagają minimalnej ingerencji (np. związanej z manualną kalibracją). Wszystkie drukarki aktywne są podłączone do serwera Opti3d w Mainroomie, który hostuje instancje octoprinta dla każdej drukarki 3D stojącej w Mainroomie. 
+
+**Drukarki pozostałe** to drukarki obecnie nieużywane, znajdujące się w różnym stanie technicznym. Do tej kategorii najczęściej zalicza się drukarki przechodzące modernizację, wszelkiego rodzaju naprawy i konserwacje. Z perspektywy zwykłego użytkownika na te drukarki należy patrzeć jako obiekt nienadający się do drukowania. 
+
+## Drukarki aktywne
+- **Creality Ender 3 (A)**
+- **Creality Ender 3 (B)**
+- [XYZPrinting DaVinci 1.0a](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-XYZprinting-da-Vinci-1.0A)
+
+## Drukarki pozostałe
+- [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura)
+- **LulzBot AO101**
+
 # Instrukcja drukowania z OctoPrinta
 
 Aby wydrukować daną rzecz przy użyciu Octoprinta z drukarki 3D warto upewnić się, czy drukarka jest sprawna oraz włączona. Drukarka która została pozostawiona włączona oznacza, że jest gotowa do użycia i powinna działać. 
