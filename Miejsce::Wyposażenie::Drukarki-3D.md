@@ -18,9 +18,9 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 
 Aby wydrukować daną rzecz przy użyciu Octoprinta z drukarki 3D warto upewnić się, czy drukarka jest sprawna oraz włączona. Drukarka która została pozostawiona włączona oznacza, że jest gotowa do użycia i powinna działać. 
 
-1. Sprawdź, czy drukarka jest sprawna, działa oraz czy **jej podłoże jest poprawnie skalibrowane** oraz czyste aby móc drukować na niej. Do tego upewnij się, że w danym momencie nic nie jest drukowane. 
+1. Dowiedz się, czy drukarka jest sprawna, działa oraz czy **jej podłoże zostało poprawnie skalibrowane** oraz czyste aby móc drukować na niej. Do tego upewnij się, że w danym momencie nic nie jest drukowane. Informacje o takich rzeczach możesz sprawdzić na stronie serwera [Opti3D w Mainroomie](http://opti3d.siedziba.hs-ldz.pl/) (URL działa jedynie w siedzibie HS-LDZ).
 2. Upewnij się, że do drukarki 3D załadowany został filament prawidłowego rodzaju, który wybrany został w programie slicującym (Cura, PrusaSlicer, Orca).
-3. Wejdź na [octoprint.spejs](http://octoprint.spejs) (Link działa jedynie w siedzibie hackerspace) i wybierz używaną przez siebie drukarke w swoim projekcie. 
+3. Wejdź na [octoprint.spejs](http://octoprint.spejs) lub [10.14.22.164](http://10.14.22.164) (Link działa jedynie w siedzibie hackerspace) i wybierz używaną przez siebie drukarke w swoim projekcie. Zapoznaj się z krótkimi informacjami umieszczonymi przy hiperłączach do drukarek 3D.
 4. Zaloguj się do octoprinta używając danych do logowania, które wspomniane są przy wyborze drukarki. 
 5. Po zalogowaniu upewnij się, że drukarka prawidłowo komunikuje się z OctoPrintem przez łącze Serial. Jeśli występują dane problemy, spróbuj dokonać restartu drukarki lub sprawdź czy kabel USB jest podłączony z serwerem w miejscu z drukarkami. 
 6. Wgraj plik gcode, który został wygenerowany przez wcześniej użyty slicer twojego wyboru (Cura, PrusaSlicer, Orca) przy pomocy 'Upload'. Pamiętaj o wyborze poprawnego katalogu w celu uploadu pliku. 
