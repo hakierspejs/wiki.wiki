@@ -102,6 +102,12 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 <td>https://www.beyondallreason.info/</td>
 <td></td>
 </tr>
+<tr>
+<td>Doom</td>
+<td>Strzelanka</td>
+<td>https://zdoom.org/downloads, https://freedoom.github.io/</td>
+<td>Silnik GZDoom jest foss'owy. WAD FreeDoom 1 & 2 też. Dzięki FreeDoom można też odpalać niektóre mody do Dooma, np. Ashes 2063</td>
+</tr>
 </table>
 
 ## Serwery zarządzane przez HSŁ
