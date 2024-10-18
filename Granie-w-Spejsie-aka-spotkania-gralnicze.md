@@ -1,0 +1,1 @@
+Co dwa tygodnie odbywają się u nas spotkania gralnicze "Granie w Spejsie".
