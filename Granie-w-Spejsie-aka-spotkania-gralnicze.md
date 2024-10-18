@@ -64,6 +64,39 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 </tr>
 </table>
 
+## W jakie gry jeszcze nie graliśmy (a możemy)
+<table>
+<tr>
+<th>Tytuł</th>
+<th>Gatunek</th>
+<th>Link</th>
+<th>Uwagi</th>
+</tr>
+<tr>
+<td>Xonotic</td>
+<td>Strzelanka</td>
+<td>https://xonotic.org/</td>
+<td></td>
+</tr>
+<tr>
+<td>Mindustry</td>
+<td>Strategia czasu rzeczywistego</td>
+<td>https://mindustrygame.github.io/</td>
+<td>Serwer jest instalowany oddzielnie niż klient</td>
+</tr>
+<tr>
+<td>Warzone 2100</td>
+<td>Strategia czasu rzeczywistego</td>
+<td>https://wz2100.net/</td>
+<td></td>
+</tr>
+<tr>
+<td>Beyond All Reason</td>
+<td>Strategia czasu rzeczywistego</td>
+<td>https://www.beyondallreason.info/</td>
+<td></td>
+</tr>
+</table>
 
 ## Serwery zarządzane przez HSŁ
 ### Serwer Luanti VoxeLibre
