@@ -62,6 +62,12 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 <td>http://sauerbraten.org/</td>
 <td>Graliśmy głównie w tryb 'coop-edit'. Serwer lokalny trzeba uruchamiać z konsoli</td>
 </tr>
+<tr>
+<td>OpenTTD</td>
+<td>Sandbox</td>
+<td>https://www.openttd.org/</td>
+<td>Graliśmy dawno temu, jeszcze w czasie pandemii</td>
+</tr>
 </table>
 
 ## W jakie gry jeszcze nie graliśmy (a możemy)
