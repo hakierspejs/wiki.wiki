@@ -16,6 +16,7 @@ Przykład:
   
   * [[Spotkania]]
     * [[Notatki|Spotkania::Notatki]]
+    * [[Granie w Spejsie aka spotkania gralnicze]]
   * [[Stowarzyszenie]]
     * [[Finanse]]
     * [[Dane do faktury]]
