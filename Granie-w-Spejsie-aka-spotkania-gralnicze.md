@@ -1,1 +1,78 @@
-Co dwa tygodnie odbywają się u nas spotkania gralnicze "Granie w Spejsie".
+Co dwa tygodnie odbywają się u nas spotkania gralnicze "Granie w Spejsie". Przy obecnym harmonogramie spotkań, są to te tygodnie w których odbywają się spotkania radiowe w środy.
+
+Podczas spotkań spotykamy się w siedzibie spejsu i wspólnie gramy w gry komputerowe, zazwyczaj foss'owe, korzystając z sieci LAN lub własnego serwera (a czasem także z publicznych). By uczestniczyć w spotkaniu, najlepiej przynieść swój sprzęt (laptop/komputer i ew. gamepad). W niektóre gry da się też grać zdalnie (np. Luanti/Minetest), zalecane jest jednak przyjście do spejsu.
+
+Gramy dla przyjemności, by razem spędzić czas, nie żeby wbijać statystyki. Dodatkowo nie wszyscy hakierzy lubią strzelanki, więc gramy w nie rzadziej.
+
+Większość gier w które gramy na spotkaniach są foss'owe, ponieważ są darmowe, crossplatformowe oraz promują kulturę foss. Moża zgłaszać nowe gry (takie w które jeszcze nie graliśmy), należy tylko pamiętać, by były dostępne dla reszty uczestników.
+
+## Wyposażenie spejsu (co możemy dać ludziom bez własnego sprzętu)
+1. Komputer stojący w Narnii
+2. Dwa pady na USB typu SNESowego (w pudełku z peryferiami przy wejściu do spejsu)
+
+Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego można użyć i rozwinąć listę).
+
+## W jakie gry już graliśmy
+<table>
+<tr>
+<th>Tytuł</th>
+<th>Gatunek</th>
+<th>Link</th>
+<th>Uwagi</th>
+</tr>
+<tr>
+<td>SuperTuxKart</td>
+<td>Wyścigi</td>
+<td>https://supertuxkart.net/Main_Page</td>
+<td></td>
+</tr>
+<tr>
+<td>Hedgewars</td>
+<td>Strategia turowa (Worms-like)</td>
+<td>https://hedgewars.org/</td>
+<td></td>
+</tr>
+<tr>
+<td>O A.D.</td>
+<td>Strategia czasu rzeczywistego</td>
+<td>https://play0ad.com/</td>
+<td></td>
+</tr>
+<tr>
+<td>Battle of Wesnoth</td>
+<td>Strategia turowa</td>
+<td>https://www.wesnoth.org/</td>
+<td></td>
+</tr>
+<tr>
+<td>ET: Legacy</td>
+<td>Strzelanka</td>
+<td>https://www.etlegacy.com/</td>
+<td>Graliśmy na publicznych serwerach</td>
+</tr>
+<tr>
+<td>Luanti (poprzednio Minetest)</td>
+<td>Sandbox</td>
+<td>https://www.minetest.net/</td>
+<td>Mamy spejsowy serwer VoxeLibre (patrz poniżej)</td>
+</tr>
+<tr>
+<td>Cube 2: Sauerbraten</td>
+<td>Strzelanka/Sandbox</td>
+<td>http://sauerbraten.org/</td>
+<td>Graliśmy głównie w tryb 'coop-edit'. Serwer lokalny trzeba uruchamiać z konsoli</td>
+</tr>
+</table>
+
+
+## Serwery zarządzane przez HSŁ
+### Serwer Luanti VoxeLibre
+* **Adres serwera:** hs-ldz.pl:30000
+* **Ścieżka na vmce:** /opt/hsl-services/minetest
+* **Obsługa:** wejść w katalog serwera na vmce, użyć komendy `sudo docker compose up`. Po skończonej grze wyłączyć poprzez `sudo docker compose down`.
+* **Kto ogarnia:** kotlovecrafta (konfiguracja minetest), pmysl (docker)
+* **Uwagi:** Serwer widoczny na liście serwerów w kliencie luanti/minetest. By dołączyć, wpisać swój nick oraz hasło serwerowe (pytać o nie innych uczestników spotkania lub kotlovecrafta).
+
+
+
+
