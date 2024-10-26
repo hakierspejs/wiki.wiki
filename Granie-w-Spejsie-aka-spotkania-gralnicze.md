@@ -108,6 +108,18 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 <td>https://zdoom.org/downloads, https://freedoom.github.io/</td>
 <td>Silnik GZDoom jest foss'owy. WAD FreeDoom 1 & 2 też. Dzięki FreeDoom można też odpalać niektóre mody do Dooma, np. Ashes 2063</td>
 </tr>
+<tr>
+<td>OpenRA/Dune 2000</td>
+<td>Strategia czasu rzeczywistego</td>
+<td>https://www.openra.net/</td>
+<td>Fanowski remake Dune 2000. Są jeszcze Tiberian Dawn i Red Alert.</td>
+</tr>
+<tr>
+<td>Hypersomnia</td>
+<td>Strzelanka top-down</td>
+<td>https://hypersomnia.xyz/</td>
+<td></td>
+</tr>
 </table>
 
 ## Serwery zarządzane przez HSŁ
