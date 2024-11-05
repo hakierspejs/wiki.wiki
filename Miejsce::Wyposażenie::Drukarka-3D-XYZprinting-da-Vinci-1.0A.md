@@ -6,8 +6,8 @@ Jeśli drukarka jest pozostawiona włączona, to oznacza że jest skalibrowana o
 ## Informacje techniczne
 * Oparta o to samo SoC co Arduino Due (AT91SAM3X8E). 
 * Wspiera drukowanie PLA oraz ABS. Inne rodzaje filamentu (np. PETG) nie były testowane.
-* Drukarka posiada zainstalowany firmware <a href="https://github.com/luc-github/Repetier-Firmware-4-Davinci">Repetier-Firmware-4-Davinci</a> i obecnie istnieje możliwość użycia przez <a href="https://www.repetier.com/download-software/">Repetier-Host</a>. Niedługo postawiony zostanie OctoPrint. 
-	* Oficjalne oprogramowanie XYZWare nie jest już wspierane. Do slicowania wymagane jest użycie zewnętrznego slicera (np. Ultimaker Cura) z ustawieniami, które zostaną niedługo udostępnione.
+* Drukarka posiada zainstalowany firmware <a href="https://github.com/luc-github/Repetier-Firmware-4-Davinci">Repetier-Firmware-4-Davinci</a> i obecnie istnieje możliwość użycia przez <a href="https://www.repetier.com/download-software/">Repetier-Host</a>.
+	* Oficjalne oprogramowanie XYZWare nie jest już wspierane. Do slicowania wymagane jest użycie zewnętrznego slicera (np. Ultimaker Cura) z ustawieniami. 
 	* Kartridże z filamentem posiadają chip, który nie jest już przez drukarkę 3D weryfikowany. 
 * Manualne poziomowanie stołu jest wspierane. Użycie automatycznego poziomowania stołu **nie jest zalecane** w tej drukarce ze względu na niedokładności.
 
@@ -66,7 +66,7 @@ Nozzle Settings:
 - Nozzle offset Y: 0.0 [mm]
 - Cooling Fan number: 1
 
-## Konserwacja drukarkii
+## Konserwacja drukarki
 Jeśli wystąpi jakikolwiek problem z kalibracją należy dokonać jej ponownie. O ile istnieje możliwość użycia trybu 'Auto calibration' to nie jest to rozwiązanie najbardziej efektywne, stąd lepiej jest poświęcić trochę czasu na manualną kalibrację po to, aby osiągnąć miarodajny efekt. 
 
 ### Kalibarcja drukarki
