@@ -134,8 +134,17 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 * **Ścieżka na vmce:** /opt/hsl-services/minetest
 * **Obsługa:** wejść w katalog serwera na vmce, użyć komendy `sudo docker compose up`. Po skończonej grze wyłączyć poprzez `sudo docker compose down`.
 * **Kto ogarnia:** kotlovecrafta (konfiguracja minetest), pmysl (docker)
-* **Uwagi:** Serwer widoczny na liście serwerów w kliencie luanti/minetest. By dołączyć, wpisać swój nick oraz hasło serwerowe (pytać o nie innych uczestników spotkania lub kotlovecrafta).
+* **Uwagi:** 
+1. Serwer widoczny na liście serwerów w kliencie luanti/minetest. By dołączyć, wpisać swój nick oraz hasło serwerowe (pytać o nie innych uczestników spotkania lub kotlovecrafta).
+2. Na serwerze jest włączony whitelist (https://content.luanti.org/packages/AntumDeluge/whitelist/). Tylko osoby z takimi nickami będą mogły dołączyć do serwera. Jakby co to pisać do kotlovecrafta w sprawie dodawania itp.
 
+#### Jak obsługiwać whitelist
+W konsoli (F10 lub /):
 
+* `/whitelist` - wypisuje wszystkich dodanych użytkowników
+* `/whitelist add <NICK>` - dodaje użytownika
+* `/whitelist query <NICK>` - zwraca informację czy użytownik jest dodany
+* `/whitelist remove <NICK>` - usuwa użytownika
 
+Potrzebne jest uprawnienie `ban`.
 
