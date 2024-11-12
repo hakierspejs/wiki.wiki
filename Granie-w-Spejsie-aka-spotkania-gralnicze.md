@@ -120,6 +120,12 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 <td>https://hypersomnia.xyz/</td>
 <td></td>
 </tr>
+<tr>
+<td>OpenHV</td>
+<td>Strategia czasu rzeczywistego</td>
+<td>https://openhv.itch.io/openhv</td>
+<td></td>
+</tr>
 </table>
 
 ## Serwery zarządzane przez HSŁ
