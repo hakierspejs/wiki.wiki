@@ -6,5 +6,5 @@
 * Drukarka obecnie nie posiada zainstalowanego firmware'u, a konfiguracja Marlina jest w przygotowaniu. 
 * Dostęp do flashowania przez programator USBASP. Możliwość wgrywania kodu jedynie przez tryb uploadowania kodu Arduino. 
 * TODO: Dostosować UI marlina do wyświetlacza 12x4 LCD używanego w tej drukarce. 
-* TODO: Znaleźć ENABLE pins dla stepper motorów. 
+* TODO: Ulepszyć customową konfigurację Marlina dla tej płytki. 
 * Drukarką zajmuje się <a href="https://kasesag.me">kasesag</a>
