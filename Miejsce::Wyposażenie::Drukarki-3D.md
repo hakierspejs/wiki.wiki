@@ -12,8 +12,9 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 
 ## Drukarki pozostałe
 - [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura)
-- **LulzBot AO101**
+- **LulzBot Ender (AO101)** - Działa. Wymagana dodatkowa kalibracja + ostatnie zmiany w firmware. 
 - **Creality Ender 3 (B)** - Brak BLTouch, istniejący problem z hotendem. 
+- **Creality Ender 3 (D)** (Dostarczony przez sp7q)
 
 # Instrukcja drukowania z OctoPrinta
 
