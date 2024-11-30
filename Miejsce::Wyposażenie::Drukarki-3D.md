@@ -6,7 +6,6 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 **Drukarki pozostałe** to drukarki obecnie nieużywane, znajdujące się w różnym stanie technicznym. Do tej kategorii najczęściej zalicza się drukarki przechodzące modernizację, wszelkiego rodzaju naprawy i konserwacje. Z perspektywy zwykłego użytkownika na te drukarki należy patrzeć jako obiekt nienadający się do drukowania. 
 
 ## Drukarki aktywne
-- **Creality Ender 3 (A)**
 - **Creality Ender 3 (C)** (dostarczony przez weedogo)
 - **Creality Ender 3 (D)** (Dostarczony przez sp7q)
 - [XYZPrinting DaVinci 1.0a](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-XYZprinting-da-Vinci-1.0A)
@@ -14,6 +13,7 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 ## Drukarki pozostałe
 - [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura)
 - **LulzBot Ender (AO101)** - Działa. Wymagana dodatkowa kalibracja + ostatnie zmiany w firmware. 
+- **Creality Ender 3 (A)** - Zepsuta płytka oraz wyświetlacz podczas procesu modernizacji. TODO: wymiana płytki na Creality 4.2.7 oraz wyświetlacza bądź usunięcie. 
 - **Creality Ender 3 (B)** - Brak BLTouch, istniejący problem z hotendem. 
 
 # Instrukcja drukowania z OctoPrinta
