@@ -61,3 +61,8 @@ Istnieje też wersja w negatywie. Pierwsze logo HS-u, jakie powstało. Do uzupe�
 **Kto kontroluje:** są dostępne na CC0 jako SVG, każdy może robić co chce. W wersji wydrukowanej kilka osób w HSŁ ma parę nadmiarowych sztuk. Wydruk ogarniał @kszmigiel. Firma która tym się zajęła to: http://www.magmedia.pl/naklejki_samoprzylepne.php - wychodziło 50-100 gr za naklejkę ~4x3 cm z wycięciem (20 na arkusz). W razie czego q3k ogarnia inną firmę, którą poleca. 
 
 Inne naklejki przygotował też @kujaw.
+
+## Przycisk HS-LDZ
+Przycisk o rozdzielczości 88x31px służący do promocji HSŁ w internecie poprzez linkowanie adresu strony HSŁ. Grafika powstała w oparciu o logo nr. 2 dla ciemnego tła. Stworzone przez @kasesag. 
+
+<img src="https://raw.githubusercontent.com/hakierspejs/wiki/master/media-w-wiki/hs-ldz.gif" width="120px" />
