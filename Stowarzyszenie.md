@@ -6,7 +6,7 @@ Nadzór nad infrastrukturą łódzkiego Hakierspejsu stanowi **Stowarzyszenie Ha
 
 Zgodnie ze [statutem](https://statut.hs-ldz.pl/), bycie członkiem stowarzyszenia zobowiązuje do regularnego opłacania [[składek|Finanse]] oraz daje przywilej niemal nieograniczonego korzystania z infrastruktury Hakierspejsu, w tym samodzielnego wstępu do jego siedziby.
 
-Jeśli chcesz zostać członkiem, zajrzyj na stronę: [[Jak się zapisać]].
+Jeśli chcesz zostać członkiem stowarzyszenia, zajrzyj na stronę: [[Jak się zapisać]].
 
 ## Zarząd
 Aktualny skład Zarządu (kadencja 27 listopada 2024-26 listopada 2026) to:
