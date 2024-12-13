@@ -11,6 +11,7 @@ Przykład:
   * [Wartości HSŁ 🔗](https://lodz.hackerspace.pl/ourvalues.html)
     * [[Do-ocracy]]
   * [[Ludzie]]
+    * [[Jak się zapisać]]
 
 * [[Organizacja]]
   
