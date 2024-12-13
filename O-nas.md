@@ -7,7 +7,7 @@
 Hakierspejs to przestrzeń na realizację różnego rodzaju kreatywnych projektów oraz skupianie wokół nich społeczności. Lubimy tworzyć, hakować, psuć, naprawiać, eksperymentować, pomagać sobie nawzajem i wymieniać się pomysłami. Lubimy też ruchy [wolnej kultury](https://pl.wikipedia.org/wiki/Ruch_wolnej_kultury) i [wolnego i otwartego oprogramowania](https://pl.wikipedia.org/wiki/Wolne_i_otwarte_oprogramowanie). Inne źródła definicji: [wikipedia](https://pl.wikipedia.org/wiki/Hackerspace), [HSWAW](https://hackerspace.pl/about), [HSKRK](https://phabricator.hskrk.pl/w/about/definicja/).
 
 ## Jak dołączyć do HS?
-*Na początek zapoznaj się z nami: dołącz do naszych [[internetowych czatów|Czaty HSŁ]], [zapisz się na listę mailingową](https://lista.hs-ldz.pl/), bierz udział w [[spotkaniach|Spotkania]] w naszej [[siedzibie|Miejsce::Lokalizacja]] – to nic nie kosztuje,
+* Na początek zapoznaj się z nami: dołącz do naszych [[internetowych czatów|Czaty HSŁ]], [zapisz się na listę mailingową](https://lista.hs-ldz.pl/), bierz udział w [[spotkaniach|Spotkania]] w naszej [[siedzibie|Miejsce::Lokalizacja]] – to nic nie kosztuje,
 * Aby w pełni korzystać z HS trzeba się zapisać do [[Stowarzyszenie|Stowarzyszenia HakierSpejs Łódź]]. Jak to zrobić jest napisane tutaj: **[[Jak się zapisać]]**. 
 
 Zaangażuj się! 
