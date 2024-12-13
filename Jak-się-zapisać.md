@@ -19,7 +19,7 @@ Aby w pełni korzystać z HS trzeba się zapisać do [[Stowarzyszenia HakierSpej
 * Czy członek Zarządu przyjmujący deklarację może też jednocześnie podpisać się na niej jako członek udzielający poparcia?
 > Tak, jak najbardziej.
 * Ile wynosi składka i jak ją wpłacić?
-> 100 zł miesięcznie dla osób pracujących i 25 zł miesięcznie dla uczniów/studentów. Tak wiemy, że to sporo, ale składki są głównym źródłem naszych przychodów i bez nich nie utrzymalibyśmy naszej siedziby, za którą trzeba płacić czynsz ogrzewać itd. Jest możliwość ew. zwolnienia z płacenia składki ale tylko w bardzo szczególnych przypadkach. O ew. zwolnieniu decyduje zarząd Stowarzyszenia. Składkę należy wpłacić na konto Stowarzyszenia. Więcej szczegółów jest tutaj: [[Finanse]].
+> 100 zł miesięcznie dla osób pracujących i 50 zł miesięcznie dla uczniów/studentów. Tak wiemy, że to sporo, ale składki są głównym źródłem naszych przychodów i bez nich nie utrzymalibyśmy naszej siedziby, za którą trzeba płacić czynsz ogrzewać itd. Jest możliwość ew. zwolnienia z płacenia składki ale tylko w bardzo szczególnych przypadkach. O ew. zwolnieniu decyduje zarząd Stowarzyszenia. Składkę należy wpłacić na konto Stowarzyszenia. Więcej szczegółów jest tutaj: [[Finanse]].
 * No dobra, już się zapisałem. Co dalej?
 > Patrz: [[Onboarding]].
 
