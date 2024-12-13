@@ -8,7 +8,7 @@ Hakierspejs to przestrzeń na realizację różnego rodzaju kreatywnych projekt�
 
 ## Jak dołączyć do HS?
 * Na początek zapoznaj się z nami: dołącz do naszych [[internetowych czatów|Czaty HSŁ]], [zapisz się na listę mailingową](https://lista.hs-ldz.pl/), bierz udział w [[spotkaniach|Spotkania]] w naszej [[siedzibie|Miejsce::Lokalizacja]] – to nic nie kosztuje,
-* Aby w pełni korzystać z HS trzeba się zapisać do [[Stowarzyszenie|Stowarzyszenia HakierSpejs Łódź]]. Jak to zrobić jest napisane tutaj: **[[Jak się zapisać]]**. 
+* Aby w pełni korzystać z HS trzeba się zapisać do [[stowarzyszenie|Stowarzyszenia HakierSpejs Łódź]]. Jak to zrobić jest napisane tutaj: **[[Jak się zapisać]]**. 
 
 Zaangażuj się! 
 
