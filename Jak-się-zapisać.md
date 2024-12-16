@@ -15,7 +15,7 @@ Aby w pełni korzystać z HS trzeba się zapisać do [[Stowarzyszenia HakierSpej
 * Jak znaleźć członka popierającego?
 >Przyjdź do Spejsu i popytaj tych co tam akurat są i wygląda, że nie są zbyt zajęci. Jest duża szansa, że ktoś taki się szybko znajdzie. Przeważnie jesteśmy życzliwie usposobieni do kandydatów na członków.
 * Jak znaleźć członka Zarządu Stowarzyszenia?
->Jest nas aktualnie [[siedmiu|Stowarzyszenie]] i dosyć często bywamy w Spejsie. Można też nas złapać na [[czacie|Czaty HSŁ]] i się umówić na konkretny termin. 
+>Jest nas aktualnie [[pięciu|Stowarzyszenie]] i dosyć często bywamy w Spejsie. Można też nas złapać na [[czacie|Czaty HSŁ]] i się umówić na konkretny termin. 
 * Czy członek Zarządu przyjmujący deklarację może też jednocześnie podpisać się na niej jako członek udzielający poparcia?
 > Tak, jak najbardziej.
 * Ile wynosi składka i jak ją wpłacić?
