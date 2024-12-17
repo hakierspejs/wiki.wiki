@@ -13,9 +13,9 @@ naszych przychodach i wydatkach można znaleźć na
 
 ### Płacenie składek
 
-Jeśli nie jesteś jeszcze formalnym członkiem HS-u, możesz nas wspierać darowiznami. Przyjmujemy dowolne kwoty, jednak jeśli chcesz nas wspierać regularnie, sugerujemy comiesięczne wpłacanie kwoty **100 zł**.
+Jeśli nie jesteś jeszcze formalnym członkiem HS-u, możesz nas wspierać darowiznami. Przyjmujemy dowolne kwoty, jednak jeśli chcesz nas wspierać regularnie, sugerujemy comiesięczne wpłacanie kwoty **100 zł (osoby pracujące)** bądź **50 zł (studenci, uczniowie)**.
 
-Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś/łaś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** (oczywiście można też wpłacać większe kwoty). W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem.
+Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś/łaś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** dla osób pracujących, **50 zł** dla uczniów i studentów (oczywiście można też wpłacać większe kwoty). W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem.
 
 Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w ten sposób nie zapomnisz o kolejnej wpłacie.
 
