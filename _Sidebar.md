@@ -28,6 +28,8 @@ Przykład:
   * [[Marketing i media społecznościowe]]
 
 * [[Infrastruktura IT]]
+  * [Serwisy HSŁ]
+    * [[Serwisy w siedzibie HSŁ]]
   * [[Kanały komunikacji]]
     * [[Czaty HSŁ]]
       * [[Mostkowanie kanałów]]
