@@ -12,6 +12,7 @@ Przykład:
     * [[Do-ocracy]]
   * [[Ludzie]]
     * [[Jak się zapisać]]
+  * [[FAQ]]
 
 * [[Organizacja]]
   
