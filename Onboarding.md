@@ -1,30 +1,27 @@
-(ta strona pewnie wcześniej czy później zacznie zawierać informacje które powinny być niepubliczne - trzeba ją będzie wtedy przenieść)
+Celem tej strony jest zebranie wiedzy, która może nie być oczywista głównie dla nowych członków HSŁ. Osoby które nie odwiedziły jeszcze siedziby spejsu powinny kierować się wobec wskazówek zamieszczonych na stronie [[Pierwszy kontakt: wskazówki]].
 
-Celem tej strony jest zebranie wiedzy, która może nie być oczywista dla nowych członków HSŁ lub osób, które nie były w spejsie na tyle długo, że w zasadzie trzeba ich wdrożyć ponownie ;) Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w spejsie i kogo pytać, jeśli pojawią się jakiekolwiek problemy.
-
-Patrz też: [[Pierwszy kontakt: wskazówki]]
+Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w spejsie i kogo pytać, jeśli pojawią się jakiekolwiek problemy.
 
 ## Czynności jednorazowe
 
 ### Online
 
-- [ ] Zasubskrybuj się na naszej liście mailingowej: https://lista.hs-ldz.pl/ (na samym dole)
+- [ ] Dołącz do czatu na jednym z komunikatorów (Matrix, Telegram) [Czaty HSŁ](https://czaty.hs-ldz.pl)
+- [ ] Załóż uniwersalne [konto Hakierspejs](https://register.hs-ldz.pl) do korzystania z usług udzielonych przez HSŁ
 - [ ] Załóż konto na [at.hs-ldz.pl](https://at.hs-ldz.pl) i zarejestruj swoje urządzenia
-- [ ] Załóż konto w [naszym kalendarzu](https://wiki.hs-ldz.pl/Wsp%C3%B3%C5%82dzielony-kalendarz-i-lista-kontakt%C3%B3w)
-- [ ] Załóż konto na [forum](https://forum.hs-ldz.pl)
-- [ ] Załóż konto na [padzie](https://pad.hs-ldz.pl)
-- [ ] Załóż konto na [Trello](https://trello.com/b/zPqprwEs/hs%C5%82-todo)
+- [ ] Skontaktuj się z jednym z administratorów zamka w celu udzielenia dostępu do siedziby HSŁ
+- [ ] Skontaktuj się z jednym z administratorów sieci HSŁ w celu udzielenia dostępu do połączenia VPN poprzez OpenVPN
 
 ### Już w spejsie
 
-- [ ] Przy pierwszej wizycie w spejsie sparuj wszystkie swoje urządzenia z naszym Wi-Fi
-- [ ] Załóż sobie pudełko członkowskie
+- [ ] Przy pierwszej wizycie w spejsie połącz wszystkie swoje urządzenia z naszym Wi-Fi. Hasło z QR kodem umieszczone jest na tablicy korkowej w Mainroomie (pomieszczeniu głównym)
+- [ ] Załóż kartonowe pudełko członkowskie podpisując je swoim pseudonimem bądź ewentualnie imieniem i nazwiskiem z dodatkowymi informacjami (np. adres swojej strony internetowej)
 
 ## Przy każdej wizycie
 
 ### Przed wizytą
 
-* Zerknij w kalendarz, żeby wiedzieć czy cokolwiek zostało już zaplanowane (np warsztaty) i nie ma "konfliktu interesów" o przestrzeń,
+* Zerknij w kalendarz na Meetup, żeby wiedzieć czy cokolwiek zostało już zaplanowane (np warsztaty) i nie ma "konfliktu interesów" o przestrzeń,
 * Zerknij w naszą [chciejlistę](https://chciejlista.hs-ldz.pl) i sprawdź, czy nie masz czegoś co przydałoby się innym,
 * Jeśli masz trochę nadmiarowego czasu, pingnij zarząd żeby spytać czy nie możesz kupić czegoś dla spejsu ;)
 * Upewnij się, czy potrzebne ci rzeczy są na wyposażeniu, a jeśli nie ma, rozważ zabranie swoich. Czy na pewno nie brakuje ci czegoś, co jest potrzebne dla Twojego projektu? Wielokrotne powroty do domu lub sklepu (jeżeli w ogóle jest otwarty) po przydatne drobiazgi potrafią być frustrujące...
@@ -32,24 +29,15 @@ Patrz też: [[Pierwszy kontakt: wskazówki]]
 
 ### Zaraz po przyjściu
 
-* Włącz sobie ogrzewanie, zwłaszcza jeśli właśnie jest zima. Spejs będzie się chwilę rozgrzewał.
+* Włącz sobie ogrzewanie, zwłaszcza jeśli właśnie jest zima. Spejs będzie się chwilę rozgrzewał. Możesz wykonać to np. 15 minut przed planowanym przyjściem do spejsu zdalnie przez VPN. 
 * Jeśli zastajesz spejs w niezadowalającym stanie, daj innym **kulturalnie** znać na chacie lub forum, razem ze zdjęciem. Nie daj się ponieść, nie obrażaj ani nie wskazuj palcem, ale jednocześnie reaguj adekwatnie do powagi sytuacji.
 
-### W spejsie
+## Zwyczaje związane z przebywaniem w siedzibie spejsu
 
-*TODO: napisać ciut nt. kwestii własności i innych potencjalnie nieoczywistych kwestii. Wziąć pod uwagę, że osoba która to czyta może mieć dużo mniej RiGCZu niż byśmy chcieli. Cała ta sekcja jest do rozwinięcia o te zasady, które i tak już stosujemy.*
-
-#### Do's
-
-Do rozpisania. Na razie główny przekaz to "have fun and be excellent to each other ❤!".
-
-#### Don'ts
-
-Nie mamy zbyt wielu ustalonych zasad, przede wszystkim obowiązują nas zasady współżycia społecznego podobne do tych które stosuje się wśród rówieśników.
-
-### Zanim wyjdziesz ze spejsu
-
-* Posprzątaj po sobie. Odłóż używane przez ciebie rzeczy z powrotem na półki, postaraj się żeby stół był pusty i gotowy dla następnej osoby. Najlepiej żeby był w stanie nie gorszym niż pierwotnie zastany. Jeśli z konieczności zostawiasz "na widoku" jakiś rozgrzebany projekt – daj znać na [HSŁ24](https://czaty.hs-ldz.pl) i zadeklaruj się, kiedy po sobie posprzątasz.
+* Jeśli widzisz na danym urządzeniu naklejke 'DO NOT HACK', postaraj się nie naruszać tego oto urządzenia gdyż jest ono częścią infrastruktury spejsu. Chcemy realizować projekty nie tracąc czasu przy użyciu sprawnych urządzeń. 
+* Pamiętaj o wrzucaniu śmieci do odpowiednich koszy na śmieci, dbamy o segregacje. 
+* Zanim wyjdziesz ze spejsu, posprzątaj po sobie. Odłóż używane przez ciebie rzeczy z powrotem na półki, postaraj się żeby stół był pusty i gotowy dla następnej osoby. Najlepiej żeby był w stanie nie gorszym niż pierwotnie zastany. Jeśli z konieczności zostawiasz "na widoku" jakiś rozgrzebany projekt – daj znać na [HSŁ24](https://czaty.hs-ldz.pl) i zadeklaruj się, kiedy po sobie posprzątasz.
+* Postępuj zgodnie z regułą 'Have fun and be excellent to each other ❤!'
 
 ### Zamykanie spejsu
 
@@ -61,6 +49,6 @@ Obowiązują te same instrukcje co przy "zanim wyjdziesz" plus:
 * Zgaś wszystkie światła.
 * Zamknij spejs. Jeżeli od strony zewnętrznej spejsu nie da się otworzyć klamką, prawdopodobnie jest zamknięty prawidłowo. Poszarp trochę klamką przy testowym otwieraniu w każdym kierunku, żeby upewnić się że "języczek" zamka nie przeskoczy otwierając spejs wszystkim.
 
-### Po wizycie
+## Po wizycie
 
 * Pozostań w kontakcie! Śledź naszą listę mailingową, forum i meetupa, wpadnij czasem na chata i wiki.
