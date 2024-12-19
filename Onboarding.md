@@ -41,7 +41,7 @@ Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w s
 
 ### Zamykanie spejsu
 
-Obowiązują te same instrukcje co przy "zanim wyjdziesz" plus:
+Obowiązują te same instrukcje co przy "Zwyczaje związane z przebywaniem w siedzibie spejsu" plus:
 
 * Wyłącz ogrzewanie.
 * Sprawdź czy nie pozostawiasz zagrożenia dla innych, w szczególności pożarowego. Wyłącz sprzęt typu lutownice itd. Jeśli zamykasz spejs, nie zakładaj, że zrobił to ktoś inny.
