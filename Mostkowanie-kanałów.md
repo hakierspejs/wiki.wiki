@@ -1,11 +1,11 @@
 ## mautrix-telegram (aktualnie używany)
 0. Wyłącz wcześniejsze bridge (o ile są)
-1. Dodaj @hslbridgebot na telegramie
+1. Dodaj **@hslbridgebot** na telegramie
 2. Daj mu admina, jeśli chcesz aby forwardowały się reakcje
-3. Dodaj @telegrambot:hs-ldz.pl na Matrixie
+3. Dodaj **@telegrambot:hs-ldz.pl** na Matrixie
 4. Daj mu uprawnienia moderatora, aby mógł usuwać wiadomości puppetów z Telegrama, synchronizować zdjęcie pokoju i nazwę grupy z Telegramem
-5. Na matrixie wpisz !tg bridge <id>
-6. A potem !tg continue
+5. Na matrixie wpisz `!tg bridge <id>`
+6. A potem `!tg continue`
 7. voila
 
 ## Matterbridge (legacy)
