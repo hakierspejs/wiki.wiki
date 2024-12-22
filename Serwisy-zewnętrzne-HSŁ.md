@@ -4,6 +4,7 @@ Strona ta gromadzi wszystkie serwisy hostowane przez HSŁ dostępne w internecie
 - Grafana: [grafana.hs-ldz.pl](https://grafana.hs-ldz.pl)
 - KRS: [krs.hs-ldz.pl](https://krs.hs-ldz.pl)
 - SpaceAPI: [spaceapi.hs-ldz.pl](https://spaceapi.hs-ldz.pl)
+- Brama: [brama.hs-ldz.pl](https://brama.hs-ldz.pl) (wymaga logowania, zalecana przeglądarka Firefox)
 
 ## Komunikacja
 - Forum: [forum.hs-ldz.pl](https://forum.hs-ldz.pl)
