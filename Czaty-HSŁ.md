@@ -63,6 +63,30 @@ Choć mogłoby się wydawać, że jest inaczej, nie tylko piwnicą człowiek ży
 
 Kanał do rozmowy na tematy związane z AI. Stworzony aby główny chat nie był taki monotematyczny podczas hype'u na ChatGPT ;)
 
+### HSŁ: Druk 3D
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hslodz_3d">https://t.me/hslodz_3d</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-druk3d:matrix.org">#hs-ldz-druk3d:matrix.org</a></td> </tr>
+</table>
+
+Kanał do rozmowy na tematy związane z drukiem 3D. Oryginalnie powstał w związku z organizowanymi przez nas warsztatami z druku 3D, przerodził się w kanał dotyczący infrastruktury druku 3D w spejsie, w związku z rosnącą liczbą drukarek, osób zainteresowanych tymże i związanych z drukiem 3D projektów.
+
+### HSŁ: Ham radio
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="#">(pending)</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hsl-ham-radio:matrix.org">#hsl-ham-radio:matrix.org</a></td> </tr>
+</table>
+
+Kanał do rozmowy na tematy radiowe, działalność spejsowego klubu radioamatorskiego SP7HACK.
+
+### HSŁ: Crypto party CTF security
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hakierspejs_cryptoparty">https://t.me/hakierspejs_cryptoparty</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hakierspejs-ctf:matrix.org">#hakierspejs-ctf:matrix.org</a></td> </tr>
+</table>
+
+Kanał związany z organizowanymi przez nas we współpracy [Hack The Box](hackthebox.com/) wydarzeniami, na których uczymy się rozwiązywać [CTF-y](https://sekurak.pl/jak-gdzie-zaczac-przygode-z-it-security/).
+
 ### HSŁ: Maszynownia
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hslodzbot">t.me/hslodzbot</a></td> </tr>
@@ -71,6 +95,8 @@ Kanał do rozmowy na tematy związane z AI. Stworzony aby główny chat nie był
 </table>
 
 Kanał służący do testowania botów. Pojawiają się na nim także różne techniczne powiadomienia, np. o awarii czy restarcie któregoś bota. Oczywiście nic nie stoi na przeszkodzie, by użyć go jako trzeciego kanału do dyskusji, gdyby chwilowo zaszła taka potrzeba. Każdy, kto poprosi, może uzyskać uprawnienia moderatorskie.
+
+Istnieje jeszcze kilka czatów wewnętrznych, służących koordynacji podczas wydarzeń, wspólnych wyjazdów czy zarządzaniu infrastrukturą -- ich z oczywistych przyczyn nie listujemy na publicznym Wiki.
 
 
 ## Disclaimer
