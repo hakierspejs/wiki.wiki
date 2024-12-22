@@ -85,7 +85,7 @@ Kanał do rozmowy na tematy radiowe, działalność spejsowego klubu radioamator
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hakierspejs-ctf:matrix.org">#hakierspejs-ctf:matrix.org</a></td> </tr>
 </table>
 
-Kanał związany z organizowanymi przez nas we współpracy [Hack The Box](hackthebox.com/) wydarzeniami, na których uczymy się rozwiązywać [CTF-y](https://sekurak.pl/jak-gdzie-zaczac-przygode-z-it-security/).
+Kanał związany z organizowanymi przez nas we współpracy [Hack The Box](https://hackthebox.com/) wydarzeniami, na których uczymy się rozwiązywać [CTF-y](https://sekurak.pl/jak-gdzie-zaczac-przygode-z-it-security/).
 
 ### HSŁ: Maszynownia
 <table>
