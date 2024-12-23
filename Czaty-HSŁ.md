@@ -73,7 +73,7 @@ Kanał do rozmowy na tematy związane z drukiem 3D. Oryginalnie powstał w zwią
 
 ### HSŁ: Ham radio
 <table>
-<tr> <td><strong>Telegram</strong></td> <td><a href="#">(pending)</a></td> </tr>
+<tr> <td><strong>Telegram</strong></td> <td><a href="#">https://t.me/hsl_hamradio</a></td> </tr>
 <tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hsl-ham-radio:matrix.org">#hsl-ham-radio:matrix.org</a></td> </tr>
 </table>
 
