@@ -1,5 +1,6 @@
 ---
 Przemigrowane z pada [https://pad.hs-ldz.pl/JawaKktoT9alAOBNhFNoqA](https://pad.hs-ldz.pl/JawaKktoT9alAOBNhFNoqA).
+
 ---
 ## Erika3004 linux console 
 
