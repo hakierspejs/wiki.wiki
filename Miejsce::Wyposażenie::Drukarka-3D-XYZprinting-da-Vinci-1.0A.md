@@ -31,3 +31,8 @@ Manualną kalibrację warto dla pewności powtórzyć z 2-3 razy. Po dokonaniu 
 Poniższe filmiki dobrze tłumaczą proces kalibracji przy oprogramowaniu Repetier-Firmware:
 - https://www.youtube.com/watch?v=NiOsZmXDmNs
 - https://www.youtube.com/watch?v=xpe0wOxHHnY
+
+## Interesujące źródła
+- https://kasesag.me/2024/12/making-old-xyz-davinci-3d-printer-usable-again/
+- https://kasesag.me/pages/xyz-davinci-resources/
+- https://www.soliforum.com/forum/32/xyz-printing-hacks-mods/
