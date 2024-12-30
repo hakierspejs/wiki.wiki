@@ -1,4 +1,4 @@
-Aby móc dostać się do siedziby HSŁ, trzeba posiadać odpowiedni klucz. Klucz może zostać członkowi przekazany w formie fizycznej bądź w postaci kodu TOTP do użycia w aplikacji obsługującej standard TOTP. W większości przypadków członkowie najczęściej otrzymują dostęp przez zamek elektroniczny TOTP po tym, jak oficjalnie zostaną przyjęci do stowarzyszenia. 
+Aby móc dostać się do siedziby HSŁ, trzeba posiadać odpowiedni klucz. Klucz może zostać członkowi przekazany w formie fizycznej bądź w postaci kodu TOTP do użycia w aplikacji obsługującej standard TOTP. W większości przypadków członkowie otrzymują dostęp przez zamek elektroniczny TOTP po tym, jak oficjalnie zostaną przyjęci do stowarzyszenia. 
 
 ## Uzyskiwanie dostępu przez zamek elektroniczny
 W celu uzyskania dostępu do siedziby HSŁ członek jest zobowiązany skontaktować się z jednym z administratorów w momencie, gdy żadna osoba samodzielnie nie zadeklarowała się do udzielenia dostępu. 
