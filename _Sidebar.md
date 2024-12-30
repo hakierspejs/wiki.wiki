@@ -50,6 +50,7 @@ Przykład:
     * [[Redirector|Infrastruktura::Redirector]]
 
 * [[Infrastruktura fizyczna – siedziba|Siedziba HSŁ – spis treści]]
+  * [[Zamek|Miejsce::Zamek]]
   * [[Dojazd i przydatne obiekty w okolicy|Miejsce::Lokalizacja]]
   * [Sieć i serwery – architektura 🔗](https://github.com/hakierspejs/hakierspejs-netzwerk/wiki)  
   * Wyposażenie
