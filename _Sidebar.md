@@ -65,6 +65,7 @@ Przykład:
       * [[Drukarka 3D Ender 3|Drukarka 3D Ender 3]]
       * [[Drukarka 3D XYZprinting da Vinci 1.0A|Miejsce::Wyposażenie::Drukarka 3D XYZprinting da Vinci 1.0A]]
       * [[Drukarka 3D Accura|Miejsce::Wyposażenie::Drukarka 3D Accura]]
+    * [[Maszyna do pisania Erika 3004|Miejsce::Wyposażenie::Maszyna do pisania Erika 3004]]
   * Instalacje
   * [Chciejlista 🔗](https://chciejlista.hs-ldz.pl)
   * [HSŁ Lost&Found 🔗](https://pad.hs-ldz.pl/lostandfound)
