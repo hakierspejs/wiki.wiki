@@ -17,3 +17,6 @@ Strona ta gromadzi wszystkie serwisy hostowane przez HSŁ dostępne w internecie
 - HedgeDoc: [pad.hs-ldz.pl](https://pad.hs-ldz.pl/)
 - asciinema: [asciinema.hs-ldz.pl](https://asciinema.hs-ldz.pl)
 - GJDB: [g.hs-ldz.pl](https://g.hs-ldz.pl)
+
+## Pozostałe
+- JedenGet: [jget.hs-ldz.pl](https://jget.hs-ldz.pl)
