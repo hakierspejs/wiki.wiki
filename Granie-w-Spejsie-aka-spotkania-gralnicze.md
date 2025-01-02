@@ -1,10 +1,12 @@
-Co dwa tygodnie odbywają się u nas spotkania gralnicze "Granie w Spejsie". Przy obecnym harmonogramie spotkań, są to te tygodnie w których odbywają się spotkania radiowe w środy.
+Co dwa tygodnie dobywały się u nas spotkania gralnicze "Granie w Spejsie". Przy ówczesnym harmonogramie spotkań, są to te tygodnie w których odbywają się spotkania radiowe w środy.
 
 Podczas spotkań spotykamy się w siedzibie spejsu i wspólnie gramy w gry komputerowe, zazwyczaj foss'owe, korzystając z sieci LAN lub własnego serwera (a czasem także z publicznych). By uczestniczyć w spotkaniu, najlepiej przynieść swój sprzęt (laptop/komputer i ew. gamepad). W niektóre gry da się też grać zdalnie (np. Luanti/Minetest), zalecane jest jednak przyjście do spejsu.
 
 Gramy dla przyjemności, by razem spędzić czas, nie żeby wbijać statystyki. Dodatkowo nie wszyscy hakierzy lubią strzelanki, więc gramy w nie rzadziej.
 
-Większość gier w które gramy na spotkaniach są foss'owe, ponieważ są darmowe, crossplatformowe oraz promują kulturę foss. Moża zgłaszać nowe gry (takie w które jeszcze nie graliśmy), należy tylko pamiętać, by były dostępne dla reszty uczestników.
+Większość gier w które gramy na spotkaniach są foss'owe, ponieważ są darmowe, crossplatformowe oraz promują kulturę foss. Moża zgłaszać nowe gry (takie w które jeszcze nie graliśmy), należy tylko pamiętać, by były dostępne dla reszty uczestników (którzy w większości korzystają z Linuxa i niekoniecznie mają Steama/Epica/Origina/cokolwiek).
+
+Od jakiegoś czasu spotkania się nie odbywają z powodu braku zainteresowania. Możemy je reaktywować, potrzebni są tylko chętni. W razie omówienia tego tematu zgłaszać się do użytkownika kotlovecrafta.
 
 ## Wyposażenie spejsu (co możemy dać ludziom bez własnego sprzętu)
 1. Komputer stojący w Narnii
@@ -126,13 +128,19 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 <td>https://openhv.itch.io/openhv</td>
 <td></td>
 </tr>
+<tr>
+<td>Unreal Tournamenct</td>
+<td>Strategia czasu rzeczywistego</td>
+<td>https://archive.org/details/unreal-tournament-complete</td>
+<td>Nie fossowy, ale jest na Internet Archive a to klasyk</td>
+</tr>
 </table>
 
 ## Serwery zarządzane przez HSŁ
 ### Serwer Luanti VoxeLibre
 * **Adres serwera:** hs-ldz.pl:30000
 * **Ścieżka na vmce:** /opt/hsl-services/minetest
-* **Obsługa:** wejść w katalog serwera na vmce, użyć komendy `sudo docker compose up`. Po skończonej grze wyłączyć poprzez `sudo docker compose down`.
+* **Obsługa:** jeśli nie działa, wejść w katalog serwera na vmce, użyć komendy `sudo docker compose up`. 
 * **Kto ogarnia:** kotlovecrafta (konfiguracja minetest), pmysl (docker)
 * **Uwagi:** 
 1. Serwer widoczny na liście serwerów w kliencie luanti/minetest. By dołączyć, wpisać swój nick oraz hasło serwerowe (pytać o nie innych uczestników spotkania lub kotlovecrafta).
@@ -147,4 +155,7 @@ W konsoli (F10 lub /):
 * `/whitelist remove <NICK>` - usuwa użytownika
 
 Potrzebne jest uprawnienie `ban`.
+
+#### Jak aktualizować
+Zmienić w docker compose numer wersji na najnowszą. Włączyć i wyłączyć.
 
