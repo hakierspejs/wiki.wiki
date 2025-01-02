@@ -130,7 +130,7 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 </tr>
 <tr>
 <td>Unreal Tournamenct</td>
-<td>Strategia czasu rzeczywistego</td>
+<td>Strzelanka</td>
 <td>https://archive.org/details/unreal-tournament-complete</td>
 <td>Nie fossowy, ale jest na Internet Archive a to klasyk</td>
 </tr>
