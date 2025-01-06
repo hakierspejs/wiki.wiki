@@ -1,4 +1,4 @@
-Celem tej strony jest zebranie wiedzy, która może nie być oczywista głównie dla nowych członków HSŁ. Osoby które nie odwiedziły jeszcze siedziby spejsu powinny kierować się wobec wskazówek zamieszczonych na stronie [[Pierwszy kontakt: wskazówki]].
+Celem tej strony jest zebranie wiedzy, która może nie być oczywista głównie dla nowych członków zwyczajnych HSŁ. Osoby które nie odwiedziły jeszcze siedziby spejsu powinny kierować się wobec wskazówek zamieszczonych na stronie [[Pierwszy kontakt: wskazówki]].
 
 Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w spejsie i kogo pytać, jeśli pojawią się jakiekolwiek problemy.
 
