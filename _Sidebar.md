@@ -44,7 +44,7 @@ Przykład:
   * Webdev i hosting
     * [[Serwer w HSWAW|Infrastruktura::Serwer w HSWAW]]
     * [[Strona HSŁ|Infrastruktura::Strona HSŁ]]
-      * [[Blog|Infrastruktura::Strona HSŁ::Blog]]
+      * [[Jak napisać wpis na blogu|Infrastruktura::Strona HSŁ::Blog]]
     * [[Domeny|Infrastruktura::Domeny]]
     * [[GitHub|Infrastruktura::Github]]
     * [[Redirector|Infrastruktura::Redirector]]
