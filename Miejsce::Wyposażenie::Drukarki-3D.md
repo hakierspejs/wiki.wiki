@@ -16,6 +16,10 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 - **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, pozostała część do zrobienia związana z załączaniem modułu zailającego przez płyte główną drukarki (2 zasilacze serwerowe HP), 
 - **Creality Ender 3 (B)** - BLTouch fizycznie już jest, potrzebna konfiguracja firmware. 
 
+## Operatorzy drukarek 3D
+- kasesag
+- weedogo
+
 # Instrukcja drukowania z OctoPrinta
 
 Aby wydrukować daną rzecz przy użyciu Octoprinta z drukarki 3D warto upewnić się, czy drukarka jest sprawna oraz włączona. Drukarka która została pozostawiona włączona oznacza, że jest gotowa do użycia i powinna działać. 
