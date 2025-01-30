@@ -70,6 +70,12 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 <td>https://www.openttd.org/</td>
 <td>Graliśmy dawno temu, jeszcze w czasie pandemii</td>
 </tr>
+<tr>
+<td>Unreal Tournamenct</td>
+<td>Strzelanka</td>
+<td>https://archive.org/details/unreal-tournament-complete</td>
+<td>Nie fossowy, ale jest na Internet Archive a to klasyk</td>
+</tr>
 </table>
 
 ## W jakie gry jeszcze nie graliśmy (a możemy)
@@ -127,12 +133,6 @@ Reszta sprzętu nietestowana (przydałoby się kiedyś przetestować czego możn
 <td>Strategia czasu rzeczywistego</td>
 <td>https://openhv.itch.io/openhv</td>
 <td></td>
-</tr>
-<tr>
-<td>Unreal Tournamenct</td>
-<td>Strzelanka</td>
-<td>https://archive.org/details/unreal-tournament-complete</td>
-<td>Nie fossowy, ale jest na Internet Archive a to klasyk</td>
 </tr>
 </table>
 
