@@ -87,6 +87,14 @@ Kanał do rozmowy na tematy radiowe, działalność spejsowego klubu radioamator
 
 Kanał związany z organizowanymi przez nas we współpracy [Hack The Box](https://hackthebox.com/) wydarzeniami, na których uczymy się rozwiązywać [CTF-y](https://sekurak.pl/jak-gdzie-zaczac-przygode-z-it-security/).
 
+### HSŁ: Gaming
+<table>
+<tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/+nFEX5z09XL9jNWNk">https://t.me/+nFEX5z09XL9jNWNk</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hsl-gaming:matrix.org">https://matrix.to/#/#hsl-gaming:matrix.org</a></td> </tr>
+</table>
+
+Czat spotkań Granie w Spejsie. Umawiamy się na nim na następne spotkania, wybieramy gry, dyskutujemy o spotkaniach itp.
+
 ### HSŁ: Maszynownia
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hslodzbot">t.me/hslodzbot</a></td> </tr>
