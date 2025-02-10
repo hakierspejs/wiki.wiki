@@ -13,8 +13,8 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 - **Creality Ender 3 (D)** (Dostarczony przez sp7q) - Przypadkowo dokonano overwrite firmware (:( najmocniej przepraszam).
 - [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura)
 - **LulzBot Ender (AO101)** - Działa. Wymagane zaprojektowanie permanentnego mocowania dla BLTouch.
-- **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, pozostała część do zrobienia związana z załączaniem modułu zailającego przez płyte główną drukarki (2 zasilacze serwerowe HP), 
-- **Creality Ender 3 (B)** - BLTouch fizycznie już jest, potrzebna konfiguracja firmware. 
+- **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, drukuje przy Klipperze. Pozostała część kalibracji Esteps. 
+- **Creality Ender 3 (B)** - BLTouch fizycznie już jest. Czeka na treatment klipperowy. 
 
 ## Operatorzy drukarek 3D
 - kasesag
