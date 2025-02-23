@@ -6,15 +6,15 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 **Drukarki pozostałe** to drukarki obecnie nieużywane, znajdujące się w różnym stanie technicznym. Do tej kategorii najczęściej zalicza się drukarki przechodzące modernizację, wszelkiego rodzaju naprawy i konserwacje. Z perspektywy zwykłego użytkownika na te drukarki należy patrzeć jako obiekt nienadający się do drukowania. 
 
 ## Drukarki aktywne
-- **Creality Ender 3 (C)** (dostarczony przez weedogo)
 - [XYZPrinting DaVinci 1.0a](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-XYZprinting-da-Vinci-1.0A)
+- **Creality Ender 3 (C)** (dostarczony przez weedogo)
 
 ## Drukarki pozostałe
 - **Creality Ender 3 (D)** (Dostarczony przez sp7q) - Przypadkowo dokonano overwrite firmware (:( najmocniej przepraszam).
-- [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura)
+- [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura) - Część związana z rewersją wsteczną _może_ zostać porzucona na rzecz podmiany poprzez 8-bitową płytkę Creality (Czyli całkowity overhaul drukarki). 
 - **LulzBot Ender (AO101)** - Działa. Wymagane zaprojektowanie permanentnego mocowania dla BLTouch.
-- **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, drukuje przy Klipperze. Pozostała część kalibracji Esteps. 
-- **Creality Ender 3 (B)** - BLTouch fizycznie już jest. Czeka na treatment klipperowy. 
+- **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, drukuje przy Klipperze. Pozostała część dodania drugiego stepper motora z osią Z. 
+- **Creality Ender 3 (B)** - Czeka na treatment klipperowy. 
 
 ## Operatorzy drukarek 3D
 - kasesag
