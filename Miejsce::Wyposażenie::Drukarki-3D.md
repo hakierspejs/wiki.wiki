@@ -13,9 +13,9 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 (urządzenie najwyżej = urządzenie mające najszybszą szansę znaleźć się na liście "Drukarki aktywne")
 - **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, drukuje przy Klipperze. Pozostała część dodania drugiego stepper motora z osią Z. 
 - **Creality Ender 3 (D)** (Dostarczony przez sp7q) - Przypadkowo dokonano overwrite firmware (:( najmocniej przepraszam).
-- [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura) - Część związana z rewersją wsteczną _może_ zostać porzucona na rzecz podmiany poprzez 8-bitową płytkę Creality (Czyli całkowity overhaul drukarki). 
-- **LulzBot Ender (AO101)** - Działa. Wymagane zaprojektowanie permanentnego mocowania dla BLTouch.
 - **Creality Ender 3 (B)** - Czeka na treatment klipperowy. 
+- **LulzBot Ender (AO101)** - Działa. Wymagane zaprojektowanie permanentnego mocowania dla BLTouch.
+- [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura) - Część związana z rewersją wsteczną _może_ zostać porzucona na rzecz podmiany poprzez 8-bitową płytkę Creality (Czyli całkowity overhaul drukarki). 
 
 ## Operatorzy drukarek 3D
 - kasesag
