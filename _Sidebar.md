@@ -63,7 +63,7 @@ Przykład:
     * [[Drukarka etykiet|Miejsce::Wyposażenie::Brother_QL 800]]
     * [[Inwentaryzacja monitorów|Miejsce::Wyposażenie::Inwentaryzacja monitorów]]
     * [[Drukarki 3D|Miejsce::Wyposażenie::Drukarki 3D]]
-      * [[Drukarka 3D Ender 3|Drukarka 3D Ender 3]]
+      * [[Drukarki 3D Ender-3|Miejsce::Wyposażenie::Drukarki 3D Ender 3]]
       * [[Drukarka 3D XYZprinting da Vinci 1.0A|Miejsce::Wyposażenie::Drukarka 3D XYZprinting da Vinci 1.0A]]
       * [[Drukarka 3D Accura|Miejsce::Wyposażenie::Drukarka 3D Accura]]
     * [[Maszyna do pisania Erika 3004|Miejsce::Wyposażenie::Maszyna do pisania Erika 3004]]
