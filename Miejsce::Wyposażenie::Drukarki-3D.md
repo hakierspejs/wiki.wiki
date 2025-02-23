@@ -31,3 +31,10 @@ Aby wydrukować daną rzecz przy użyciu Octoprinta z drukarki 3D warto upewnić
 4. Sprawdź, czy drukarka prawidłowo komunikuje się z OctoPrintem przez łącze Serial. W przypadku drukarek zasilanych przez moduł Tasmota należy je włączyć charakterystycznym przyciskiem znajdującym się w nagłówku. Jeśli występują dane problemy, spróbuj dokonać restartu drukarki lub sprawdź czy kabel USB jest podłączony z serwerem w miejscu z drukarkami. 
 5. Wgraj plik gcode, który został wygenerowany przez wcześniej użyty slicer twojego wyboru (Cura, PrusaSlicer, Orca) przy pomocy 'Upload'. Pamiętaj o wyborze poprawnego katalogu w celu uploadu pliku. 
 6. Wyszukaj i wybierz plik gcode, który został przez ciebie wysłany na serwer. W tym momencie możesz kliknąć 'Print'. 
+
+# Instrukcja korzystania ze slicera Opti3D
+
+1. Wejdź na [opti3d.siedziba.hs-ldz.pl](http://opti3d.siedziba.hs-ldz.pl) lub [10.14.22.164](http://10.14.22.164) (Link działa jedynie w siedzibie hackerspace) i kieruj się do hiperłącza ‘Slicer’ w nagłówku witryny.
+2. W celu dokonania slicingu przez interesującego ciebie pliku STL/3MF wrzuć go kierując się do podstrony ‘Wyślij plik STL/3MF do slicera’. Pamiętaj przy tym, że wszystkie pliki STL/3MF wysłane na serwer są automatycznie usuwane z serwera każdego pierwszego dnia miesiąca.
+3. Po wrzuceniu pliku na serwer kieruj się do Slicera bezpośrednio przez hiperłącza znajdujące się w komunikacie o pomyślnej operacji. Istnieje możliwość połączenia się do slicera bezpośrednio przez VNC, jak i również przez przeglądarkę.
+4. Dokonaj slicingu wobec swoich potrzeb. Wygenerowany plik Gcode może zostać wysłany bezpośrednio do drukarki lub zapisany w katalogu ‘GCodes’ do późniejszego pobrania z sekcji ‘Przeglądaj pliki GCODE na serwerze’. 
