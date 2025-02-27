@@ -43,8 +43,9 @@ Oba loga opierają się na figurach z [gry w życie](https://pl.wikipedia.org/wi
 ### Logo nr. 2
 <img src="https://forum.hs-ldz.pl/user_avatar/forum.hs-ldz.pl/kujaw/120/177_2.png" width="120px" />
 <img src="https://lodz.hackerspace.pl/assets/logo.svg" width="120px" />
+<img src="https://github.com/hakierspejs/wiki/blob/master/media-w-wiki/logo/logo_monochrome.svg" width="120px" />
 
-Logo naszkicowane przez @kujaw i odrysowane w Inkscape przez @q3k. Wersja z literami na zielonym tle przeznaczona jest do używania loga na ciemnym tle.
+Logo naszkicowane przez @kujaw i odrysowane w Inkscape przez @q3k. Wersja z literami na zielonym tle przeznaczona jest do używania loga na ciemnym tle. Dostępne jest też logo monochrome.
 
 [**Pliki SVG z logo nr 2**](https://github.com/hakierspejs/wiki/tree/master/media-w-wiki/logo)
 
