@@ -7,18 +7,14 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 
 ## Drukarki aktywne
 - [XYZPrinting DaVinci 1.0a](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-XYZprinting-da-Vinci-1.0A)
-- **Creality Ender 3 (C)** (dostarczony przez weedogo)
+- **Creality Ender 3 (C)** (dostarczony przez weedogo, **nie jest własnością HSŁ**).
+- **Creality Ender 3 (D)** (Dostarczony przez sp7q, **nie jest własnością HSŁ**).
 
 ## Drukarki pozostałe
-- **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, drukuje przy Klipperze. Pozostała część dodania drugiego stepper motora z osią Z. 
-- **Creality Ender 3 (D)** (Dostarczony przez sp7q) - Przypadkowo dokonano overwrite firmware (:( najmocniej przepraszam).
-- **Creality Ender 3 (B)** - Czeka na treatment klipperowy. 
+- **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, drukuje przy Klipperze. Pozostało zmigrować klippera na serwer Opti3D. 
 - **LulzBot Ender (AO101)** - Działa. Wymagane zaprojektowanie permanentnego mocowania dla BLTouch.
+- **Creality Ender 3 (B)** - Czeka na treatment klipperowy. Obecnie brakuje śrub do montażu dla osi Z, zostały one przeniesione do drugiego stepper motora do Endera (A). 
 - [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura) - Część związana z rewersją wsteczną _może_ zostać porzucona na rzecz podmiany poprzez 8-bitową płytkę Creality (Czyli całkowity overhaul drukarki). 
-
-## Operatorzy drukarek 3D
-- kasesag
-- weedogo
 
 # Instrukcja drukowania z OctoPrinta
 
