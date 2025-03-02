@@ -1,17 +1,20 @@
 # Lista Drukarek
 W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na stan techniczny używalności. Wyróżnia się dwa rodzaje: 
 
-**Drukarki aktywne** to drukarki stojące w Mainroomie, które zwykle nadają się do użycia bez ingerencji bądź wymagają minimalnej ingerencji (np. związanej z manualną kalibracją). Wszystkie drukarki aktywne są podłączone do serwera Opti3d w Mainroomie, który hostuje instancje octoprinta dla każdej drukarki 3D stojącej w Mainroomie. 
+**Drukarki aktywne** to drukarki stojące w Mainroomie, które zwykle nadają się do użycia bez ingerencji bądź wymagają minimalnej ingerencji (np. związanej z manualną kalibracją). Wszystkie drukarki aktywne są podłączone bądź wylistowane na serwerze Opti3d w Mainroomie, który hostuje instancje octoprinta bądź klippera dla każdej drukarki 3D stojącej w Mainroomie. 
 
 **Drukarki pozostałe** to drukarki obecnie nieużywane, znajdujące się w różnym stanie technicznym. Do tej kategorii najczęściej zalicza się drukarki przechodzące modernizację, wszelkiego rodzaju naprawy i konserwacje. Z perspektywy zwykłego użytkownika na te drukarki należy patrzeć jako obiekt nienadający się do drukowania. Na liście drukarek pozostałych urządzenie najwyżej oznacza urządzenie mające najszybszą szansę znaleźć się na liście "Drukarki aktywne". 
 
 ## Drukarki aktywne
 - [XYZPrinting DaVinci 1.0a](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-XYZprinting-da-Vinci-1.0A)
+- **Creality Ender 3 (A)** - (bazuje na Klipperze i płytce SKR Mini E3 V3, **własność HSŁ**). 
+    - Hostowany wciąż na Raspberry PI 3, czeka na małą migracje do głównego serwera.
+    - Funkcjonuje, chociaż brakuje dwóch T-Stabilizerów dla osi Z do osiągnięcia ideału. 
 - **Creality Ender 3 (C)** (dostarczony przez weedogo, **nie jest własnością HSŁ**).
 - **Creality Ender 3 (D)** (Dostarczony przez sp7q, **nie jest własnością HSŁ**).
 
 ## Drukarki pozostałe
-- **Creality Ender 3 (A)** - Zainstalowana płytka SKR Mini E3 V3, drukuje przy Klipperze. Pozostało zmigrować klippera na serwer Opti3D. 
+
 - **LulzBot Ender (AO101)** - Działa. Wymagane zaprojektowanie permanentnego mocowania dla BLTouch.
 - [Accura Genius3D](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-Accura) - Część związana z rewersją wsteczną _może_ zostać porzucona na rzecz podmiany poprzez 8-bitową płytkę Creality (Czyli całkowity overhaul drukarki). 
 - **Creality Ender 3 (B)** - Czeka na treatment klipperowy. Obecnie brakuje śrub do montażu dla osi Z, zostały one przeniesione do drugiego stepper motora do Endera (A). 
