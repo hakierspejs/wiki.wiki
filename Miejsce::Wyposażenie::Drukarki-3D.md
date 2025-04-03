@@ -1,13 +1,13 @@
 # Lista Drukarek
-W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na stan techniczny używalności. Wyróżnia się dwa rodzaje: 
+W siedzibie spejsu drukarki występują w dwóch stanach:
 
-**Drukarki aktywne** to drukarki stojące w Mainroomie, które zwykle nadają się do użycia bez ingerencji bądź wymagają minimalnej ingerencji (np. związanej z manualną kalibracją). Wszystkie drukarki aktywne są podłączone bądź wylistowane na serwerze Opti3d w Mainroomie, który hostuje instancje octoprinta bądź klippera dla każdej drukarki 3D stojącej w Mainroomie. 
+**Aktywne** - stoją w Mainroomie i zwykle nadają się do użycia bez ingerencji bądź wymagają minimalnej ingerencji (np. związanej z manualną kalibracją). Wszystkie drukarki aktywne są podłączone do serwera Opti3d, który stoi tuż obok nich w Mainroomie. Na serwerze tym działa program [OctoPrint](https://octoprint.org/), który umożliwia częściowo zdalny druk i podgląd jego postępów. 
 
-**Drukarki pozostałe** to drukarki obecnie nieużywane, znajdujące się w różnym stanie technicznym. Do tej kategorii najczęściej zalicza się drukarki przechodzące modernizację, wszelkiego rodzaju naprawy i konserwacje. Z perspektywy zwykłego użytkownika na te drukarki należy patrzeć jako obiekt nienadający się do drukowania. Na liście drukarek pozostałych urządzenie najwyżej oznacza urządzenie mające najszybszą szansę znaleźć się na liście "Drukarki aktywne". 
+**Pozostałe** - to drukarki obecnie nieużywane, znajdujące się w różnym stanie technicznym. Do tej kategorii najczęściej zalicza się drukarki przechodzące modernizację, wszelkiego rodzaju naprawy i konserwacje. Z perspektywy zwykłego użytkownika na te drukarki należy patrzeć jako obiekt nienadający się do drukowania. Na liście drukarek pozostałych urządzenie najwyżej oznacza urządzenie mające najszybszą szansę znaleźć się na liście "Drukarki aktywne". 
 
 ## Drukarki aktywne
 - [XYZPrinting DaVinci 1.0a](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AWyposa%C5%BCenie%3A%3ADrukarka-3D-XYZprinting-da-Vinci-1.0A)
-- **Creality Ender 3 (A)** - (bazuje na Klipperze i płytce SKR Mini E3 V3, **własność HSŁ**). 
+- **Creality Ender 3 (A)** - (bazuje na Klipperze i płytce SKR Mini E3 V3, **własność HSŁ**)  
     - Hostowany wciąż na Raspberry PI 3, czeka na małą migracje do głównego serwera.
     - Funkcjonuje, chociaż brakuje dwóch T-Stabilizerów dla osi Z do osiągnięcia ideału. 
 - **Creality Ender 3 (C)** (dostarczony przez weedogo, **nie jest własnością HSŁ**).
@@ -21,19 +21,18 @@ W siedzibie spejsu można znaleźć oba kategorie drukarek w zależnoźć na sta
 
 # Instrukcja drukowania z OctoPrinta
 
-Aby wydrukować daną rzecz przy użyciu Octoprinta z drukarki 3D warto upewnić się, czy drukarka jest sprawna oraz włączona. 
+Aby coś wydrukować za pośrednictwem OctoPrinta na wybranej drukarce 3D niezbędna jest obecność w Spejsie, ponieważ część czynności wymaga kontaktu fizycznego z drukarką, a także linki podane w tym poradniku działają tylko lokalnie w Spejsie. 
 
-1. Dowiedz się, czy drukarka jest sprawna, działa oraz czy **jej podłoże zostało poprawnie skalibrowane** oraz czyste aby móc drukować na niej. Do tego upewnij się, że w danym momencie nic nie jest drukowane. Informacje o takich rzeczach możesz sprawdzić na stronie serwera [Opti3D w Mainroomie](http://opti3d.siedziba.hs-ldz.pl/) (URL działa jedynie w siedzibie HS-LDZ).
-2. Upewnij się, że do drukarki 3D załadowany został filament prawidłowego rodzaju, który wybrany został w programie slicującym (Cura, PrusaSlicer, Orca).
-3. Wejdź na [opti3d.siedziba.hs-ldz.pl](http://opti3d.siedziba.hs-ldz.pl) lub [10.14.22.164](http://10.14.22.164) (Link działa jedynie w siedzibie hackerspace) i wybierz używaną przez siebie drukarke w swoim projekcie. Zapoznaj się z krótkimi informacjami umieszczonymi przy hiperłączach do drukarek 3D.
-4. Sprawdź, czy drukarka prawidłowo komunikuje się z OctoPrintem przez łącze Serial. W przypadku drukarek zasilanych przez moduł Tasmota należy je włączyć charakterystycznym przyciskiem znajdującym się w nagłówku. Jeśli występują dane problemy, spróbuj dokonać restartu drukarki lub sprawdź czy kabel USB jest podłączony z serwerem w miejscu z drukarkami. 
-5. Wgraj plik gcode, który został wygenerowany przez wcześniej użyty slicer twojego wyboru (Cura, PrusaSlicer, Orca) przy pomocy 'Upload'. Pamiętaj o wyborze poprawnego katalogu w celu uploadu pliku. 
-6. Wyszukaj i wybierz plik gcode, który został przez ciebie wysłany na serwer. W tym momencie możesz kliknąć 'Print'. 
+1. Przed drukiem projekt swojej rzeczy zapisany w pliku stl przygotuj do druku za pomocą jednego z programów, zwanych slicerami. Polecamy: [Curę](https://ultimaker.com/software/ultimaker-cura/), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/) i [Orcę](https://orca-slicer.com/). Na tym etapie trzeba wybrać w tych programach odpowiedni typ drukarki i stosowany filament. Drukarki mają dysze 0,4 mm. Zapisz wygenerowany plik dla drukarki (z roszerzeniem gcode)  na swoim komputerze.
+2. Wzrokowo upewnij się czy aktualnie na wybranej drukarce nic nie jest drukowane i czy podłoże jest czyste i czy został do niej załadowany taki filament jaki wybrałeś w programie  do druku 3D. Typ filamentu jest zwykle podany na szpuli, z której jest on podawany na drukarkę.
+3. Wejdź na stronę serwera Opti3D ([opti3d.siedziba.hs-ldz.pl](http://opti3d.siedziba.hs-ldz.pl) lub [10.14.22.164](http://10.14.22.164)), sprawdź  czy wybrana drukarka jest oznaczona jako "OK" i kliknij w jej link. To przeniesie cię do OctoPrinta. Ender D ymaga zalogowania:  login jest: octo i hasło: octo.
+4. W przypadku drukarek zasilanych centralnie należy je włączyć z poziomu Octoprinta (menu pod ikoną zasilania -> tasmota_plug) i sprawdzić w panelu statusu (z lewej strony) czy jest „ready” .
+5. Wyślij swój wcześniej wygenerowany w slicerze plik .gcode, na serwer do swojego folderu klawiszem „upload”. Jeśli nie masz swojego folderu utwórz go klawiszem „create folder”.  
+6. Po załadowaniu pliku, zaznacz go w Octoprincie, kliknij na 'Print' i obserwuj czy druk ruszył. W razie problemów zatrzymaj go klawiszem „Pause” lub „Cancel”.
+7. W razie problemów: 
+* sprawdź czy drukarka jest podłączona do prądu i kablem USB z serwerem Opti3D
+* zresetuj drukarkę odłączając ją na chwilę od prądu i zacznij wszystko do początku
+* jeśli wydaje Ci się, że drukarka źle działa (jest źle skalibrowana, blokuje się lub nie wypływa filament) i nie wiesz jak to naprawić poproś o pomoc kogoś z doświadczeniem.
 
-# Instrukcja korzystania ze slicera Opti3D
 
-1. Wejdź na [opti3d.siedziba.hs-ldz.pl](http://opti3d.siedziba.hs-ldz.pl) lub [10.14.22.164](http://10.14.22.164) (Link działa jedynie w siedzibie hackerspace) i kieruj się do hiperłącza ‘Slicer’ w nagłówku witryny.
-2. W celu dokonania slicingu przez interesującego ciebie pliku STL/3MF wrzuć go kierując się do podstrony ‘Wyślij plik STL/3MF do slicera’. Pamiętaj przy tym, że wszystkie pliki STL/3MF wysłane na serwer są automatycznie usuwane z serwera każdego pierwszego dnia miesiąca.
-3. Po wrzuceniu pliku na serwer kieruj się do Slicera bezpośrednio przez hiperłącza znajdujące się w komunikacie o pomyślnej operacji. Istnieje możliwość połączenia się do slicera bezpośrednio przez VNC, jak i również przez przeglądarkę.
-    - Jeżeli po połączeniu wyświetla się czarny ekran, kliknij prawym przyciskiem myszy aby uruchomić program do slicowania. 
-4. Dokonaj slicingu wobec swoich potrzeb. Wygenerowany plik Gcode może zostać wysłany bezpośrednio do drukarki lub zapisany w katalogu ‘GCodes’ do późniejszego pobrania z sekcji ‘Przeglądaj pliki GCODE na serwerze’. 
+
