@@ -34,5 +34,11 @@ Aby coś wydrukować za pośrednictwem OctoPrinta na wybranej drukarce 3D niezb�
 * zresetuj drukarkę odłączając ją na chwilę od prądu i zacznij wszystko do początku
 * jeśli wydaje Ci się, że drukarka źle działa (jest źle skalibrowana, blokuje się lub nie wypływa filament) i nie wiesz jak to naprawić poproś o pomoc kogoś z doświadczeniem.
 
+# Instrukcja korzystania ze slicera Opti3D
 
+1. Wejdź na [opti3d.siedziba.hs-ldz.pl](http://opti3d.siedziba.hs-ldz.pl) lub [10.14.22.164](http://10.14.22.164) (Link działa jedynie w siedzibie hackerspace) i kieruj się do hiperłącza ‘Slicer’ w nagłówku witryny.
+2. W celu dokonania slicingu przez interesującego ciebie pliku STL/3MF wrzuć go kierując się do podstrony ‘Wyślij plik STL/3MF do slicera’. Pamiętaj przy tym, że wszystkie pliki STL/3MF wysłane na serwer są automatycznie usuwane z serwera każdego pierwszego dnia miesiąca.
+3. Po wrzuceniu pliku na serwer kieruj się do Slicera bezpośrednio przez hiperłącza znajdujące się w komunikacie o pomyślnej operacji. Istnieje możliwość połączenia się do slicera bezpośrednio przez VNC, jak i również przez przeglądarkę.
+    - Jeżeli po połączeniu wyświetla się czarny ekran, kliknij prawym przyciskiem myszy aby uruchomić program do slicowania. 
+4. Dokonaj slicingu wobec swoich potrzeb. Wygenerowany plik Gcode może zostać wysłany bezpośrednio do drukarki lub zapisany w katalogu ‘GCodes’ do późniejszego pobrania z sekcji ‘Przeglądaj pliki GCODE na serwerze’. 
 
