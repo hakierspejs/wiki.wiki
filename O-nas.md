@@ -24,6 +24,6 @@ Do uczestnictwa w HSŁ nie trzeba przeczytać żadnej obowiązkowej lektury ani 
 
 Dlatego lepszym pytaniem jest: „czym interesujemy się w HSŁ?”. Pomimo naszej różnorodności, niektóre tematy pojawiają się szczególnie często więc łatwiej będzie ci nawiązać kontakt jeśli ciebie też obchodzą. Są to między innymi: wolna kultura i wolne i otwarte oprogramowanie, ruch DIY, systemy Uniksowe, bezpieczeństwo informacji, sieci komputerowe, elektronika, fizyka i ogólnie tematy okołonaukowe. Pamiętaj, że jeżeli akurat nikt nie poruszył tematu, który jest twoim konikiem – możesz być pierwszą osobą! Być może zaczniesz w Hakierspejsie nową podgrupkę entuzjastów.
 
-##Czym się nie zajmujemy:
+## Czym się nie zajmujemy:
 
 Wbrew mitom - nie zajmujemy się działalnością nielegalną polegającą na włamywaniu się na cudze konta czy nielegalnego obchodzenia zabezpieczeń dostępu do serwisów i danych. Nie pomagamy też w odzyskiwaniu dostępu do kont niezależnie od tego do kogo one nalezą. Więcej na ten temat:  [[Nie jesteśmy włamywaczami]].
