@@ -1,4 +1,4 @@
-## Hakierspejs nie zajmuje się włamywaniem.
+## Hakierspejs nie zajmuje się włamywaniem
 
 Popularna opinia o nas jest taka, że zajmujemy się „hakowaniem” – w sensie włamywania się na cudze konta czy nielegalnego obchodzenia zabezpieczeń dostępu do usług/serwisów/baz danych. 
 
