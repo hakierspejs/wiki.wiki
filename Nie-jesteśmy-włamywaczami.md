@@ -2,7 +2,7 @@
 
 Popularna opinia o nas jest taka, że zajmujemy się „hakowaniem” – w sensie włamywania się na cudze konta czy nielegalnego obchodzenia zabezpieczeń dostępu do usług/serwisów/baz danych. 
 
-** Zdecydowanie nie zajmujemy się tym. **
+**Zdecydowanie nie zajmujemy się tym.**
 
 Nie kieruj do nas próśb o tego typu działania ! Pamiętaj, że samo złożenie takiej prośby może być intepretowane jako przestępstwo podżegania do popełnienia przestępstwa z art. 267 i art. 26 Kodeksu Karnego.
 
