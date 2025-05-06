@@ -1,3 +1,5 @@
+**[Strona z informacjami o hackerspace'ach w Polsce](https://hakerzy.info)**
+
 |-|Warszawa|Kraków|Wrocław|Trójmiasto|Pomorze|~Silesia~|Poznań (Knyfyrtel)
 |---|---|---|---|---|---|---|---
 |Forma prawna|Stowarzyszenie|Fundacja|Stowarzyszenie|Część fundacji ([CODE:ME](https://wiki.hs3.pl/codeme))|Stowarzyszenie|_Zlikwidowane stowarzyszenie_|Stowarzyszenie
