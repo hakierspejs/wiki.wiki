@@ -58,19 +58,19 @@ Na nieco bliższym przystanku – Więckowskiego/Pogonowskiego, 350 m od HS-u, m
 * z dw. Widzew:
   * najwygodniej chyba przesiąść się na dowolny lokalny pociąg do dw. Fabrycznego (w pociągach ŁKA i Polregio na terenie Łodzi uznawane są wszystkie bilety MPK, a bilety __strefowe__ ŁKA i Polregio uznawane są przez MPK; jedne i drugie kosztują tyle samo dla danego czasu przejazdu), i tam przesiąść się do autobusu Z13
   * alternatywą jest przejazd tramwajem z ewentualną przesiadką na autobus np.
-    * dojść do Ronda Inwalidów, wsiąść w tramwaj 10A/10B w kierunku Retkini, wysiadamy przy Żeromskiego i tam przesiadamy się na tramwaj 15 w kierunku Gdańska/Legionów, wysiadamy na Gdańska/Zielona
-    * dojść do Ronda Inwalidów, wsiąść w tramwaj 9 w kierunku Helenówka, wysiąść przy Tuwima na wiadukcie, pod wiaduktem przesiadamy się do autobusu 83 jadącego w kierunku zachodnim; z 83 wysiadamy na pl. Barlickiego
-    * dojść do Ronda Inwalidów, wsiąść w tramwaj 6 w kierunku Zgierza; wysiadamy na Zachodnia/6 Sierpnia, skąd mamy ok. 750 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą
-    * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na tramwaj 9 lub 6; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
+    * dojść do Ronda Inwalidów, wsiąść w tramwaj 10A/10B w kierunku Retkini, wysiadamy przy Żeromskiego i tam przesiadamy się na tramwaj 15 lub 17 w kierunku Gdańska/Legionów, wysiadamy na Gdańska/Zielona
+    * dojść do Ronda Inwalidów, wsiąść w tramwaj 9 w kierunku zachodnim, wysiąść przy Tuwima na wiadukcie, pod wiaduktem przesiadamy się do autobusu 83 jadącego w kierunku zachodnim; z 83 wysiadamy na pl. Barlickiego
+    * dojść do Ronda Inwalidów, wsiąść w tramwaj 7 w kierunku zachodnim; wysiadamy na Zachodnia/6 Sierpnia, skąd mamy ok. 750 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą
+    * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na tramwaj 9 lub 7; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
 
 [[Taryfa biletowa MPK – poradnik dla przyjezdnych z innych miast|Miejsce::Lokalizacja::Taryfa biletowa MPK]]
 
 ## Rower
 
 Najbliższe stacje Łódzkiego Roweru Publicznego:
-* 26 – Plac Barlickiego (Mała przy Zielonej) – 15 stanowisk – 170 m od HS-u
-* 70 – Pogonowskiego/6 Sierpnia – 12 stanowisk – 400 m od HS-u
-* 23 – Żeligowskiego/Zielona (plac Hallera) – 15 stanowisk – 500 m od HS-u
+* 16053 – Plac Barlickiego (Mała przy Zielonej) – 170 m od HS-u
+* 16058 – Pogonowskiego/6 Sierpnia – 400 m od HS-u
+* 16113 – Plac Hallera (Żeligowskiego/Zielona) – 500 m od HS-u
 
 Prywatny rower można zostawić w podwórzu kamienicy lub ewentualnie wstawić do spejsu (ale jest ciasno).
 
@@ -80,7 +80,7 @@ Prywatny rower można zostawić w podwórzu kamienicy lub ewentualnie wstawić d
 
 * Biedro na Żeromskiego
 
-* targ na placu Barlickiego – w halach są spożywczaki i piekarnie
+* targ na placu Barlickiego – w halach są spożywczaki i piekarnie – ale krótko otwarte
 
 * Żabka przy pl. Barlickiego lub na Zielonej przy Pogonowskiego
 
@@ -96,7 +96,7 @@ Prywatny rower można zostawić w podwórzu kamienicy lub ewentualnie wstawić d
 
 * market budowlany – Leroy Merlin w Manufakturze (j.w. – fizycznie jest pod Auchanem); Castorama i Obi w pobliżu Pasażu Łódzkiego (taki sam dojazd)
 
-* market z elektroniką – najbliżej komunikacją: Saturn w Manufakturze, na drugim końcu Manufaktury jest RTV Euro AGD, ww. Pasażu Łódzkim także jest RTV Euro AGD; Media Markt w Galerii Łódzkiej, Media Expert w Sukcesji (aktualnie zamknięte z uwagi na bankructwo Sukcesji)
+* market z elektroniką – najbliżej komunikacją: Saturn w Manufakturze, na drugim końcu Manufaktury jest RTV Euro AGD, ww. Pasażu Łódzkim także jest RTV Euro AGD; Media Markt w Galerii Łódzkiej, Media Expert w Sukcesji
 
 ## Bankomaty
 
@@ -129,7 +129,7 @@ Przynajmniej dwie przy pl. Barlickiego, przy czym jedna "Dbam o Zdrowie" na rogu
 Za rogiem, na Żeromskiego, niemal na wprost rynku, jest Zahir Kebab.
 
 ### Chińczyk
-Ha-long za rogiem na Żeromskiego.
+Ha-long za rogiem na Żeromskiego, tzw. Bliski Wschód. Lub Daleki Wschód, czyli Phuong-Dong na Żeromskiego bliżej 6 Sierpnia.
 
 ### Pizza
 W Spejsie jest ulotka Biesiadowa. Jesteśmy w zasięgu dowozów.
