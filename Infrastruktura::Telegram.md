@@ -2,6 +2,8 @@
 
 ***
 <b>Ta strona jest ARCHIWALNA. Prosimy o nie korzystanie z zawartych w niej informacji.</b>
+
+Została zachowana, bo zawiera informacje dotyczące historii HS-u, które w przeciwnym razie mogłyby zaginąć w odmętach Githuba.
 ***
 
 Zobacz też: [[Mariuszbot|Infrastruktura::Mariuszbot]].
