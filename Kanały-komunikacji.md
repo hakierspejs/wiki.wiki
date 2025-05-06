@@ -5,8 +5,8 @@
 ### [[Czaty HSŁ]]
 Nasz podstawowy kanał komunikacji. Dzięki magii mostków, ten sam czat dostępny jest poprzez dwa różne komunikatory:
 
-* [[Telegram|Infrastruktura::Telegram]]
-* [[Matrix|Infrastruktura::Matrix]]
+* Telegram
+* Matrix
 
 Lista poszczególnych czatów wraz z linkami dla Telegrama i Matrixa znajduje się na stronie [[Czaty HSŁ]].
 
