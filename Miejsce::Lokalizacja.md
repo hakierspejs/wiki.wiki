@@ -63,8 +63,6 @@ Na nieco bliższym przystanku – Więckowskiego/Pogonowskiego, 350 m od HS-u, m
     * dojść do Ronda Inwalidów, wsiąść w tramwaj 7 w kierunku zachodnim; wysiadamy na Zachodnia/6 Sierpnia, skąd mamy ok. 750 m do HS-u – można dojść pieszo, podjechać rowerem miejskim czy hulajnogą
     * dojście do Ronda Inwalidów można też zastąpić podjechaniem autobusem 75A/75B do przystanku np. Rokicińska/Maszynowa (lub dowolnego aż do Piłsudskiego/Śmigłego-Rydza), tam jest możliwość przesiadki na tramwaj 9 lub 7; przy Śmigłego-Rydza można się też przesiąść do autobusu Z13, jadącego bezpośrednio do Spejsu
 
-[[Taryfa biletowa MPK – poradnik dla przyjezdnych z innych miast|Miejsce::Lokalizacja::Taryfa biletowa MPK]]
-
 ## Rower
 
 Najbliższe stacje Łódzkiego Roweru Publicznego:
