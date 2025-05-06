@@ -1,5 +1,9 @@
 # Telegram - kanały
 
+***
+<b>Ta strona jest ARCHIWALNA. Prosimy o nie korzystanie z zawartych w niej informacji.</b>
+***
+
 Zobacz też: [[Mariuszbot|Infrastruktura::Mariuszbot]].
 
 ## Główny: t.me/hakierspejs
