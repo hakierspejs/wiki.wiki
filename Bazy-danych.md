@@ -43,6 +43,8 @@ Więcej: [[Współdzielony kalendarz i lista kontaktów]]
 ## Trello
 **Opis:** Spejsowy Kanban board. Odnotowujemy tam rzeczy do zrobienia w Spejsie i odhaczamy, co już zostało zrobione.
 
+**Zastąpione przez [Wekana](https://board.hs-ldz.pl).**
+
 **Koszty:** 0
 
 **Migracja:** jest w planach, prawdopodobnie na Phabricatora (choć pytanie, co z tym, że projekt został porzucony), ale będzie musiała być zrobiona ręcznie
