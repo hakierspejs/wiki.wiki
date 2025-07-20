@@ -26,7 +26,7 @@ Aby skalibrować drukarkę należy w panelu drukarki aktywować opcję 'Manual l
 
 Po zatwierdzeniu podłoże skieruje się bliżej nozzle a narzędzie do kalibracji w dalszym ciągu pokieruje użytkownika o to, co należy zrobić w dalszym kroku. 
 
-Manualną kalibrację warto dla pewności powtórzyć z 2-3 razy. Po dokonaniu jej dobrze jest dokonać 'Z-Min evaluation' w ustawieniach drukarki. 
+Manualną kalibrację warto dla pewności powtórzyć z 2-3 razy. ~~Po dokonaniu jej dobrze jest dokonać 'Z-Min evaluation' w ustawieniach drukarki. ~~ Nie robić Z-Min evaluation, bo wynik będzie niepoprawny i dysza będzie uderzać w stół.
 
 Poniższe filmiki dobrze tłumaczą proces kalibracji przy oprogramowaniu Repetier-Firmware:
 - https://www.youtube.com/watch?v=NiOsZmXDmNs
