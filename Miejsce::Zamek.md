@@ -10,7 +10,6 @@ Zwykle gdy ktoś nowy pojawia się w spejsie to zawsze znajdzie się ktoś chęt
 ## Administratorzy zamka elektronicznego (TOTP)
 - Aleksy
 - d33tah
-- kasesag
 
 ## Informacje techniczne
 Wszystkie informacje techniczne opisane zostały w repozytorium zawierającym kod źródłowy zamka: https://github.com/hakierspejs/hsldz_totp_lock. 
