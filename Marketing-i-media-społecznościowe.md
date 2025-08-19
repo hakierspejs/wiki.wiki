@@ -25,7 +25,7 @@
 
 **Migracja:** Nie jest to jedyna platforma, na której udostępniamy wydarzenia.
 
-**Kto kontroluje:** @kujaw, @thinkofher, @d33tah
+**Kto kontroluje:** @kujaw, @thinkofher, @d33tah, @kotlovecrafta
 
 ## [Mastodon / Fediverse](https://mas.to/@hslodz)
 
