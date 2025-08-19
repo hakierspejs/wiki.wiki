@@ -16,7 +16,7 @@
 
 **Migracja:** nie dotyczy
 
-**Kto kontroluje**: @SP7Q, @thinkofher
+**Kto kontroluje**: @Polimerek
 
 ## [Mobilizon](https://mobilizon.pl/@hakierspejs_lodz)
 **Opis/zastosowanie:** Wolna i sfederowana platforma do organizacji wydarzeń, podobna do Meetup.com. 
