@@ -9,12 +9,14 @@ Zgodnie ze [statutem](https://statut.hs-ldz.pl/), bycie członkiem stowarzyszeni
 Jeśli chcesz zostać członkiem stowarzyszenia, zajrzyj na stronę: [[Jak się zapisać]].
 
 ## Zarząd
-Aktualny skład Zarządu (kadencja 27 listopada 2024-26 listopada 2026) to:
+Aktualny skład Zarządu (kadencja 30 lipca 2025-26 listopada 2026) to:
 * @d33tah
 * @kujaw
-* @SP7Q
 * @Polimerek
-* @kasesag
+* @Paliguma
+* @kotlovecrafta
+* @rux-one
+* @Inoru the Goatie
 
 Szczegółowa rola Zarządu opisana jest w [statucie](https://statut.hs-ldz.pl/), ale sprowadza się ona przede wszystkim do dbania o stan finansów Hakierspejsu oraz do reprezentowania naszej organizacji przed innymi organizacjami oraz przed władzami. W praktyce Zarząd zajmuje się też rozwiązywaniem konfliktów powstających w naszej społeczności.
 
