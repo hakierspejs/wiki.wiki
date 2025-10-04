@@ -1,4 +1,4 @@
-Co dwa tygodnie dobywały się u nas spotkania gralnicze "Granie w Spejsie". Przy ówczesnym harmonogramie spotkań, są to te tygodnie w których odbywają się spotkania radiowe w środy.
+Co dwa tygodnie odbywały się u nas spotkania gralnicze "Granie w Spejsie". Przy ówczesnym harmonogramie spotkań, są to te tygodnie w których odbywają się spotkania radiowe w środy.
 
 Podczas spotkań spotykamy się w siedzibie spejsu i wspólnie gramy w gry komputerowe, zazwyczaj foss'owe, korzystając z sieci LAN lub własnego serwera (a czasem także z publicznych). By uczestniczyć w spotkaniu, najlepiej przynieść swój sprzęt (laptop/komputer i ew. gamepad). W niektóre gry da się też grać zdalnie (np. Luanti/Minetest), zalecane jest jednak przyjście do spejsu.
 
