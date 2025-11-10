@@ -30,7 +30,7 @@ Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w s
 
 ### Zaraz po przyjściu
 
-* Włącz sobie ogrzewanie, zwłaszcza jeśli właśnie jest zima. Spejs będzie się chwilę rozgrzewał. Możesz wykonać to np. 15 minut przed planowanym przyjściem do spejsu zdalnie przez VPN. 
+* Włącz sobie ogrzewanie, zwłaszcza jeśli właśnie jest zima. Spejs będzie się chwilę rozgrzewał. Możesz wykonać to np. 15 minut przed planowanym przyjściem do spejsu zdalnie przez VPN ([link do panelu Centrum Sterowania Spejsem – dostępny tylko przez VPN](opti3d.siedziba.hs-ldz.pl:1880/ui)). 
 * Jeśli zastajesz spejs w niezadowalającym stanie, daj innym **kulturalnie** znać na chacie lub forum, razem ze zdjęciem. Nie daj się ponieść, nie obrażaj ani nie wskazuj palcem, ale jednocześnie reaguj adekwatnie do powagi sytuacji.
 
 ## Zwyczaje związane z przebywaniem w siedzibie spejsu
