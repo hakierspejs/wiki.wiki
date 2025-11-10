@@ -37,7 +37,7 @@ Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w s
 
 * Jeśli widzisz na danym urządzeniu naklejke 'DO NOT HACK', postaraj się nie naruszać tego oto urządzenia gdyż jest ono częścią infrastruktury spejsu. Chcemy realizować projekty nie tracąc czasu przy użyciu sprawnych urządzeń. 
 * Pamiętaj o wrzucaniu śmieci do odpowiednich koszy na śmieci, dbamy o segregacje. 
-* Zanim wyjdziesz ze spejsu, posprzątaj po sobie. Odłóż używane przez ciebie rzeczy z powrotem na półki, postaraj się żeby stół był pusty i gotowy dla następnej osoby. Najlepiej żeby był w stanie nie gorszym niż pierwotnie zastany. Jeśli z konieczności zostawiasz "na widoku" jakiś rozgrzebany projekt – daj znać na [HSŁ24](https://czaty.hs-ldz.pl) i zadeklaruj się, kiedy po sobie posprzątasz.
+* Zanim wyjdziesz ze spejsu, posprzątaj po sobie. Odłóż używane przez ciebie rzeczy z powrotem na półki, postaraj się żeby stół był pusty i gotowy dla następnej osoby. Najlepiej żeby był w stanie nie gorszym niż pierwotnie zastany. Zwróć uwagę, czy kosze na śmieci nie są pełne – jeśli są, wyrzuć zawartość do kontenerów w podwórku. Świeże worki na śmieci znajdziesz w szufladzie w łazience na prawo od wejścia. Jeśli z konieczności zostawiasz "na widoku" jakiś rozgrzebany projekt – daj znać na [HSŁ24](https://czaty.hs-ldz.pl) i zadeklaruj się, kiedy po sobie posprzątasz.
 * Postępuj zgodnie z regułą 'Have fun and be excellent to each other ❤!'
 
 ### Zamykanie spejsu
