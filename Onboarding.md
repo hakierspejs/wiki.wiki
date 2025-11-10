@@ -8,9 +8,10 @@ Zbierzmy tu komplet informacji na temat tego, jak samodzielnie funkcjonować w s
 
 - [ ] Dołącz do czatu na jednym z komunikatorów (Matrix, Telegram) [Czaty HSŁ](https://czaty.hs-ldz.pl)
 - [ ] Załóż uniwersalne [konto Hakierspejs](https://register.hs-ldz.pl) do korzystania z usług udzielonych przez HSŁ
+- [ ] Zaloguj się na [forum](https://forum.hs-ldz.pl), najlepiej ww. kontem (opcja "with Hakierspejs Account"), i poproś jedną z osób: kpc, pmysl, d33tah, kujaw, Polimerek w celu dopisania Cię do grupy Members na forum
 - [ ] Załóż konto na [at.hs-ldz.pl](https://at.hs-ldz.pl) i zarejestruj swoje urządzenia
 - [ ] Skontaktuj się z jednym z administratorów [zamka](https://github.com/hakierspejs/wiki/wiki/Miejsce%3A%3AZamek) w celu udzielenia dostępu do siedziby HSŁ
-- [ ] Skontaktuj się z jednym z administratorów sieci HSŁ w celu udzielenia dostępu do połączenia VPN poprzez OpenVPN
+- [ ] Skontaktuj się z jednym z administratorów sieci HSŁ (pmysl, kpc) w celu udzielenia dostępu do połączenia VPN poprzez OpenVPN
 
 ### Już w spejsie
 
