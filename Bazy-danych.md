@@ -37,9 +37,6 @@ Część treści była/jest migrowana z Padów na Wiki.
 
 **Kto kontroluje:** @thinkofher, @pmysl
 
-## Współdzielony kalendarz i lista kontaktów
-Więcej: [[Współdzielony kalendarz i lista kontaktów]]
-
 ## Trello
 **Opis:** Spejsowy Kanban board. Odnotowujemy tam rzeczy do zrobienia w Spejsie i odhaczamy, co już zostało zrobione.
 
