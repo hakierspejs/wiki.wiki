@@ -25,3 +25,4 @@
 * [[HS rzeczy niezbędne]] – w zasadzie to samo, co wcześniej, ale skupione bardziej na tym, czego nam brakuje – teraz zastąpione przez [[chciejlistę|Chciejlista]]
 ### Inne
 * [[Spotkania::Archiwum]]
+* [[Współdzielony kalendarz i lista kontaktów]] (usługa na ten moment nie istnieje, aczkolwiek mile widziane byłoby jej wskrzeszenie)
