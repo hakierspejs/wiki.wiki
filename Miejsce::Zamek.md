@@ -8,8 +8,8 @@ W celu uzyskania dostępu do siedziby HSŁ dana osoba jest zobowiązana skontakt
 Zwykle gdy ktoś nowy pojawia się w spejsie to zawsze znajdzie się ktoś chętny z administratorów zamka w celu przyłączenia nowego członka HSŁ. 
 
 ## Administratorzy zamka elektronicznego (TOTP)
-- Aleksy
-- d33tah
+- rux_one
+- Paliguma
 
 ## Informacje techniczne
 Wszystkie informacje techniczne opisane zostały w repozytorium zawierającym kod źródłowy zamka: https://github.com/hakierspejs/hsldz_totp_lock. 
