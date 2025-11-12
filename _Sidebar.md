@@ -36,7 +36,6 @@ Przykład:
       * [[Mostkowanie kanałów]]
     * [[Lista mailingowa]]
   * [[Bazy danych]]
-    * [[Współdzielony kalendarz i lista kontaktów]]
     * [[Keycloak]]
     * [[GNU JDB]]
   * [[Marketing i media społecznościowe]]
