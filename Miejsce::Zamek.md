@@ -8,7 +8,7 @@ W celu uzyskania dostępu do siedziby HSŁ dana osoba jest zobowiązana skontakt
 Zwykle gdy ktoś nowy pojawia się w spejsie to zawsze znajdzie się ktoś chętny z administratorów zamka w celu przyłączenia nowego członka HSŁ. 
 
 ## Administratorzy zamka elektronicznego (TOTP)
-- rux_one
+- Aleksy
 - Paliguma
 
 ## Informacje techniczne
