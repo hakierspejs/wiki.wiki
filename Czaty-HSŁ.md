@@ -48,7 +48,7 @@ Kanał z ograniczoną do minimum moderacją, poza kontrolą Zarządu Stowarzysze
 ### Planszówki HS
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hsldz_planszowki">t.me/hsldz_planszowki</a></td> </tr>
-<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/%23hs-ldz-board-games:matrix.org">#https://matrix.to/#/%23hs-ldz-board-games:matrix.org</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/%23hs-ldz-board-games:matrix.org">#hs-ldz-board-games:matrix.org</a></td> </tr>
 </table>
 
 Spejsowy kanał do organizacji grania w gry planszowe. Bo czasami gramy. Kto by pomyślał?
