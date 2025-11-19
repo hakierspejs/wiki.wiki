@@ -8,52 +8,7 @@ Poza powyższym – szczególnie w sezonie letnim – zdarza się nam organizowa
 
 ---
 
-Poniżej lista innych, niż siedziba miejsc, z których gościnności w przeszłości korzystaliśmy. Może być przydatna przy planowaniu spotkań, do których z jakichś powodów nasza siedziba się nie nadaje.
-
-## Lokale
-
-### [OPUS](https://opus.org.pl/) <sup>([**FB**](https://www.facebook.com/CentrumOPUS))</sup>
-
-#### Opis
-
-Centrum OPUS zajmuje się pomocą w założeniu różnego rodzaju organizacji pozarządowych. Można tam uzyskać informacje czy wskazówki potrzebne przy rejestracji zrzeszeń.
-
-#### Lokalizacja
-
-* Łódź, Narutowicza 8/10 (dawny Empik).
-
-#### Uwagi
-
-Miejsce, w którym spotykaliśmy się przed pandemią Covid-19, gdy nie mieliśmy jeszcze siedziby. 
-
-### [Centrum Kreatywności Fabryka](https://www.facebook.com/CKFabryka/)
-
-#### Opis
-
-> Centrum Kreatywności FABRYKA to miejsce, którego celem jest inspirowanie i wspieranie nowych inicjatyw, startupów. To przestrzeń pełna wydarzeń, eventów i spotkań z ciekawymi ludźmi, gdzie kultura łączy się z technologią. Centrum wyposażone jest w nowoczesny sprzęt technologiczny, który ma służyć w pracy młodym przedsiębiorcom, twórcom i całej lokalnej społeczności oraz pomagać im rozwijać siebie i swoje pomysły. CK Fabryka powstała dzięki inicjatywie ŁSSE i ZIPSEE Cyfrowa Polska.
-
-#### Lokalizacja
-
-* Łódź, Tymienieckiego 22G (na terenie ŁSSE).
-
-#### Uwagi
-
-Miało tam miejsce jedno spotkanie – pierwsze po rozluźnieniu lockdownów związanych z pandemią Covid-19 i tuż przed wynajęciem naszego pierwszego lokalu.
-
-
-### [6. dzielnica](https://szostadzielnica.pl/) <sup>([**FB**](https://www.facebook.com/6dzielnica/))
-#### Opis
-
-> 6. Dzielnica – to klub w samym sercu miasta przy ul. Piotrkowskiej 102. Dzielnica twórczej energii i dyskusji o ideach. To również przestrzeń dla artystów, wypełniona sztuką, muzyką i wyjątkowymi ludźmi.
-
-#### Lokalizacja
-
-Lokal mieści się pod adresem Łódź, ul. Piotrkowska 102, II Piętro
-
-#### Uwagi
-
-To tam miało miejsce kilka pierwszych spotkań, które zainicjowały naszą działalność!
-
+Poniżej lista innych niż siedziba miejsc, z których gościnności w przeszłości korzystaliśmy. Może być przydatna przy planowaniu spotkań, do których z jakichś powodów nasza siedziba się nie nadaje.
 
 ## Plener
 
@@ -100,3 +55,48 @@ Współrzędne GPS: 51.823955165410496, 19.488102500482213 (nie sprawdzone, na i
 #### Uwagi
 
 Tutaj w 2023 roku odbyło się spotkania zorientowane na tematykę radiową. Na miejscu jest kilka ławeczek, ale, jak wyżej, nie zaszkodzi mieć swój koc, podobnie jak ubrania chroniące przed deszczem.
+
+
+## Historyczne lokale
+
+### [OPUS](https://opus.org.pl/) <sup>([**FB**](https://www.facebook.com/CentrumOPUS))</sup>
+
+#### Opis
+
+Centrum OPUS zajmuje się pomocą w założeniu różnego rodzaju organizacji pozarządowych. Można tam uzyskać informacje czy wskazówki potrzebne przy rejestracji zrzeszeń.
+
+#### Lokalizacja
+
+* Łódź, Narutowicza 8/10 (dawny Empik).
+
+#### Uwagi
+
+Miejsce, w którym spotykaliśmy się przed pandemią Covid-19, gdy nie mieliśmy jeszcze siedziby. 
+
+### [Centrum Kreatywności Fabryka](https://www.facebook.com/CKFabryka/)
+
+#### Opis
+
+> Centrum Kreatywności FABRYKA to miejsce, którego celem jest inspirowanie i wspieranie nowych inicjatyw, startupów. To przestrzeń pełna wydarzeń, eventów i spotkań z ciekawymi ludźmi, gdzie kultura łączy się z technologią. Centrum wyposażone jest w nowoczesny sprzęt technologiczny, który ma służyć w pracy młodym przedsiębiorcom, twórcom i całej lokalnej społeczności oraz pomagać im rozwijać siebie i swoje pomysły. CK Fabryka powstała dzięki inicjatywie ŁSSE i ZIPSEE Cyfrowa Polska.
+
+#### Lokalizacja
+
+* Łódź, Tymienieckiego 22G (na terenie ŁSSE).
+
+#### Uwagi
+
+Miało tam miejsce jedno spotkanie – pierwsze po rozluźnieniu lockdownów związanych z pandemią Covid-19 i tuż przed wynajęciem naszego pierwszego lokalu.
+
+
+### [6. dzielnica](https://szostadzielnica.pl/) <sup>([**FB**](https://www.facebook.com/6dzielnica/))
+#### Opis
+
+> 6. Dzielnica – to klub w samym sercu miasta przy ul. Piotrkowskiej 102. Dzielnica twórczej energii i dyskusji o ideach. To również przestrzeń dla artystów, wypełniona sztuką, muzyką i wyjątkowymi ludźmi.
+
+#### Lokalizacja
+
+Lokal mieści się pod adresem Łódź, ul. Piotrkowska 102, II Piętro
+
+#### Uwagi
+
+To tam miało miejsce kilka pierwszych spotkań, które zainicjowały naszą działalność!
