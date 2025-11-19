@@ -8,7 +8,7 @@ się do zdecydowanej większości podobnych nam miejsc i społeczności.
 ## Czy hackerspace to miejsce dla mnie? Czy się tutaj odnajdę?
 
 Na to pytanie najłatwiej odpowiesz sobie sam **po prostu przychodząc**
-na jedno z naszych otwartych spotkań (co 2 tygodnie we wtorki)
+na jedno z naszych otwartych spotkań (co tydzień we wtorek)
 lub dołączając do naszej społeczności online –
 [czatów](https://czaty.hs-ldz.pl/) i [forum](https://forum.hs-ldz.pl/).
 To nic nie kosztuje poza poświęconym przez Ciebie czasem.
