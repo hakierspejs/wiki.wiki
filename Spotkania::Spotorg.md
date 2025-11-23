@@ -43,7 +43,7 @@ Oczywiście każdy ze wspomnianych punktów można też delegować na inne osoby
 |  2.07.2024 |                                            |                                         | https://pad.hs-ldz.pl/spotorg-20240702 |
 | 21.05.2024 | https://pad.hs-ldz.pl/5vZELOY2QeCZZ6sY4oQWiw | https://pad.hs-ldz.pl/spotorgi?view#28-maja-2024 |                             |
 | 23.04.2024 |                     | https://pad.hs-ldz.pl/gvLbh1ZFSgSrS9wBBbwZqA | https://forum.hs-ldz.pl/t/spotorg-2024-04-23-18-00/616/2 |
-| 21.03.2024 | https://pad.hs-ldz.pl/fikOX8apSG6vEegeT4RQwA |                                       https://forum.hs-ldz.pl/t/spotorg/576/19 |
+| 25.03.2024 | https://pad.hs-ldz.pl/fikOX8apSG6vEegeT4RQwA |                                       https://forum.hs-ldz.pl/t/spotorg/576/19 |
 | 28.11.2023 |
 | 18.10.2022 |
 | 10.08.2022 |
