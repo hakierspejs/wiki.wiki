@@ -31,3 +31,20 @@ Spotkanie organizacyjne typowo kończy się notatką podsumowującą dyskusję i
    * Notatki zazwyczaj zamieszczaliśmy na forum i/lub rozsyłaliśmy na listę mailingową. Można też ją podlinkować na HSŁ24, by wszyscy mogli się z nią zapoznać.
 
 Oczywiście każdy ze wspomnianych punktów można też delegować na inne osoby, niekoniecznie współorganizujące spotkanie, które o to poprosisz i które się na to zgodzą. Ale trudno oczekiwać, że wykona je ktoś sam z siebie.
+
+## Tematy i notatki z minionych spotorgów
+| Data       | Tematy                                     | Luźna notatka                                    | Podsumowanie                  |
+| ---------- | ------------------------------------------ | ------------------------------------------------ | ----------------------------- |
+| 24.11.2025 | https://pad.hs-ldz.pl/spotorg              |                                                  |                               |
+| 11.07.2025 | https://pad.hs-ldz.pl/spotorg (w historii) | https://pad.hs-ldz.pl/spotorg-20250711           |                               |
+| 21.05.2025 | https://pad.hs-ldz.pl/spotorg (w historii) 
+| 25.02.2025 | https://pad.hs-ldz.pl/spotorg (w historii) | https://pad.hs-ldz.pl/spotorg-20250225           |                               |
+| 10.09.2024 | https://pad.hs-ldz.pl/VAp8QIV8QQucE7LjFpyfbw |           | https://forum.hs-ldz.pl/t/spotkanie-organizacyjne-10-09-2024/658/5 |
+| 28.05.2024 | https://pad.hs-ldz.pl/5vZELOY2QeCZZ6sY4oQWiw | https://pad.hs-ldz.pl/spotorgi?view#28-maja-2024 |                             |
+| 23.04.2024 |                     | https://pad.hs-ldz.pl/gvLbh1ZFSgSrS9wBBbwZqA | https://forum.hs-ldz.pl/t/spotorg-2024-04-23-18-00/616/2 |
+| 21.03.2024 | https://pad.hs-ldz.pl/fikOX8apSG6vEegeT4RQwA |                                       https://forum.hs-ldz.pl/t/spotorg/576/19 |
+| 28.11.2023 |
+| 18.10.2022 |
+| 10.08.2022 |
+| 15.06.2022 |                                            | https://pad.hs-ldz.pl/spotorgi (w historii)      |                               |
+| 10.05.2022 |
