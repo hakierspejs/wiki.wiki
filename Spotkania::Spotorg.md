@@ -45,6 +45,7 @@ Oczywiście każdy ze wspomnianych punktów można też delegować na inne osoby
 | 23.04.2024 |                     | https://pad.hs-ldz.pl/gvLbh1ZFSgSrS9wBBbwZqA | https://forum.hs-ldz.pl/t/spotorg-2024-04-23-18-00/616/2 |
 | 25.03.2024 | https://pad.hs-ldz.pl/fikOX8apSG6vEegeT4RQwA |                                       https://forum.hs-ldz.pl/t/spotorg/576/19 |
 | 28.11.2023 |
+| 10.02.2023 |                                            | https://pad.hs-ldz.pl/spotkanie20230210 |                                        |
 | 18.10.2022 |
 | 10.08.2022 |
 | 15.06.2022 |                                            | https://pad.hs-ldz.pl/spotorgi (w historii)      |                               |
