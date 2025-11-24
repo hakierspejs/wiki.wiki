@@ -35,7 +35,7 @@ Oczywiście każdy ze wspomnianych punktów można też delegować na inne osoby
 ## Tematy i notatki z minionych spotorgów
 | Data       | Tematy                                     | Luźna notatka                                    | Podsumowanie                  |
 | ---------- | ------------------------------------------ | ------------------------------------------------ | ----------------------------- |
-| 24.11.2025 | https://pad.hs-ldz.pl/spotorg              |                                                  |                               |
+| 24.11.2025 | https://pad.hs-ldz.pl/spotorg (w historii) | https://pad.hs-ldz.pl/spotorg-20251124           |                               |
 | 11.07.2025 | https://pad.hs-ldz.pl/spotorg (w historii) | https://pad.hs-ldz.pl/spotorg-20250711           |                               |
 | 21.05.2025 | https://pad.hs-ldz.pl/spotorg (w historii) 
 | 25.02.2025 | https://pad.hs-ldz.pl/spotorg (w historii) | https://pad.hs-ldz.pl/spotorg-20250225           |                               |
