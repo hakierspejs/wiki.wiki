@@ -1,4 +1,4 @@
-# "Frezarka" CNC 3020
+# ~~"Frezarka"~~ Gruzarka CNC 3020
 
 ![alt](https://cdn.bforge.co/cnc-3020-1.jpg)
 ![alt](https://cdn.bforge.co/cnc-3020-2.jpg)
