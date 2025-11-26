@@ -27,7 +27,7 @@
 
 ## Wyzwania
 * po zakupie brakowalo stop switchów
-* sterownik możnaby uaktualnić dla wygody użytkowania
+* sterownik możnaby zmodernizować dla wygody użytkowania
 
 ## Przestrzeń
 * Potrzebuje około 80 cm x 50 cm na stole żeby swobodnie korzystać
