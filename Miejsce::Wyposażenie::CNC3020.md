@@ -14,7 +14,7 @@
 [link do PDF](https://cdn.bforge.co/cnc-manual-de.pdf)
 
 ## Jak szukać w sieci
-* Reklamowana jako "2030 mini engraving machine"
+* Reklamowana jako "3020 mini engraving machine"
 
 ## Wyposażenie
 * frezarka (wow)
