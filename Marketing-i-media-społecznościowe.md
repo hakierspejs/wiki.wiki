@@ -10,7 +10,7 @@
 
 ## [Facebook](https://www.facebook.com/hakierspejs)
 
-**Opis/zastosowanie:** promocja HSŁ
+**Opis/zastosowanie:** aktualnie ogłoszone, że zamykamy decyzją społeczności - nie jest dłużej obsługiwane.
 
 **Koszty:** 0
 
