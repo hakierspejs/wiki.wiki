@@ -5,7 +5,7 @@
 
 **Migracja:** stracimy historię meetupów oraz przestaniemy przyciągać ludzi, którzy stamtąd się o nas dowiedzieli. Also, żeby boty działały, trzeba będzie przepisać/przemigrować z [meetupscrapera](https://github.com/hakierspejs/meetupscraper).
 
-**Kto kontroluje:** @d33tah (organizer), @biniu (co-organizer), @kszmigiel (co-organizer), @Keij0 (co-organizer), @thinkofher (co-organizer), @SP7Q (co-organizer), @kpc21 (co-organizer)
+**Kto kontroluje:** @d33tah (organizer), @biniu (co-organizer), @kszmigiel (co-organizer), @Keij0 (co-organizer), @thinkofher (co-organizer), @SP7Q (co-organizer), @kpc21 (co-organizer), @Polimerek (co-orgnizer) i parę innych osób tu nie wymienionych.
 
 
 ## [Facebook](https://www.facebook.com/hakierspejs)
