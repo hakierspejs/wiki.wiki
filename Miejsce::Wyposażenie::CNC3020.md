@@ -13,7 +13,10 @@
 ## Skan do instrukcji (DE)
 [link do PDF](https://cdn.bforge.co/cnc-manual-de.pdf)
 
-#### Pinout z ww.
+## Backup działającej [kiedyś] konfiguracji na LinuxCNC
+https://cdn.bforge.co/3020-linuxcnc-config-backup.tar.gz
+
+#### Pinout do wtyczki LPT z ww.
 ```
 net xstep           => parport.0.pin-02-out
 net xdir            => parport.0.pin-03-out
@@ -28,11 +31,6 @@ net home-y          <= parport.0.pin-12-in
 net home-z          <= parport.0.pin-13-in
 net spindle-index   <= parport.0.pin-15-in
 ```
-
-## Backup działającej [kiedyś] konfiguracji na LinuxCNC
-https://cdn.bforge.co/3020-linuxcnc-config-backup.tar.gz
-
-
 
 ## Jak szukać w sieci
 * Reklamowana jako "3020 mini engraving machine"
