@@ -15,7 +15,7 @@ naszych przychodach i wydatkach można znaleźć na
 
 Jeśli nie jesteś jeszcze formalnym członkiem HS-u, możesz nas wspierać darowiznami. Przyjmujemy dowolne kwoty, jednak jeśli chcesz nas wspierać regularnie, sugerujemy comiesięczne wpłacanie kwoty **100 zł (osoby pracujące)** bądź **50 zł (studenci, uczniowie)**.
 
-Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś/łaś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** dla osób pracujących, **50 zł** dla uczniów i studentów (oczywiście można też wpłacać większe kwoty). W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem.
+Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś/łaś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** dla osób pracujących, **50 zł** dla uczniów, studentów osób bezrobotnych i w innej trudnej sytacji finansowej. W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem. Osoby które chcą płacić składkę ulgową powinny na adres kontakt@hakierspejs.pl napisać krótki mail zawierającym uzasadnienie takie potrzeby. 
 
 Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w ten sposób nie zapomnisz o kolejnej wpłacie.
 
@@ -29,10 +29,7 @@ Oczywiście jeśli jesteś członkiem, nic nie stoi na przeszkodzie wpłacaniu, 
 
 **Nazwa odbiorcy**: Stowarzyszenie Hakierspejs Łódź, KRS 0000890497
 
-Przy przesyłaniu pierwszej składki mile widziane jest podanie d33tahowi
-swojego adresu e-mail. Dzięki temu możliwe będzie otrzymywanie potwierdzeń
-o tym, że składka już została zaksięgowana oraz przypomnień o zaleganiu ze
-składkami.
+Przy przesyłaniu pierwszej składki mile widziane jest podanie d33tahowi swojego adresu e-mail. Dzięki temu możliwe będzie otrzymywanie potwierdzeń o tym, że składka już została zaksięgowana oraz przypomnień o zaleganiu ze składkami.
 
 #### Czy można przekazać 1% podatku PIT na Hakierspejs?
 Nie mamy statusu NGO, ale nawiązaliśmy współpracę z Fundacją Studencką Młodzi-Młodym, która specjalizuje się w pozyskiwaniu tych funduszy na rzecz innych organizacji.
