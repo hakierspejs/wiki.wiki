@@ -15,7 +15,7 @@ naszych przychodach i wydatkach można znaleźć na
 
 Jeśli nie jesteś jeszcze formalnym członkiem HS-u, możesz nas wspierać darowiznami. Przyjmujemy dowolne kwoty, jednak jeśli chcesz nas wspierać regularnie, sugerujemy comiesięczne wpłacanie kwoty **100 zł (osoby pracujące)** bądź **50 zł (studenci, uczniowie)**.
 
-Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś/łaś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** dla osób pracujących, **50 zł** dla uczniów, studentów osób bezrobotnych i w innej trudnej sytacji finansowej. W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem. Osoby które chcą płacić składkę ulgową powinny na adres kontakt@hakierspejs.pl napisać krótki mail zawierającym uzasadnienie takiej potrzeby. Pełen regulamin płacenia składek jest tutaj: [Regulamin płacenia składek](https://github.com/hakierspejs/wiki/wiki/Regulamin składek).
+Jeśli natomiast jesteś formalnym członkiem, zobowiązałeś/łaś się do regularnego wpłacania składek. Aktualnie przyjętą przez nas kwotą składki jest **100 zł** dla osób pracujących, **50 zł** dla uczniów, studentów osób bezrobotnych i w innej trudnej sytacji finansowej. W przypadkach szczególnych możliwe jest negocjowanie wysokości składki z zarządem. Osoby które chcą płacić składkę ulgową powinny na adres kontakt@hakierspejs.pl napisać krótki mail zawierającym uzasadnienie takiej potrzeby. Pełen regulamin płacenia składek jest tutaj: [Regulamin składek](https://github.com/hakierspejs/wiki/wiki/Regulamin składek).
 
 Sugerujemy ustawienie **stałego zlecenia w banku** na wpłaty składek – w ten sposób nie zapomnisz o kolejnej wpłacie.
 
