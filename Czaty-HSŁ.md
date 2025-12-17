@@ -106,7 +106,7 @@ Czat spotkań Granie w Spejsie. Umawiamy się na nim na następne spotkania, wyb
 ### HSŁ: Twardopokój [CNC]
 <table>
 <tr> <td><strong>Telegram</strong></td> <td><a href="https://t.me/hsl_cnc">https://t.me/hsl_cnc</a></td> </tr>
-<tr> <td><strong>Matrix</strong></td> <td><a href="#hs-ldz-cnc:matrix.org">#hs-ldz-cnc:matrix.org</a></td> </tr>
+<tr> <td><strong>Matrix</strong></td> <td><a href="https://matrix.to/#/#hs-ldz-cnc:matrix.org">#hs-ldz-cnc:matrix.org</a></td> </tr>
 </table>
 
 Twarde druty i obracanie rzeczy w pył (?)
