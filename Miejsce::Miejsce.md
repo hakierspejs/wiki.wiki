@@ -6,7 +6,7 @@ Link do Google Street View, gdzie widać dokładne położenie siedziby:
 51
 https://www.google.com/maps/%4051.7696336,19.4451098,3a,28y,162.25h,90.39t/data=!3m6!1e1!3m4!1swwKSSU4fcdRi0NPA-WMYJg!2e0!7i13312!8i6656
 
-Wejść można przez bramę. O kod do bramy zapytaj na chacie, ktoś ci go podeśle na priva lub zadzwoń pod numer tel, który jest na drewnianej tabliczce nad domofonem.
+Wejść można przez bramę. Wystukaj na domofonie numer 100 i poczekaj aż ktoś Cię wpuści lub gdy to nie zadziała zadzwoń pod numer tel, który jest na drewnianej tabliczce nad domofonem.
 
 ## Klucze do spejsu
 
