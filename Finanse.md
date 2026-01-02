@@ -31,7 +31,8 @@ Oczywiście jeśli jesteś członkiem, nic nie stoi na przeszkodzie wpłacaniu, 
 
 Przy przesyłaniu pierwszej składki mile widziane jest podanie d33tahowi swojego adresu e-mail. Dzięki temu możliwe będzie otrzymywanie potwierdzeń o tym, że składka już została zaksięgowana oraz przypomnień o zaleganiu ze składkami.
 
-#### Czy można przekazać 1% podatku PIT na Hakierspejs?
+<!--
+#### Czy można przekazać 1,5% podatku PIT na Hakierspejs?
 Nie mamy statusu NGO, ale nawiązaliśmy współpracę z Fundacją Studencką Młodzi-Młodym, która specjalizuje się w pozyskiwaniu tych funduszy na rzecz innych organizacji.
 
 Aby przekazać 1,5% podatku na rzecz naszego hackerspejsu, należy wskazać numer KRS __0000270261__ oraz cel szczegółowy „__HSŁ 24806__”.
@@ -39,7 +40,7 @@ Aby przekazać 1,5% podatku na rzecz naszego hackerspejsu, należy wskazać nume
 90% zebranej kwoty zostanie przekazane na realizację celów statutowych Hakierspejsu, w szczególności – na rozwój infrastruktury naszej siedziby – natomiast pozostałe 10% trafi do Fundacji Studenckiej jako prowizja.
 
 [![Grafika przedstawiająca sposób wypełnienia formularza PIT](https://raw.githubusercontent.com/hakierspejs/wiki/refs/heads/master/media-w-wiki/fsmm.png)](https://fsmm.pl/partner/stowarzyszenie-hakierspejs-lodz/)
-
+-->
 ## Proces decyzyjny
 
 W jaki sposób podejmowana jest decyzja o tym, na co Hakierspejs wyda część
