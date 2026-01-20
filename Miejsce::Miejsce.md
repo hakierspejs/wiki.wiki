@@ -18,7 +18,8 @@ Klucze do spejsu mają:
 * @polimerek
 * @kotlovecrafta
 * @sp7adg
-* @inouru
+* @inoru
+* @Octia
 
 ## Przed wyjściem ze spejsu
 
