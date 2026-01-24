@@ -81,6 +81,7 @@ Przykład:
 * [[Więcej]]
 
   * [[Pomóż|Potrzebujemy pomocy z...]]
+  * [[Jeździmy na...]]
   * [[Inne hackerspace'y w Polsce|Porównanie HSów]]
   * [[Inne, śmieci itp.]]
   * [[Pierwszy kontakt: wskazówki]]
