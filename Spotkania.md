@@ -1,6 +1,6 @@
 [Strona przeniesiona na nowe Wiki](https://wiki.hs-ldz.pl/pl/public/spotkania)
 
-Poniżej zachowane są informacje archiwalne, które nie zostały przeniesione.
+**Poniżej zachowane są informacje archiwalne, które nie zostały przeniesione.**
 
 ---
 
