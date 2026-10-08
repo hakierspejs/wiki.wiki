@@ -1,1 +1,1 @@
-[Strona przeniesiona na nowe Wiki](https://wiki.hs-ldz.pl/pl/stowarzyszenie)
+[Strona przeniesiona na nowe Wiki](https://wiki.hs-ldz.pl/pl/public/stowarzyszenie)
